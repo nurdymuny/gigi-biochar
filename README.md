@@ -16,6 +16,13 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**New software comparison:** the [paired 40-corrupted / 40-valid package
+benchmark](benchmarks/package_benchmark/RESULTS.md) found identical error
+detection with GIGI and SQLite/SciPy using shared validators. It also exposed
+an acknowledged-transaction persistence failure in the tested GIGI build.
+The [reproduction guide](benchmarks/package_benchmark/README.md) preserves
+the frozen inputs, both runs, mechanism-removal controls and a minimal reproducer.
+
 A reproducible secondary analysis of **36 published biochar formulations and 540 archived isotherm observations**, with a scientific LaTeX research note, technical drawings, complete source provenance, and verified database queries.
 
 **Question:** Which biochar capacity estimates warrant follow-up testing for phosphorus capture after accounting for weak model fits and phosphorus release?
