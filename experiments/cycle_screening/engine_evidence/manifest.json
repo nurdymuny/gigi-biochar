@@ -1,0 +1,66 @@
+{
+  "build_environment": {
+    "CARGO_BUILD_JOBS": "2",
+    "CARGO_PROFILE_DEV_DEBUG": "0"
+  },
+  "cargo": "cargo 1.92.0 (344c4567c 2025-10-21)",
+  "engine_base_commit": "e4375cffb66509e59f90126a2e12a79157b9d661",
+  "engine_branch": "feat/sudoku-evidence-states",
+  "engine_commit": "475719632fa3b075230db67456e7c8888a34a06e",
+  "full_suite": {
+    "command": "cargo test --locked --features kahler --all-targets",
+    "exit_code": 0,
+    "failed": 0,
+    "ignored": 19,
+    "passed": 2114,
+    "target_result_blocks": 230
+  },
+  "line_endings": "Native mutation receipts hash exact Windows working bytes; Git blob hashes also supplied for cross-platform checkout verification.",
+  "rustc": "rustc 1.92.0 (ded5c06cf 2025-12-08)",
+  "sha256": {
+    "all_targets.log": "31de40a90e610e1810cfef9110fa1c9fd50fad38fc09b533175acac8e3a239ff",
+    "http_receipts.jsonl": "a09aedd22c5c17b4d61fbca1734b79c45716fb342d275c6c396a9c7b7bb172ea",
+    "live_verification.json": "fad164f689b4f30febda84e9a8c95580def2f321419514d58a54a0388f533aaf",
+    "mutations/baseline.log": "15cf1278d860f802fa89d7ea1eb07519aaa832dfcc0b3c532ea53a0a02c00a87",
+    "mutations/failure_precedence.log": "ade0be7e858356f2d1742ac8597c9df2f6a11e182b238a5534bca5caddbc206e",
+    "mutations/global_unknown.log": "939622f0b92a84ba2b3b8eaf984fe2cd5a402df4d428a4bb7458eadecf452f7f",
+    "mutations/incomplete_counterfactuals.log": "471b999caad75f98b2bf08a84be5342c1468b07cac850a4731e62122de586bd2",
+    "mutations/missing_is_failure.log": "4042e2b35dcbfc140900fa6af4b84c5dc4058fa6e9c426be41d122df4a7885db",
+    "mutations/mutations.json": "61808d4c51978b2b2d0c2fd4084638f3496f450f74166d3f78c09e86cfb0757d",
+    "mutations/restored.log": "76c8779df16e1b8923361d5092ac71440d0ccc1b104d647b0e7aa31659a5ca3e"
+  },
+  "source": {
+    "Cargo.lock": {
+      "sha256_git_blob": "7735a45dde192eba9e8b28a7cde43922d7b386b05aff10e1d40c1b6e3059361b",
+      "sha256_working_bytes": "93cf9fcc0eb2e01a1cbc2ce892a6c46b4c2c7459a0a828852cc4025eb62e73fa"
+    },
+    "Cargo.toml": {
+      "sha256_git_blob": "9280ec6de4692491e6464c4ad016f79b00eb99d739e7cfce630e1aabf069019b",
+      "sha256_working_bytes": "67d1ef381d36a6bfb017c63d957991d75806e4b37d474d136deac42de9b697fe"
+    },
+    "scripts/check_sudoku_evidence_mutations.py": {
+      "sha256_git_blob": "9a768be336ed3d0fda1f8e37da8ec509c28fc3e30fe22455c7c1aaf391d1ff02",
+      "sha256_working_bytes": "9a768be336ed3d0fda1f8e37da8ec509c28fc3e30fe22455c7c1aaf391d1ff02"
+    },
+    "scripts/verify_sudoku_evidence.py": {
+      "sha256_git_blob": "374e97ad44229ba89cdb29f5a3850817a7d9c52906e412eb7f579c4490c25975",
+      "sha256_working_bytes": "374e97ad44229ba89cdb29f5a3850817a7d9c52906e412eb7f579c4490c25975"
+    },
+    "src/bin/gigi_stream.rs": {
+      "sha256_git_blob": "11cba9019a5170ed50115766b07d32dc0dcd53ee8b1ed206b2eb20a169cd979e",
+      "sha256_working_bytes": "557a4512bf86681c087d24f00475319b45b7c465b2d5ee24a6471b7d8020e335"
+    },
+    "src/geometry/mod.rs": {
+      "sha256_git_blob": "567f052e2ab028717ded856c30e541c993a8e11895feafb10114102d204c1f84",
+      "sha256_working_bytes": "4b7f5511c128df52cc3d1e9304b66a905882f6f75afc9dfd93b9969c7818c03e"
+    },
+    "src/geometry/sudoku.rs": {
+      "sha256_git_blob": "2ea3c9f866389c80dc26e0f8f9d82b8c06109e1100d1ac393393d87d419f1b9e",
+      "sha256_working_bytes": "34be45ff241058abd85888724e239fae560ff29fa23bc86840c4f57703ff41c8"
+    },
+    "tests/sudoku_evidence.rs": {
+      "sha256_git_blob": "5b4a71e9e983314fec1291d1210fa15649b397db6cc70ff45ded65cc4d4574eb",
+      "sha256_working_bytes": "5b4a71e9e983314fec1291d1210fa15649b397db6cc70ff45ded65cc4d4574eb"
+    }
+  }
+}

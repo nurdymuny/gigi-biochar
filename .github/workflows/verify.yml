@@ -1,6 +1,20 @@
 name: Verify analysis
 on: [push, pull_request]
 jobs:
+  cycle-screening-c0:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r experiments/cycle_screening/requirements.txt
+      - run: python -m experiments.cycle_screening.run_c0 --mutations --output build/cycle-screening
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cycle-screening-c0
+          path: build/cycle-screening
   offline:
     runs-on: ubuntu-24.04
     steps:

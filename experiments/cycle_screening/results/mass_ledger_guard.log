@@ -1,0 +1,15 @@
+test_mass_balance_refuses_unaccounted_loss (experiments.cycle_screening.test_c0.C0.test_mass_balance_refuses_unaccounted_loss) ... FAIL
+
+======================================================================
+FAIL: test_mass_balance_refuses_unaccounted_loss (experiments.cycle_screening.test_c0.C0.test_mass_balance_refuses_unaccounted_loss)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-d5zyz12l\experiments\cycle_screening\test_c0.py", line 46, in test_mass_balance_refuses_unaccounted_loss
+    with self.assertRaisesRegex(ValueError, "ledger"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

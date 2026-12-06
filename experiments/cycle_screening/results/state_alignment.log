@@ -1,0 +1,14 @@
+test_shared_state_alignment_and_refusal (experiments.cycle_screening.test_c0.C0.test_shared_state_alignment_and_refusal) ... FAIL
+
+======================================================================
+FAIL: test_shared_state_alignment_and_refusal (experiments.cycle_screening.test_c0.C0.test_shared_state_alignment_and_refusal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-nvl67xpr\experiments\cycle_screening\test_c0.py", line 76, in test_shared_state_alignment_and_refusal
+    self.assertAlmostEqual(fixed,true,places=11)
+AssertionError: 0.9661878390571154 != 1.7334753078086844 within 11 places (0.7672874687515691 difference)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.011s
+
+FAILED (failures=1)

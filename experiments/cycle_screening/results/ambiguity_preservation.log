@@ -1,0 +1,17 @@
+test_near_aliased_modes_remain_unresolved (experiments.cycle_screening.test_c0.C0.test_near_aliased_modes_remain_unresolved) ... FAIL
+
+======================================================================
+FAIL: test_near_aliased_modes_remain_unresolved (experiments.cycle_screening.test_c0.C0.test_near_aliased_modes_remain_unresolved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-_m8fhe0v\experiments\cycle_screening\test_c0.py", line 154, in test_near_aliased_modes_remain_unresolved
+    self.assertEqual(r["status"],"unresolved")
+AssertionError: 'resolved_within_family' != 'unresolved'
+- resolved_within_family
++ unresolved
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

@@ -1,0 +1,14 @@
+test_routed_feed_term_and_clock (experiments.cycle_screening.test_c0.C0.test_routed_feed_term_and_clock) ... FAIL
+
+======================================================================
+FAIL: test_routed_feed_term_and_clock (experiments.cycle_screening.test_c0.C0.test_routed_feed_term_and_clock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-2_dpt6as\experiments\cycle_screening\test_c0.py", line 99, in test_routed_feed_term_and_clock
+    self.assertAlmostEqual(core.routed_export([0,2,10],[1,1,1],[1,1,1],[1,1,1]),10.)
+AssertionError: 0.0 != 10.0 within 7 places (10.0 difference)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

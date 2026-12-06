@@ -4,3 +4,10 @@
 data/source/dryad/README.md -text
 # Preserve the archived source bytes used by the provenance checksum.
 data/source/table1.html -text
+
+# Keep C0 source/evidence fingerprints stable across Windows and Linux checkouts.
+/docs/CYCLE_SCREENING_SPEC.md -text whitespace=cr-at-eol
+/docs/check_cycle_screening.py -text whitespace=cr-at-eol
+/experiments/cycle_screening/** -text whitespace=cr-at-eol
+# Preserve raw test output, including the harness's trailing blank line.
+/experiments/cycle_screening/**/*.log whitespace=cr-at-eol,-blank-at-eof

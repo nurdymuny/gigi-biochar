@@ -16,6 +16,15 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Cycle-screening C0:** the [v0.3 specification](docs/CYCLE_SCREENING_SPEC.md)
+now has [executable synthetic controls](experiments/cycle_screening/README.md).
+Two toy materials with the same loaded inventory behave differently over time.
+The checks reject a false pool alignment, keep ambiguous predictions unresolved,
+and avoid calling transport a second binding pool. All 12 C0 tests pass and all
+9 source-removal mutants are caught. These are planted models, not new evidence
+about real biochar. The companion GIGI SUDOKU upgrade distinguishes a missing
+measurement from a measured failure. See [results and limits](experiments/cycle_screening/RESULTS.md).
+
 **New software comparison:** the [unchanged 40-corrupted / 40-valid package
 benchmark now passes after a GIGI transaction repair](benchmarks/package_benchmark/REPAIRED_RESULTS.md).
 GIGI now recovers all 650 committed artifact records after restart; the original

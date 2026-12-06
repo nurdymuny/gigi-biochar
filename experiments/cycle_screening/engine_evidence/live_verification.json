@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "binary_sha256": "3e4d1e498dfd251b5f477f41235aa60dcbaad3d716a976bbd24f0c6838a024b9",
+  "checks": [
+    {
+      "stage": "before_restart",
+      "bundle": "unmeasured",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "unmeasured",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "failed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "failed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "partial_failed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "partial_failed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "mixed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "mixed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "blocked",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "before_restart",
+      "bundle": "blocked",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "unmeasured",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "unmeasured",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "failed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "failed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "partial_failed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "partial_failed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "mixed",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "mixed",
+      "endpoint": "intent_gate",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "blocked",
+      "endpoint": "sudoku",
+      "passed": true
+    },
+    {
+      "stage": "after_abrupt_restart",
+      "bundle": "blocked",
+      "endpoint": "intent_gate",
+      "passed": true
+    }
+  ]
+}
