@@ -16,6 +16,16 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Voracity structural search:** a new [Python prototype](experiments/voracity_search/README.md)
+decomposes related signal patterns before searching their parts together. In
+140 frozen synthetic mixtures, it recovers the complete correct set in 120
+cases versus 40 for ordinary greedy, at a modest time cost. A stronger search
+recovers all 140, including the 20 cases Voracity misses. The
+[full comparison](experiments/voracity_search/RESULTS.md) reports every case,
+speed, accuracy, component recall, and five source-removal controls. This is
+a bounded linear decomposition prototype, not real biochar evidence or a
+native GIGI endpoint.
+
 **Voracity measurement selection:** GIGI can now recommend a next measurement
 or complementary pair from declared model predictions and update the choice
 after a result arrives. In [14 planted comparisons](experiments/measurement_design/RESULTS.md),
@@ -26,8 +36,9 @@ calibration or proof of laboratory savings. The [reproduction guide](experiments
 contains commands, frozen protocols and raw evidence.
 
 The proposed larger meaning of **geometric consumption** is transformation,
-decomposition and assimilation into GIGI's native state. The current selector
-starts with prepared likelihoods; that raw-data digestion layer remains to be
+decomposition and assimilation into GIGI's native state. The native selector
+starts with prepared likelihoods. The structural-search prototype now tests a
+limited linear decomposition layer; the full native system remains to be
 built. The [mathematical review](experiments/measurement_design/MATH_REVIEW.md)
 separates implemented behavior, established research and the proposed contract.
 

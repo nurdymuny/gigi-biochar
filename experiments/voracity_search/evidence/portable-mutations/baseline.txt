@@ -1,0 +1,17 @@
+test_alias_is_exposed_not_called_identified (experiments.voracity_search.test_search.SearchTests.test_alias_is_exposed_not_called_identified) ... ok
+test_bounds_and_finite_inputs (experiments.voracity_search.test_search.SearchTests.test_bounds_and_finite_inputs) ... ok
+test_completed_baseline_cannot_be_displaced_by_worse_fit (experiments.voracity_search.test_search.SearchTests.test_completed_baseline_cannot_be_displaced_by_worse_fit) ... ok
+test_hidden_difference_needs_joint_proposal (experiments.voracity_search.test_search.SearchTests.test_hidden_difference_needs_joint_proposal) ... ok
+test_independent_references (experiments.voracity_search.test_search.SearchTests.test_independent_references) ... ok
+test_known_below_threshold_boundary_is_not_hidden (experiments.voracity_search.test_search.SearchTests.test_known_below_threshold_boundary_is_not_hidden) ... ok
+test_minor_directions_are_preserved (experiments.voracity_search.test_search.SearchTests.test_minor_directions_are_preserved) ... ok
+test_rotation_and_atom_sign_invariance (experiments.voracity_search.test_search.SearchTests.test_rotation_and_atom_sign_invariance) ... ok
+test_shared_components_are_jointly_fitted (experiments.voracity_search.test_search.SearchTests.test_shared_components_are_jointly_fitted) ... ok
+test_structural_off_is_exactly_greedy (experiments.voracity_search.test_search.SearchTests.test_structural_off_is_exactly_greedy) ... ok
+test_three_part_composition (experiments.voracity_search.test_search.SearchTests.test_three_part_composition) ... ok
+test_unresolved_component_is_routed (experiments.voracity_search.test_search.SearchTests.test_unresolved_component_is_routed) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.079s
+
+OK

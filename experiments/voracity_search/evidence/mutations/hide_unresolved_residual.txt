@@ -1,0 +1,17 @@
+test_unresolved_component_is_routed (experiments.voracity_search.test_search.SearchTests.test_unresolved_component_is_routed) ... FAIL
+
+======================================================================
+FAIL: test_unresolved_component_is_routed (experiments.voracity_search.test_search.SearchTests.test_unresolved_component_is_routed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-mutations-eb9am60o\experiments\voracity_search\test_search.py", line 53, in test_unresolved_component_is_routed
+    self.assertEqual(result.route, "unresolved_residual")
+AssertionError: 'within_declared_noise_bound' != 'unresolved_residual'
+- within_declared_noise_bound
++ unresolved_residual
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

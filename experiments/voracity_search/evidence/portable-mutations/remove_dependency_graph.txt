@@ -1,0 +1,25 @@
+test_hidden_difference_needs_joint_proposal (experiments.voracity_search.test_search.SearchTests.test_hidden_difference_needs_joint_proposal) ... FAIL
+
+======================================================================
+FAIL: test_hidden_difference_needs_joint_proposal (experiments.voracity_search.test_search.SearchTests.test_hidden_difference_needs_joint_proposal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-mutations-57rd0fa6\experiments\voracity_search\test_search.py", line 14, in test_hidden_difference_needs_joint_proposal
+    self.assertEqual(result.fit.support, case.truth)
+AssertionError: Tuples differ: (3, 15) != (3, 11)
+
+First differing element 1:
+15
+11
+
+- (3, 15)
+?      ^
+
++ (3, 11)
+?      ^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

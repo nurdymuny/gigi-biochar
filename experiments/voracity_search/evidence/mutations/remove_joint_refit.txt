@@ -1,0 +1,28 @@
+test_shared_components_are_jointly_fitted (experiments.voracity_search.test_search.SearchTests.test_shared_components_are_jointly_fitted) ... FAIL
+
+======================================================================
+FAIL: test_shared_components_are_jointly_fitted (experiments.voracity_search.test_search.SearchTests.test_shared_components_are_jointly_fitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-mutations-eb9am60o\experiments\voracity_search\test_search.py", line 36, in test_shared_components_are_jointly_fitted
+    np.testing.assert_allclose(result.coefficients, case.coefficients[list(case.truth)], atol=1e-10)
+  File "C:\Users\nurdm\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\testing\_private\utils.py", line 1768, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\nurdm\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\testing\_private\utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-10
+
+Mismatched elements: 2 / 2 (100%)
+Mismatch at indices:
+ [0]: 0.11914522061843084 (ACTUAL), 4.196559437338057 (DESIRED)
+ [1]: -0.11914522061843044 (ACTUAL), -4.196559437338057 (DESIRED)
+Max absolute difference among violations: 4.07741422
+Max relative difference among violations: 0.97160883
+ ACTUAL: array([ 0.119145, -0.119145])
+ DESIRED: array([ 4.196559, -4.196559])
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (failures=1)

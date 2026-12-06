@@ -1,0 +1,21 @@
+test_minor_directions_are_preserved (experiments.voracity_search.test_search.SearchTests.test_minor_directions_are_preserved) ... FAIL
+
+======================================================================
+FAIL: test_minor_directions_are_preserved (experiments.voracity_search.test_search.SearchTests.test_minor_directions_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-mutations-eb9am60o\experiments\voracity_search\test_search.py", line 23, in test_minor_directions_are_preserved
+    self.assertEqual(result.fit.support, case.truth)
+AssertionError: Tuples differ: (4, 7, 8) != (7, 8, 12)
+
+First differing element 0:
+4
+7
+
+- (4, 7, 8)
++ (7, 8, 12)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

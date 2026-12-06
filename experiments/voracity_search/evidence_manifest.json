@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-06T23:25:41.796476+00:00",
+  "purpose": "Portable exact-input replay; original generator, source freeze and results unchanged",
+  "files": {
+    "evidence/first-run/decomposition_example.json": "4726904ae5273e86dad54acb11f4733b2dd4c723e32466ba391bc6b82a30577a",
+    "evidence/first-run/results.json": "f925982ef66a1fe407ae6c27caea2a8166e2df630a4f1cf9d402dd6d02812ed4",
+    "evidence/inputs.npz": "5ac82e59cb9f6a37616bb230c429a2f16136e18fffa5aafa925166eb74a7ec9f",
+    "evidence/mutations/baseline.txt": "eac48afe9595dcae0a2d6b48fe6ed26b6b609b6ea49f32bff220423bf110ad55",
+    "evidence/mutations/drop_minor_svd_directions.txt": "22f1958e319f3ed524da22f2979c2d099f0fa6238ef5908e9b979b8c81233662",
+    "evidence/mutations/hide_unresolved_residual.txt": "1666572a6636ac8a35a7bb2967a9b8469617978c015aca214f4436453d857e06",
+    "evidence/mutations/remove_dependency_graph.txt": "27884ed587ad6023c2dff9cfd5ea660c879447f1e4c538ae54502ec0640ef5f5",
+    "evidence/mutations/remove_greedy_safeguard.txt": "9eb30ac6df42dd4186fc268235896168d15ee662db98f4d223042186bdd1edc1",
+    "evidence/mutations/remove_joint_refit.txt": "c464e268235f2c226ac4b1390460f9f457dddc566fdc021abcfef4ee6cd67599",
+    "evidence/mutations/restored.txt": "ecc6fc9c4e05841330063143f241685a862eedbc28b7e28cfc65557648ac8de3",
+    "evidence/mutations/summary.json": "3933e2d2142e83f26d38f17e9174a35c8e092ed8b18bb04094f186244a32ea8a",
+    "evidence/portable-mutations/baseline.txt": "22b2b0d16338c2f7292e02e2d0a4c1c94128261e7df03e8c2692e9dd4dcb7fae",
+    "evidence/portable-mutations/drop_minor_svd_directions.txt": "09b641d60db401fbec5066fc9dbea805b358a803a03174f4fc2133b129824785",
+    "evidence/portable-mutations/hide_unresolved_residual.txt": "695b6e1a7b97ba19a12f5c08e569a0756aab3fa4131cacf4bff1d677fc86dbeb",
+    "evidence/portable-mutations/remove_dependency_graph.txt": "c0e54dc2afdeff1e8b29c8d16d6a107afeb41154104ac1495263134d9ab02e2e",
+    "evidence/portable-mutations/remove_greedy_safeguard.txt": "fa6c13a6ecf86def76017848797c0b2e71d3fba74896beb9d3f619a8ea46a665",
+    "evidence/portable-mutations/remove_joint_refit.txt": "b74bd3b09ac3c4ae8c6704a99b1a757172d400553ebef57c28bb5398d771b82a",
+    "evidence/portable-mutations/restored.txt": "b43f6aa7138831169aa7f9bc0afff45bb475de096c54451ba797687484ddc892",
+    "evidence/portable-mutations/summary.json": "61bcd67189738e60b112d0db9f98270dc5ebd82d7ca3d63ec9dfb4e25fd0e7cc",
+    "evidence/portable-run/decomposition_example.json": "4726904ae5273e86dad54acb11f4733b2dd4c723e32466ba391bc6b82a30577a",
+    "evidence/portable-run/results.json": "d36bfa854c2a2b35b9618aaeab2c6ce952b28068353e34fe35aec6fe45839192"
+  },
+  "freeze_sha256": "234e2f61cedfce0e892b451d7e8ab56b056ce17a3b62ac69e4be08280cf4184d",
+  "updated_utc": "2026-12-06T23:27:44.990168+00:00",
+  "amendment_sha256": "87098841a412b6d21cfc77faf79006a9784c65551885def4a0d380c3b34c2323"
+}

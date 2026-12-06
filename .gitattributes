@@ -23,3 +23,7 @@ data/source/table1.html -text
 # Preserve the Voracity protocols, source and evidence fingerprints.
 /experiments/measurement_design/** -text whitespace=cr-at-eol
 /experiments/measurement_design/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve V1 frozen source, exact NumPy arrays and removal-control receipts.
+/experiments/voracity_search/** -text whitespace=cr-at-eol
+/experiments/voracity_search/**/*.txt whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

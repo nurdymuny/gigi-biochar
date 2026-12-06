@@ -1,0 +1,21 @@
+test_completed_baseline_cannot_be_displaced_by_worse_fit (experiments.voracity_search.test_search.SearchTests.test_completed_baseline_cannot_be_displaced_by_worse_fit) ... FAIL
+
+======================================================================
+FAIL: test_completed_baseline_cannot_be_displaced_by_worse_fit (experiments.voracity_search.test_search.SearchTests.test_completed_baseline_cannot_be_displaced_by_worse_fit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-mutations-57rd0fa6\experiments\voracity_search\test_search.py", line 46, in test_completed_baseline_cannot_be_displaced_by_worse_fit
+    self.assertEqual(selected.support, baseline.support)
+AssertionError: Tuples differ: (0,) != (0, 16)
+
+Second tuple contains 1 additional elements.
+First extra element 1:
+16
+
+- (0,)
++ (0, 16)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-12-06T23:23:22.599770+00:00",
+  "records": [
+    {
+      "name": "baseline",
+      "gate": "",
+      "expected_result_observed": true,
+      "exit_code": 0,
+      "source_sha256": "be6609afe3f945abe7f2658c30301c776c4decd187e340e7cd3ac22243fea6f2"
+    },
+    {
+      "name": "remove_dependency_graph",
+      "gate": "test_hidden_difference_needs_joint_proposal",
+      "expected_result_observed": true,
+      "exit_code": 1,
+      "source_sha256": "8882fa0c27f0acac11dc8e1fe36af128ccc16172cb14145833d1285c9ad8681b"
+    },
+    {
+      "name": "drop_minor_svd_directions",
+      "gate": "test_minor_directions_are_preserved",
+      "expected_result_observed": true,
+      "exit_code": 1,
+      "source_sha256": "e51b93ebbb372d42f0c7c7b5c18f27fa32a21bd2f1e6220df3e6253f0e09492a"
+    },
+    {
+      "name": "remove_joint_refit",
+      "gate": "test_shared_components_are_jointly_fitted",
+      "expected_result_observed": true,
+      "exit_code": 1,
+      "source_sha256": "999d3d7d406cea413bd082b29f7855e5d42e4af6de07119ccf413fdad5f92f7e"
+    },
+    {
+      "name": "remove_greedy_safeguard",
+      "gate": "test_completed_baseline_cannot_be_displaced_by_worse_fit",
+      "expected_result_observed": true,
+      "exit_code": 1,
+      "source_sha256": "69cd27bb198b4dce89b2fc6c7dc2fe8080cf23801bf03566a291959173e22bb0"
+    },
+    {
+      "name": "hide_unresolved_residual",
+      "gate": "test_unresolved_component_is_routed",
+      "expected_result_observed": true,
+      "exit_code": 1,
+      "source_sha256": "f882f47792a7ec61d231a7e54dc77fcd9206a749f17bd032b929f2fc78ae4a51"
+    },
+    {
+      "name": "restored",
+      "gate": "",
+      "expected_result_observed": true,
+      "exit_code": 0,
+      "source_sha256": "be6609afe3f945abe7f2658c30301c776c4decd187e340e7cd3ac22243fea6f2"
+    }
+  ],
+  "original_untouched": true,
+  "mechanism_removals_caught": 5
+}

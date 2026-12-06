@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-06T23:26:31.546767+00:00",
+  "original_freeze_sha256": "234e2f61cedfce0e892b451d7e8ab56b056ce17a3b62ac69e4be08280cf4184d",
+  "reason": "Post-score portability repair: OMP raw argmax broke exact correlation ties differently for C and Fortran memory layouts. Use the same declared 1e-12 lexicographic tie rule in OMP and its independent reference; add layout regression assertions. No changes to Voracity, fixtures, thresholds, budgets or quality scores. Preserve first run; rerun unchanged cohort and all source removals. Runner accepts this explicit source amendment.",
+  "source_changes": {
+    "algorithm.py": {
+      "before": "be6609afe3f945abe7f2658c30301c776c4decd187e340e7cd3ac22243fea6f2",
+      "after": "d503f71b9fd03570bbbb5eac13cbff94922c24f245eb9a7acb463c95105610d7"
+    },
+    "reference.py": {
+      "before": "3ea1225699d39d737a3d1c364a5487ca85bb431f477a79b432b1f1efbbc16788",
+      "after": "75a90a3b4f34c90f1d62516e26e10baba873b962ce9e05efcbb84836e6b7b929"
+    },
+    "test_search.py": {
+      "before": "e6ef229ffb229e24914118df3daca6af653fc751495fb8a20f485aa50b9f0500",
+      "after": "2ebba6d23a442cde5577c8efd751a15c2732f5da33707c0eeca07c12d34afc46"
+    },
+    "run.py": {
+      "before": "1f16db3f000d9577e2baef6ab17b96a2ead345d1b7bba0881c3b8c8354ef93c2",
+      "after": "37b17a4f44a8f9fd9462f3ec54b27bbecf18c8524381ab76ae1ed10237fb1b60"
+    }
+  }
+}
