@@ -1,0 +1,25 @@
+{
+  "note": "Readable JSON uses LF; ZIP archives preserve original evidence bytes. Original failure evidence is unchanged.",
+  "files": [
+    {
+      "path": "engine_verification.zip",
+      "bytes": 80597,
+      "sha256": "981d3214a2c603b6fe96c1212659cc6a1121289973041f9292de280a6ac7fe6f"
+    },
+    {
+      "path": "raw_run.zip",
+      "bytes": 1095477,
+      "sha256": "2b5ebcda76760ba3a4e38af8cfc3c3f17aebb469c2a2b9d6e38666a9f4b00493"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 31740,
+      "sha256": "b6c8092ddee7e08c0ffab7ed1b9af5ba2fc3bb40352727a0a3795466a9292371"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 8438,
+      "sha256": "61b6fb14384e7e6ebc09430ff331e2ecd7b7d4df56ec0b8730a76e292a95c4a4"
+    }
+  ]
+}

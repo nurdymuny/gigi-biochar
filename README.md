@@ -16,12 +16,14 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
-**New software comparison:** the [paired 40-corrupted / 40-valid package
-benchmark](benchmarks/package_benchmark/RESULTS.md) found identical error
-detection with GIGI and SQLite/SciPy using shared validators. It also exposed
-an acknowledged-transaction persistence failure in the tested GIGI build.
+**New software comparison:** the [unchanged 40-corrupted / 40-valid package
+benchmark now passes after a GIGI transaction repair](benchmarks/package_benchmark/REPAIRED_RESULTS.md).
+GIGI now recovers all 650 committed artifact records after restart; the original
+build recovered none. Both GIGI and SQLite/SciPy still catch 40/40 planted faults
+and accept 40/40 valid packages using shared validators. This fixes reliability;
+it does not demonstrate better scientific error detection than SQLite/SciPy.
 The [reproduction guide](benchmarks/package_benchmark/README.md) preserves
-the frozen inputs, both runs, mechanism-removal controls and a minimal reproducer.
+the frozen inputs, the original failure, repaired results and mechanism-removal controls.
 
 A reproducible secondary analysis of **36 published biochar formulations and 540 archived isotherm observations**, with a scientific LaTeX research note, technical drawings, complete source provenance, and verified database queries.
 
