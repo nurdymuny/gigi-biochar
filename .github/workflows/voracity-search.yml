@@ -23,6 +23,7 @@ jobs:
       - run: python -m pip install -r experiments/voracity_search/requirements.txt
       - run: python -m unittest experiments.voracity_search.test_search -v
       - run: python -m experiments.voracity_search.verify
+      - run: python -m experiments.voracity_search.review_checks --output build/voracity-review-equations.json
       - run: python -m experiments.voracity_search.mutations --output build/voracity-mutations
       - run: python -m experiments.voracity_search.verify --benchmark-output build/voracity-replay.json
       - run: python -m experiments.voracity_search.report --results build/voracity-replay.json --output build/voracity-report

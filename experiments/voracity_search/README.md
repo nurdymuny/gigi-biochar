@@ -1,5 +1,9 @@
 # Voracity V1: find the parts hidden in a mixture
 
+**For mathematical review:** the [method and algorithm breakdown](MATHEMATICAL_METHOD.md)
+provides the full derivation, exact pseudocode, source mapping, numerical
+contracts, complexity, benchmark interpretation and reproducible counterexamples.
+
 **Yes, this prototype beats a defined vanilla greedy search on a toy problem.**
 Across 140 planted mixtures, Voracity finds the complete correct set of parts
 in 120 cases; greedy does so in 40. It improves both reconstruction accuracy

@@ -25,6 +25,9 @@ recovers all 140, including the 20 cases Voracity misses. The
 speed, accuracy, component recall, and five source-removal controls. This is
 a bounded linear decomposition prototype, not real biochar evidence or a
 native GIGI endpoint.
+The [mathematical review packet](experiments/voracity_search/MATHEMATICAL_METHOD.md)
+traces the method to its source and includes derivations, pseudocode, costs,
+guarantees and counterexamples for evaluating possible improvements.
 
 **Voracity measurement selection:** GIGI can now recommend a next measurement
 or complementary pair from declared model predictions and update the choice
