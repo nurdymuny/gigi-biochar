@@ -1,0 +1,3714 @@
+{
+  "backend": "both",
+  "binary_sha256": "f367309eaad8327c15f13252897a07d72f44fbac5408e5e08e805658e2df586e",
+  "decision_metrics": {
+    "gigi": {
+      "candidate_decisions": 103,
+      "incorrect_fields": 0,
+      "incorrect_status": 0,
+      "missed_eligible": 0,
+      "stale_revision": 0,
+      "unsupported_satisfied": 0
+    },
+    "sqlite": {
+      "candidate_decisions": 103,
+      "incorrect_fields": 0,
+      "incorrect_status": 0,
+      "missed_eligible": 0,
+      "stale_revision": 0,
+      "unsupported_satisfied": 0
+    }
+  },
+  "errors": 0,
+  "failures": 0,
+  "frozen_inputs": {
+    "data/processed/capture_records.json": "edab8b64f30c3de31628b91b2d4818b03970c16c82b3e0f5d2013f0fcfd17397",
+    "data/processed/isotherm_records.json": "655e7278b55f9021aacfb1b456ad568d7f13b8eec50aef54acd5705d48aff151",
+    "data/processed/wang_kinetics.json": "519f8eee03227a427357b018d7c1d6facfe1f9ad14f4009830f755bb9beb1aa5",
+    "experiments/cycle_screening_c2/PROTOCOL.md": "54ed1ca2bd5c6ffa36e61f17b90a591c02e69396c5a77791d38e7bf2552a68f0"
+  },
+  "gate": null,
+  "http_calls": 80,
+  "passed": true,
+  "results": {
+    "decisions": {
+      "gigi": {
+        "failure_precedence_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "initial_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "missing_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "release_missing_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "reveal_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "reveal_2": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "sat"
+          }
+        },
+        "scope_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "padilla_capacity": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "padilla_capacity": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "signed_isotherms_1": {
+          "actual": {
+            "evidence": {
+              "1": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "10": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "11": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "12": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "13": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "14": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "15": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "16": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "17": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "18": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "19": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "2": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "20": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "21": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "22": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "23": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "24": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "25": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "26": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "27": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "28": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "29": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "3": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "30": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "31": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "32": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "33": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "34": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "35": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "36": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "4": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "5": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "6": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "7": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "8": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "9": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "1": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "10": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "11": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "12": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "13": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "14": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "15": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "16": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "17": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "18": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "19": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "2": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "20": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "21": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "22": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "23": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "24": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "25": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "26": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "27": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "28": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "29": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "3": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "30": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "31": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "32": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "33": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "34": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "35": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "36": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "4": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "5": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "6": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "7": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "8": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "9": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "units_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "withdraw_restore_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "withdraw_restore_2": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "unmeasured"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "unmeasured"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "unknown"
+          }
+        },
+        "withdraw_restore_3": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 3,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 3,
+            "verdict": "sat"
+          }
+        }
+      },
+      "sqlite": {
+        "failure_precedence_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "initial_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "missing_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "release_missing_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "release": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "reveal_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "unknown"
+          }
+        },
+        "reveal_2": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "sat"
+          }
+        },
+        "scope_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "padilla_capacity": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "padilla_capacity": {
+                "fields": {
+                  "q": "unmeasured",
+                  "support": "satisfied"
+                },
+                "status": "unmeasured"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "signed_isotherms_1": {
+          "actual": {
+            "evidence": {
+              "1": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "10": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "11": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "12": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "13": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "14": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "15": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "16": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "17": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "18": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "19": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "2": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "20": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "21": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "22": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "23": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "24": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "25": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "26": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "27": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "28": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "29": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "3": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "30": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "31": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "32": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "33": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "34": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "35": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "36": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "4": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "5": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "6": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "7": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "8": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "9": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "1": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "10": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "11": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "12": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "13": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "14": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "15": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "16": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "17": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "18": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "19": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "2": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "20": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "21": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "22": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "23": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "24": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "25": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "26": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "27": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "28": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "29": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "3": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "30": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "31": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "32": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "33": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "34": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "35": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "36": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "4": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "5": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "6": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "7": {
+                "fields": {
+                  "q": "failed"
+                },
+                "status": "failed"
+              },
+              "8": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "9": {
+                "fields": {
+                  "q": "satisfied"
+                },
+                "status": "satisfied"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "units_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "withdraw_restore_1": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 1,
+            "verdict": "sat"
+          }
+        },
+        "withdraw_restore_2": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "unmeasured"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "unknown"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "unmeasured"
+                },
+                "status": "unmeasured"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 2,
+            "verdict": "unknown"
+          }
+        },
+        "withdraw_restore_3": {
+          "actual": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 3,
+            "verdict": "sat"
+          },
+          "expected": {
+            "evidence": {
+              "Al-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Ca-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "Fe-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              },
+              "La-BC": {
+                "fields": {
+                  "q": "satisfied",
+                  "support": "satisfied"
+                },
+                "status": "satisfied"
+              },
+              "Mg-BC": {
+                "fields": {
+                  "q": "failed",
+                  "support": "satisfied"
+                },
+                "status": "failed"
+              }
+            },
+            "revision": 3,
+            "verdict": "sat"
+          }
+        }
+      }
+    },
+    "predictions": {
+      "gigi": [
+        {
+          "carry_forward": 3.78,
+          "carry_forward_mae": 2.9040000000000004,
+          "mae": 3.2881105340544297,
+          "material": "Al-BC",
+          "max_reference_difference": 8.881784197001252e-16,
+          "model": {
+            "amplitude": 3.3959954665372813,
+            "near_bound": false,
+            "rate": 1.0971955402866287,
+            "training_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "training_sse": 0.53334046292726
+          },
+          "observed": [
+            4.05,
+            5.23,
+            6.55,
+            8.34,
+            9.25
+          ],
+          "predicted": [
+            3.395471963323575,
+            3.395988966804874,
+            3.3959954665248415,
+            3.3959954665372813,
+            3.3959954665372813
+          ],
+          "rmse": 3.8066336288789544,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": -0.37,
+          "carry_forward_mae": 0.198,
+          "mae": 0.27685657024197485,
+          "material": "BC",
+          "max_reference_difference": 5.551115123125783e-17,
+          "model": {
+            "amplitude": -0.2385723829300419,
+            "near_bound": true,
+            "rate": 19.999999999999996,
+            "training_ids": [
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67
+            ],
+            "training_sse": 0.10688769485830668
+          },
+          "observed": [
+            -0.21,
+            -0.46,
+            -0.43,
+            -0.65,
+            -0.77
+          ],
+          "predicted": [
+            -0.23857238293004196,
+            -0.23857238293004196,
+            -0.23857238293004196,
+            -0.23857238293004196,
+            -0.23857238293004196
+          ],
+          "rmse": 0.32807898424531295,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.56,
+          "carry_forward_mae": 0.2039999999999992,
+          "mae": 1.1747717547347931,
+          "material": "Ca-BC",
+          "max_reference_difference": 3.552713678800501e-15,
+          "model": {
+            "amplitude": 8.589228252407088,
+            "near_bound": false,
+            "rate": 2.4123031042052476,
+            "training_ids": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "training_sse": 4.573296451928808
+          },
+          "observed": [
+            9.62,
+            9.76,
+            9.79,
+            9.82,
+            9.83
+          ],
+          "predicted": [
+            8.589228216699977,
+            8.589228252404787,
+            8.58922825240709,
+            8.58922825240709,
+            8.58922825240709
+          ],
+          "rmse": 1.1772309347217869,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 7.57,
+          "carry_forward_mae": 1.0059999999999998,
+          "mae": 1.7237192090177076,
+          "material": "Fe-BC",
+          "max_reference_difference": 8.881784197001252e-16,
+          "model": {
+            "amplitude": 6.852280790983918,
+            "near_bound": false,
+            "rate": 3.4325402757568786,
+            "training_ids": [
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "training_sse": 1.3478490428838228
+          },
+          "observed": [
+            8.06,
+            8.5,
+            8.82,
+            8.75,
+            8.75
+          ],
+          "predicted": [
+            6.852280790975791,
+            6.852280790983918,
+            6.852280790983918,
+            6.852280790983918,
+            6.852280790983918
+          ],
+          "rmse": 1.7463195330565808,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.91,
+          "carry_forward_mae": 0.011999999999999744,
+          "mae": 0.017951291553906047,
+          "material": "La-BC",
+          "max_reference_difference": 3.552713678800501e-15,
+          "model": {
+            "amplitude": 9.880081180743487,
+            "near_bound": false,
+            "rate": 10.20122126760903,
+            "training_ids": [
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43
+            ],
+            "training_sse": 0.001192791963746774
+          },
+          "observed": [
+            9.89,
+            9.88,
+            9.91,
+            9.9,
+            9.91
+          ],
+          "predicted": [
+            9.88008118074349,
+            9.88008118074349,
+            9.88008118074349,
+            9.88008118074349,
+            9.88008118074349
+          ],
+          "rmse": 0.021379524867206,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.28,
+          "carry_forward_mae": 0.4220000000000006,
+          "mae": 1.7347438934468358,
+          "material": "Mg-BC",
+          "max_reference_difference": 1.7763568394002505e-14,
+          "model": {
+            "amplitude": 11.643407246524024,
+            "near_bound": false,
+            "rate": 0.33255490418573586,
+            "training_ids": [
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55
+            ],
+            "training_sse": 10.683349372244859
+          },
+          "observed": [
+            9.54,
+            9.56,
+            9.86,
+            9.73,
+            9.82
+          ],
+          "predicted": [
+            10.82932926343106,
+            11.428149410487443,
+            11.639427660910115,
+            11.64340588634643,
+            11.64340724605913
+          ],
+          "rmse": 1.7495514305525526,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        }
+      ],
+      "sqlite": [
+        {
+          "carry_forward": 3.78,
+          "carry_forward_mae": 2.9040000000000004,
+          "mae": 3.2881105340544297,
+          "material": "Al-BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": 3.3959954665372813,
+            "near_bound": false,
+            "rate": 1.0971955402866287,
+            "training_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "training_sse": 0.53334046292726
+          },
+          "observed": [
+            4.05,
+            5.23,
+            6.55,
+            8.34,
+            9.25
+          ],
+          "predicted": [
+            3.3954719633235744,
+            3.395988966804873,
+            3.3959954665248415,
+            3.3959954665372813,
+            3.3959954665372813
+          ],
+          "rmse": 3.8066336288789544,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": -0.37,
+          "carry_forward_mae": 0.198,
+          "mae": 0.27685657024197485,
+          "material": "BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": -0.2385723829300419,
+            "near_bound": true,
+            "rate": 19.999999999999996,
+            "training_ids": [
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67
+            ],
+            "training_sse": 0.10688769485830668
+          },
+          "observed": [
+            -0.21,
+            -0.46,
+            -0.43,
+            -0.65,
+            -0.77
+          ],
+          "predicted": [
+            -0.2385723829300419,
+            -0.2385723829300419,
+            -0.2385723829300419,
+            -0.2385723829300419,
+            -0.2385723829300419
+          ],
+          "rmse": 0.32807898424531295,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.56,
+          "carry_forward_mae": 0.2039999999999992,
+          "mae": 1.1747717547347958,
+          "material": "Ca-BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": 8.589228252407088,
+            "near_bound": false,
+            "rate": 2.4123031042052476,
+            "training_ids": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "training_sse": 4.573296451928808
+          },
+          "observed": [
+            9.62,
+            9.76,
+            9.79,
+            9.82,
+            9.83
+          ],
+          "predicted": [
+            8.589228216699976,
+            8.589228252404785,
+            8.589228252407086,
+            8.589228252407086,
+            8.589228252407088
+          ],
+          "rmse": 1.1772309347217893,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 7.57,
+          "carry_forward_mae": 1.0059999999999998,
+          "mae": 1.7237192090177078,
+          "material": "Fe-BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": 6.852280790983918,
+            "near_bound": false,
+            "rate": 3.4325402757568786,
+            "training_ids": [
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "training_sse": 1.3478490428838228
+          },
+          "observed": [
+            8.06,
+            8.5,
+            8.82,
+            8.75,
+            8.75
+          ],
+          "predicted": [
+            6.85228079097579,
+            6.852280790983918,
+            6.852280790983918,
+            6.852280790983918,
+            6.852280790983918
+          ],
+          "rmse": 1.7463195330565808,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.91,
+          "carry_forward_mae": 0.011999999999999744,
+          "mae": 0.017951291553908177,
+          "material": "La-BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": 9.880081180743487,
+            "near_bound": false,
+            "rate": 10.20122126760903,
+            "training_ids": [
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43
+            ],
+            "training_sse": 0.001192791963746774
+          },
+          "observed": [
+            9.89,
+            9.88,
+            9.91,
+            9.9,
+            9.91
+          ],
+          "predicted": [
+            9.880081180743487,
+            9.880081180743487,
+            9.880081180743487,
+            9.880081180743487,
+            9.880081180743487
+          ],
+          "rmse": 0.021379524867208975,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        },
+        {
+          "carry_forward": 9.28,
+          "carry_forward_mae": 0.4220000000000006,
+          "mae": 1.7347438934468316,
+          "material": "Mg-BC",
+          "max_reference_difference": 0.0,
+          "model": {
+            "amplitude": 11.643407246524024,
+            "near_bound": false,
+            "rate": 0.33255490418573586,
+            "training_ids": [
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55
+            ],
+            "training_sse": 10.683349372244859
+          },
+          "observed": [
+            9.54,
+            9.56,
+            9.86,
+            9.73,
+            9.82
+          ],
+          "predicted": [
+            10.829329263431042,
+            11.42814941048744,
+            11.639427660910115,
+            11.643405886346429,
+            11.64340724605913
+          ],
+          "rmse": 1.749551430552549,
+          "times_h": [
+            8.0,
+            12.0,
+            24.0,
+            48.0,
+            72.0
+          ]
+        }
+      ]
+    }
+  },
+  "scope": "retrospective real-data C2; simulated evidence events; no cycle certificate",
+  "source_sha256": {
+    "experiments/cycle_screening_c2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening_c2/backends.py": "7e03c14760ce41af13518eb4749973e50a9223eab7ceb57d336af1453e5c07a8",
+    "experiments/cycle_screening_c2/check_mutations.py": "b379bf220b734fb3309f4bb387965868748b43ed97f5cf6f57110031b22040f7",
+    "experiments/cycle_screening_c2/core.py": "604c2151a02c0e0125d4f05267f2c96f428055371e5ab3a79b6bc776ba953b43",
+    "experiments/cycle_screening_c2/run_c2.py": "d59477780270a59c5865ddc6fc5138df89603a265b5458de548fdb0613f8ed5e",
+    "experiments/cycle_screening_c2/test_c2.py": "ee289d29a8a5934add688423052791026b5d2232b826a2c42b0c9dc3444e6e9b"
+  },
+  "tests_run": 12,
+  "versions": {
+    "numpy": "2.4.0",
+    "python": "3.12.10",
+    "scipy": "1.16.3"
+  }
+}

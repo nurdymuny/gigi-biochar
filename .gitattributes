@@ -15,3 +15,7 @@ data/source/table1.html -text
 # Preserve the C1 source and evidence bytes used by the archived fingerprints.
 /experiments/cycle_screening_c1/** -text whitespace=cr-at-eol
 /experiments/cycle_screening_c1/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve C2 protocol, source and recorded evidence fingerprints.
+/experiments/cycle_screening_c2/** -text whitespace=cr-at-eol
+/experiments/cycle_screening_c2/**/*.log whitespace=cr-at-eol,-blank-at-eof

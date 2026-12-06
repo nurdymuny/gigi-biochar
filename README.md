@@ -16,6 +16,15 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Real-data C2:** the [paired GIGI versus SQLite/SciPy experiment](experiments/cycle_screening_c2/README.md)
+uses the published biochar measurements. Both workflows make the same 103
+candidate decisions with no unsupported approvals. The early one-rate uptake
+fit predicts later measurements worse than carrying forward the 6 h mean
+(average absolute error 1.37 versus 0.79 mg/g). All 15 new source-removal
+mutations are caught. This validates the safeguards while exposing a model
+limitation; it demonstrates no incremental prediction or decision-quality
+advantage for GIGI on this benchmark.
+
 **Cycle-screening C1:** the [live-engine comparison](experiments/cycle_screening_c1/README.md)
 now passes all 23 checks against independent SciPy calculations. GIGI carries
 phosphorus and elapsed time through the same toy experiments; the largest

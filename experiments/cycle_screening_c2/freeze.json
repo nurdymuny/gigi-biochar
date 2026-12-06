@@ -1,0 +1,9 @@
+{
+  "stage": "before first scoring; retrospective data already inspected",
+  "sha256": {
+    "data/processed/wang_kinetics.json": "519f8eee03227a427357b018d7c1d6facfe1f9ad14f4009830f755bb9beb1aa5",
+    "data/processed/isotherm_records.json": "655e7278b55f9021aacfb1b456ad568d7f13b8eec50aef54acd5705d48aff151",
+    "data/processed/capture_records.json": "edab8b64f30c3de31628b91b2d4818b03970c16c82b3e0f5d2013f0fcfd17397",
+    "experiments/cycle_screening_c2/PROTOCOL.md": "54ed1ca2bd5c6ffa36e61f17b90a591c02e69396c5a77791d38e7bf2552a68f0"
+  }
+}
