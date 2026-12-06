@@ -1,0 +1,25 @@
+primary gigi completed 80 packages
+primary sqlite completed 80 packages
+clean_replay sqlite completed 80 packages
+clean_replay gigi completed 80 packages
+without_atomic_batch gigi completed 80 packages
+without_atomic_batch sqlite completed 80 packages
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\nurdm\AppData\Local\DavisGeometric\biochar-package-benchmark\source\benchmarks\package_benchmark\run.py", line 201, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\nurdm\AppData\Local\DavisGeometric\biochar-package-benchmark\source\benchmarks\package_benchmark\run.py", line 184, in main
+    reread={p['case_id']:evaluate(store.read(p['case_id'])) for p in packages}
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nurdm\AppData\Local\DavisGeometric\biochar-package-benchmark\source\benchmarks\package_benchmark\common.py", line 140, in evaluate
+    reasons=validate(rows)
+            ^^^^^^^^^^^^^^
+  File "C:\Users\nurdm\AppData\Local\DavisGeometric\biochar-package-benchmark\source\benchmarks\package_benchmark\common.py", line 135, in validate
+    if not check(o): reasons.append(name.upper())
+           ^^^^^^^^
+  File "C:\Users\nurdm\AppData\Local\DavisGeometric\biochar-package-benchmark\source\benchmarks\package_benchmark\common.py", line 37, in check_units
+    return math.isclose(normalized_feed(o['source']),o['analysis']['feed_mg_h'],rel_tol=1e-11,abs_tol=1e-12)
+                                        ~^^^^^^^^^^
+KeyError: 'source'

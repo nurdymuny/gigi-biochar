@@ -125,8 +125,8 @@ def write(directory):
     if directory.exists(): raise FileExistsError('Never overwrite an existing corpus')
     directory.mkdir(parents=True)
     corpus,oracle=make()
-    (directory/'packages.json').write_text(canonical(corpus)+'\n',encoding='utf-8')
-    (directory/'oracle.json').write_text(canonical(oracle)+'\n',encoding='utf-8')
+    (directory/'packages.json').write_text(canonical(corpus)+'\n',encoding='utf-8',newline='\n')
+    (directory/'oracle.json').write_text(canonical(oracle)+'\n',encoding='utf-8',newline='\n')
 
 
 if __name__=='__main__':

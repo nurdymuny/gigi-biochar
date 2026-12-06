@@ -1,4 +1,4 @@
-# Paired package benchmark v1: frozen execution plan
+# Paired package benchmark: frozen execution plan
 
 This is a synthetic software benchmark, not a biochar experiment. It implements
 the eight-family, 40-corrupted/40-valid comparison in `protocol_snapshot.txt`.
@@ -112,3 +112,21 @@ outputs without changing the evaluator.
 All comparisons concern this limited workflow. A tie supports no incremental
 GIGI error-detection advantage here. It neither establishes that GIGI is useless
 nor measures geometry, large-scale queries, concurrent users, or operator effort.
+
+## Amendment v2 — 6 December 2026, after the preserved v1 run
+
+The initial run emitted both arms' primary, replay and ablation decisions, but
+the restart scorer stopped on the first missing GIGI artifact (`KeyError:
+source`). V2 records each missing/failed case as an operational failure and
+finishes restart accounting for all three run modes. No scientific checker,
+model, expected decision or package content changes. The runner's overall
+acceptance still fails if durable replay fails. A separate two-record probe
+distinguishes transaction persistence from rollback-control interference.
+
+The v1 JSON writer also used Windows CRLF while the repository normalizes to
+LF. V2 explicitly writes LF so frozen hashes survive a clean Git checkout.
+V1 exact input bytes and its results are preserved in `evidence/v1/`; its
+original evaluator is also at commit `a6ba5bb`. V2 uses `frozen_v2/` and a new
+output directory. Its decoded packages and oracle must equal v1 exactly.
+This amendment improves failure accounting and portable reproduction, not
+the scientific detection result. Engine code remains unchanged for comparison.

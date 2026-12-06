@@ -122,7 +122,7 @@ def mutations(stores,packages,oracle,out):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--gigi-repo',type=Path,required=True); p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--corpus',type=Path,default=HERE/'frozen_v1'); args=p.parse_args()
+    p.add_argument('--corpus',type=Path,default=HERE/'frozen_v2'); args=p.parse_args()
     out=args.output.resolve()
     if out.exists(): raise FileExistsError('Use a new output directory; never overwrite a run')
     manifest=json.loads((args.corpus/'manifest.json').read_text())
@@ -177,14 +177,31 @@ def main():
             # Restart/reopen actual databases, then read and re-evaluate without writes.
             initial_stores['sqlite'].close(); open_sql.remove(initial_stores['sqlite'])
             engine.stop(); engine.start()
-            reopened={'sqlite':SQLiteStore(out/'primary.sqlite'),'gigi':GigiStore(engine.url,engine.key,'benchmark_primary',receipts,create=False)}
-            open_sql.append(reopened['sqlite'])
-            report['restart_equivalent']={}
-            for arm,store in reopened.items():
-                reread={p['case_id']:evaluate(store.read(p['case_id'])) for p in packages}
-                report['restart_equivalent'][arm]=equivalent(reread,all_outcomes['primary'][arm]) and equivalent(store.decisions(),all_outcomes['primary'][arm])
+            report['restart_details']={}
+            for run in all_outcomes:
+                reopened={'sqlite':SQLiteStore(out/(run+'.sqlite')),'gigi':GigiStore(engine.url,engine.key,'benchmark_'+run,receipts,create=False)}
+                open_sql.append(reopened['sqlite'])
+                report['restart_details'][run]={}
+                for arm,store in reopened.items():
+                    reread={}; record_count=0; missing=[]; record_match=True
+                    for package in packages:
+                        case=package['case_id']
+                        try:
+                            rows=store.read(case); record_count+=len(rows)
+                            if not rows: missing.append(case)
+                            record_match &= equivalent(sorted(rows,key=lambda r:r['rid']),sorted(package['records'],key=lambda r:r['rid']))
+                            reread[case]=evaluate(rows)
+                        except Exception as error:
+                            record_match=False
+                            reread[case]={'decision':'operational_failure','reasons':[],'scored_result':None,'error':f'{type(error).__name__}: {error}'}
+                    stored=store.decisions()
+                    report['restart_details'][run][arm]={'records_returned':record_count,'expected_records':sum(len(p['records']) for p in packages),
+                        'missing_cases':missing,'records_equal':record_match,'decisions_equal':equivalent(stored,all_outcomes[run][arm]),
+                        'recomputed_equal':equivalent(reread,all_outcomes[run][arm]),'replay_scores':score(reread,oracle)}
+            report['restart_equivalent']={arm:all(report['restart_details']['primary'][arm][k] for k in ['records_equal','decisions_equal','recomputed_equal']) for arm in initial_stores}
             report['detection_difference_gigi_minus_sqlite']=report['runs']['primary']['gigi']['caught']/40-report['runs']['primary']['sqlite']['caught']/40
             report['comparison_eligible']=all(report['runs']['primary'][arm]['false_refusals']==0 and report['runs']['primary'][arm]['operational_failures']==0 for arm in initial_stores)
+            report['overall_acceptance']=all(report['restart_equivalent'].values()) and all(c['behavioral_gate_fails_after_removal'] for c in report['validator_mutations']) and all(c['pass'] for c in report['rollback_controls']) and all(report['clean_replay_equivalent'].values())
             report['completed']=True
     finally:
         engine.stop()
