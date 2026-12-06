@@ -110,7 +110,7 @@ Q 142.21956 327.315129 148.81956 327.315129
 z
 " style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
     </g>
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="220.909091" y="318.427473" transform="rotate(-0 220.909091 318.427473)">Observed low â†’ left assay</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="220.909091" y="318.427473" transform="rotate(-0 220.909091 318.427473)">Observed low → left assay</text>
    </g>
    <g id="text_6">
     <g id="patch_7">
@@ -126,7 +126,7 @@ Q 527.809446 327.315129 534.409446 327.315129
 z
 " style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
     </g>
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="613.112727" y="318.427473" transform="rotate(-0 613.112727 318.427473)">Observed high â†’ right assay</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="613.112727" y="318.427473" transform="rotate(-0 613.112727 318.427473)">Observed high → right assay</text>
    </g>
    <g id="patch_8">
     <path d="M 240.415526 121.76544

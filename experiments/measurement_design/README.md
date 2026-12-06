@@ -13,6 +13,10 @@ assimilate → exclude waste**. This endpoint accepts prepared likelihood tables
 Raw-data digestion and classification of residual components are not yet built.
 Read the [mathematical review](MATH_REVIEW.md) for that distinction and the
 proposed digestion contract.
+The subsequent [structural-consumption specification](https://github.com/nurdymuny/gigi/blob/feat/next-measurement-design/docs/specs/VORACITY_STRUCTURAL_CONSUMPTION.md)
+makes the agreed requirement explicit: preserve the existing greedy policy,
+then add structure-aware decomposition, routing and transformation. The
+prototype's different geometric objective alone does not satisfy that contract.
 
 ## Read the evidence
 

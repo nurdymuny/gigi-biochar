@@ -2,19 +2,61 @@
 Date: 2026-12-06. Status: review, with implemented and proposed parts separated.
 
 ## The user's definition
-Consumption means transforming an incoming object into a native representation,
-decomposing it, assimilating usable components and excluding what cannot be used.
+Consumption means recognizing and organizing an incoming object's structure,
+decomposing it into related parts, routing those parts to appropriate processing
+compartments, and transforming/assimilating them there. The user's subsequent
+clarification supersedes a literal keep-versus-discard interpretation of waste.
 The initial implementation solved measurement selection and posterior updating.
 It takes prepared likelihood tables. It DOES NOT yet digest raw laboratory
 files, discover admissible coordinates, or classify their residual components.
 Calling that complete geometric consumption would overstate the implementation.
 
 A working architecture is:
-raw source -> validated native representation -> geometric decomposition ->
-(assimilated state, retained context, unresolved residual, excluded material).
+raw source -> organize relations -> decompose -> route components ->
+component-specific transformations -> native state and next acquisition.
+The routes include task-relevant signal, calibration/context, unresolved
+structure, measurement-noise assessment and invalid-input quarantine. Every
+component has a destination; routing is not equivalent to deleting it.
 The next-measurement selector operates on that state and decides what to acquire.
 Exclusion means removal from active computation with a reason and source pointer,
 not destruction of the raw source.
+
+## What geometry must do before scoring a measurement
+Greedy is a local selection rule, not a representation of data. Some greedy
+algorithms already use geometric structure: matching pursuit chooses dictionary
+elements aligned with the residual and decomposes a signal into them. Therefore
+the claim that all greedy methods are geometry-blind is false. The gap in the
+current prototype is learned/validated STRUCTURE OF THE INPUT: parts, relations,
+local subspaces, scale and hierarchy, rather than only a geometric score over
+already-prepared predictive distributions.
+
+A decomposition may take the form z = sum_k B_k a_k + r, with each component
+routed alongside its context, uncertainty and relations. The bases B_k cannot
+simply be asserted to be real chemical mechanisms. They must be calibrated or
+learned under explicit assumptions and tested on held-out data. Mixed or
+overlapping structure can require shared membership rather than a hard partition.
+Pairwise correlation is one useful relation, not a complete description:
+nonlinear dependence and synergistic measurements can have no marginal signal.
+Large variance is not the same as task relevance, and a small residual is not
+automatically noise.
+
+Closest decomposition precedents found in the targeted search:
+- [Mallat and Zhang 1993, Matching Pursuits](https://www.di.ens.fr/~mallat/papiers/MallatPursuit93.pdf):
+  adaptive signal decomposition using a dictionary of matching waveforms.
+- [Tropp and Gilbert 2007, Orthogonal Matching Pursuit](https://users.cms.caltech.edu/~jtropp/papers/TG07-Signal-Recovery.pdf):
+  a greedy sparse-recovery method with geometric projection and recovery
+  guarantees under its measurement assumptions; those guarantees do not
+  automatically apply to laboratory mixtures or to Voracity.
+- [Allard, Chen and Maggioni, Geometric Multi-Resolution Analysis](https://arxiv.org/abs/1105.4924):
+  data-dependent dictionaries describing local geometry across scales, with
+  compressibility guarantees conditional on assumptions about that geometry.
+
+A future structural-consumption benchmark must include these kinds of geometric
+baselines, not just flat greedy selection. It must plant correlated nuisance,
+low-amplitude relevant components, nonlinear interactions, curved/mixed
+structure, and structured residuals. Removing decomposition, dependency
+retention, routing or component-specific transforms must break distinct gates.
+The existing 14-case benchmark does not test this unimplemented layer.
 
 ## A concrete mathematical digestion operator (proposal, not built)
 For a declared local observation model y = f(theta0) + J delta + noise, with

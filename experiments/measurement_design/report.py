@@ -116,5 +116,5 @@ def main():
     ax.set_title("Voracity: geometry is rebuilt after evidence arrives\nPlanted branch control; full observation ledger supplied on each request",fontsize=13)
     fig.tight_layout(); fig.savefig(args.output/"geometry.svg",metadata={"Date":None}); plt.close(fig)
     for p in args.output.glob("*.svg"):
-        p.write_text("\n".join(line.rstrip() for line in p.read_text().splitlines())+"\n",encoding="utf-8")
+        p.write_text("\n".join(line.rstrip() for line in p.read_text(encoding="utf-8").splitlines())+"\n",encoding="utf-8")
 if __name__=="__main__": main()

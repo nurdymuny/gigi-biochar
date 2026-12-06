@@ -6727,7 +6727,7 @@
     "experiments/measurement_design/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "experiments/measurement_design/fixtures.py": "827bf3963fe989a4c3f64a726d2acf7866e4e3b0c107916d0cf7f4d362fce49b",
     "experiments/measurement_design/reference.py": "34a828ac2f691e28f10861b95e5f210ef4aa00705c5417621ccbfb3640b8f5d4",
-    "experiments/measurement_design/report.py": "015ada60022f7cea57bc202f8c585075e7f9306dfc51b50e1fb92b8ae925098c",
+    "experiments/measurement_design/report.py": "4072d5c707009ab827b4c26abe558ad015e5906d9bb5c7dcac86256599605ac1",
     "experiments/measurement_design/review_math.py": "81dfc1a49339fc1814f7dac5eb92802a2277c022501d231c975acac6c05024f5",
     "experiments/measurement_design/run.py": "3f03f49faace07b8c78a972aa05cea872bcb61c6dbf1f26ae1ec8c25008b8426",
     "experiments/measurement_design/test_design.py": "2830864f3d403e01e252cdca1e7afa1cb078524ffc0fe8bdd529ec4d8bf55bdf",

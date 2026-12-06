@@ -1,5 +1,5 @@
 {
-  "archive_sha256": "a840415651703dc539ba6b021ece888a417571865c688811c5bf9250abad6fe8",
+  "archive_sha256": "3621af57a8017a1d49f4301b716ec979afb98db389cad339882ace39bb23b1f8",
   "engine_commit": "c2833c8d2618b5c41835775a9bbce8875feaebb9",
   "members": {
     "c0/ambiguity_preservation.log": "a7fdb419b64e64e2729423b4b82e969528d1c507efbe259843b2b937a3ac9360",
@@ -36,9 +36,9 @@
     "engine/source/src/lib.rs": "4a61e8c74c277158b18287a0b2349b69f0d9e806bb714e4e9942ca0317eed571",
     "engine/source/tests/experiment_design.rs": "ae796b08099a6f25f76ddd5dd12a164461f234cf0aa67dbd550bc5184961f25a",
     "final/live/http_receipts.jsonl": "487c3cf7eed1e23a7c6869d65a55a27dd784936faee97a169417feab65fcd88f",
-    "final/live/server.log": "8e5e41118bbbec75d15fd4450749ea284b317f93e3a9ac7641aab55a220bf100",
-    "final/results.json": "74dc9f1f35843f32d11b4bed289b5ee7b2a66255e43fecca8f5ffcf9eef3c417",
-    "final/tests.log": "b95aa4339ac30914fbeea052500463e20872fe8cd6167b170cc6f7c88966f4f7",
+    "final/live/server.log": "1b0eb97d3a5221bdc7c29256c7742186d8f51430745b206d048341b0d4020983",
+    "final/results.json": "bd14bccd388e1f1297bcc69a9c8841feb0cb307b8530e33d9bc6373abc5e1264",
+    "final/tests.log": "20acb50c39ae3de0997762a4b0ef967d94f8c287f8a7a663e93bd36160c1056e",
     "initial/live/http_receipts.jsonl": "72f8d966d54c87fe6ee49a88ae9ed22ab310321b5c5e30f4b40f6013ea8a12a0",
     "initial/live/server.log": "8e569be3ababa7a9d6bab9b109f38ddb96d92b9b7f01707d43ee1e2279490cb8",
     "initial/results.json": "d3e081ce41f639bbc69404d7c915e27d8a6657fd43630ea37a122b3aa563491f",
@@ -140,7 +140,7 @@
     "experiments/measurement_design/freeze.json": "908ff41ff8324b5460fb72a876ba2518b673909605773266bcc55ecc3a81c3fe",
     "experiments/measurement_design/geometry_freeze.json": "ebdb3bc86471bb62844a44aa9810d5b8d3495aaeaabe8e38a61ba21ecdc9de51",
     "experiments/measurement_design/reference.py": "34a828ac2f691e28f10861b95e5f210ef4aa00705c5417621ccbfb3640b8f5d4",
-    "experiments/measurement_design/report.py": "015ada60022f7cea57bc202f8c585075e7f9306dfc51b50e1fb92b8ae925098c",
+    "experiments/measurement_design/report.py": "4072d5c707009ab827b4c26abe558ad015e5906d9bb5c7dcac86256599605ac1",
     "experiments/measurement_design/review_math.py": "81dfc1a49339fc1814f7dac5eb92802a2277c022501d231c975acac6c05024f5",
     "experiments/measurement_design/run.py": "3f03f49faace07b8c78a972aa05cea872bcb61c6dbf1f26ae1ec8c25008b8426",
     "experiments/measurement_design/test_design.py": "2830864f3d403e01e252cdca1e7afa1cb078524ffc0fe8bdd529ec4d8bf55bdf",
