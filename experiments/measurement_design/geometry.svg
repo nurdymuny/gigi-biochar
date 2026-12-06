@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="360pt" viewBox="0 0 792 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360
+L 792 360
+L 792 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 61.358509 139.847206
+L 240.386946 139.847206
+Q 246.986946 139.847206 246.986946 133.247206
+L 246.986946 110.283674
+Q 246.986946 103.683674 240.386946 103.683674
+L 61.358509 103.683674
+Q 54.758509 103.683674 54.758509 110.283674
+L 54.758509 133.247206
+Q 54.758509 139.847206 61.358509 139.847206
+z
+" style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(61.358509 118.641956)">Shared model + nuisance states</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(111.315696 130.959549)">A0, A1, B0, B1</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 328.018331 139.847206
+L 506.003487 139.847206
+Q 512.603487 139.847206 512.603487 133.247206
+L 512.603487 110.283674
+Q 512.603487 103.683674 506.003487 103.683674
+L 328.018331 103.683674
+Q 321.418331 103.683674 321.418331 110.283674
+L 321.418331 133.247206
+Q 321.418331 139.847206 328.018331 139.847206
+z
+" style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(368.477706 118.641956)">Predict responses</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(328.018331 130.959549)">Integrate nuisance within model</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 576.220987 139.847206
+L 720.040831 139.847206
+Q 726.640831 139.847206 726.640831 133.247206
+L 726.640831 110.283674
+Q 726.640831 103.683674 720.040831 103.683674
+L 576.220987 103.683674
+Q 569.620987 103.683674 569.620987 110.283674
+L 569.620987 133.247206
+Q 569.620987 139.847206 576.220987 139.847206
+z
+" style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(581.81294 118.641956)">Square-root coordinates</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(576.220987 130.959549)">Compare Hellinger spread</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 334.484268 250.491046
+L 499.53755 250.491046
+Q 506.13755 250.491046 506.13755 243.891046
+L 506.13755 220.927514
+Q 506.13755 214.327514 499.53755 214.327514
+L 334.484268 214.327514
+Q 327.884268 214.327514 327.884268 220.927514
+L 327.884268 243.891046
+Q 327.884268 250.491046 334.484268 250.491046
+z
+" style="fill: #fbeee7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(334.484268 229.285796)">Consume calibration outcome</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(344.424659 241.603389)">Bayesian posterior update</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 148.81956 327.315129
+L 292.998622 327.315129
+Q 299.598622 327.315129 299.598622 320.715129
+L 299.598622 310.069191
+Q 299.598622 303.469191 292.998622 303.469191
+L 148.81956 303.469191
+Q 142.21956 303.469191 142.21956 310.069191
+L 142.21956 320.715129
+Q 142.21956 327.315129 148.81956 327.315129
+z
+" style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="220.909091" y="318.427473" transform="rotate(-0 220.909091 318.427473)">Observed low â†’ left assay</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_7">
+     <path d="M 534.409446 327.315129
+L 691.816009 327.315129
+Q 698.416009 327.315129 698.416009 320.715129
+L 698.416009 310.069191
+Q 698.416009 303.469191 691.816009 303.469191
+L 534.409446 303.469191
+Q 527.809446 303.469191 527.809446 310.069191
+L 527.809446 320.715129
+Q 527.809446 327.315129 534.409446 327.315129
+z
+" style="fill: #edf3f7; stroke: #24465b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="613.112727" y="318.427473" transform="rotate(-0 613.112727 318.427473)">Observed high â†’ right assay</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 240.415526 121.76544
+Q 275.183832 121.76544 308.05148 121.76544
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 304.05148 119.76544
+L 308.05148 121.76544
+L 304.05148 123.76544
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 524.06173 121.76544
+Q 539.570981 121.76544 553.179574 121.76544
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 549.179574 119.76544
+L 553.179574 121.76544
+L 549.179574 123.76544
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 646.230921 159.262993
+Q 567.59003 184.770655 490.757072 209.691903
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 495.178992 210.360203
+L 490.757072 209.691903
+L 493.944864 206.555347
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 366.077878 257.587702
+Q 308.45714 275.436636 252.65195 292.723176
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 257.064622 293.450038
+L 252.65195 292.723176
+L 255.881043 289.629156
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 467.934322 257.621468
+Q 522.064719 275.437198 574.389727 292.658727
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 571.215484 289.508461
+L 574.389727 292.658727
+L 569.964968 293.307963
+" style="fill: none; stroke: #24465b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'" transform="translate(230.810625 21.298844)">Voracity: geometry is rebuilt after evidence arrives</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'" transform="translate(160.428828 35.856)">Planted branch control; full observation ledger supplied on each request</text>
+   </g>
+  </g>
+ </g>
+</svg>

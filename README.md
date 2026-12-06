@@ -16,6 +16,21 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Voracity measurement selection:** GIGI can now recommend a next measurement
+or complementary pair from declared model predictions and update the choice
+after a result arrives. In [14 planted comparisons](experiments/measurement_design/RESULTS.md),
+its geometric selector beats plain greedy three times and ties eleven; against
+a stronger standard baseline it ties thirteen and loses once. Ten compiled
+source removals are caught. This is a tested design capability, not new biochar
+calibration or proof of laboratory savings. The [reproduction guide](experiments/measurement_design/README.md)
+contains commands, frozen protocols and raw evidence.
+
+The proposed larger meaning of **geometric consumption** is transformation,
+decomposition and assimilation into GIGI's native state. The current selector
+starts with prepared likelihoods; that raw-data digestion layer remains to be
+built. The [mathematical review](experiments/measurement_design/MATH_REVIEW.md)
+separates implemented behavior, established research and the proposed contract.
+
 **Real-data C2:** the [paired GIGI versus SQLite/SciPy experiment](experiments/cycle_screening_c2/README.md)
 uses the published biochar measurements. Both workflows make the same 103
 candidate decisions with no unsupported approvals. The early one-rate uptake

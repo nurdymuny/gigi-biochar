@@ -1,0 +1,4350 @@
+[
+  {
+    "name": "complementary_0.01",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "xor_0.01",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "x_calibration",
+          "id": "x_calibration",
+          "likelihoods": [
+            [
+              0.99,
+              0.01
+            ],
+            [
+              0.01,
+              0.99
+            ],
+            [
+              0.99,
+              0.01
+            ],
+            [
+              0.01,
+              0.99
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "y_response",
+          "id": "y_response",
+          "likelihoods": [
+            [
+              0.99,
+              0.01
+            ],
+            [
+              0.01,
+              0.99
+            ],
+            [
+              0.01,
+              0.99
+            ],
+            [
+              0.99,
+              0.01
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "z_decoy",
+          "id": "z_decoy",
+          "likelihoods": [
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.3,
+              0.7
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A0",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "A1",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "B0",
+          "model_id": "B",
+          "weight": 0.25
+        },
+        {
+          "id": "B1",
+          "model_id": "B",
+          "weight": 0.25
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "complementary_0.05",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "xor_0.05",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "x_calibration",
+          "id": "x_calibration",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "y_response",
+          "id": "y_response",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.95,
+              0.05
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "z_decoy",
+          "id": "z_decoy",
+          "likelihoods": [
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.3,
+              0.7
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A0",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "A1",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "B0",
+          "model_id": "B",
+          "weight": 0.25
+        },
+        {
+          "id": "B1",
+          "model_id": "B",
+          "weight": 0.25
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "complementary_0.15",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "xor_0.15",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "x_calibration",
+          "id": "x_calibration",
+          "likelihoods": [
+            [
+              0.85,
+              0.15
+            ],
+            [
+              0.15,
+              0.85
+            ],
+            [
+              0.85,
+              0.15
+            ],
+            [
+              0.15,
+              0.85
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "y_response",
+          "id": "y_response",
+          "likelihoods": [
+            [
+              0.85,
+              0.15
+            ],
+            [
+              0.15,
+              0.85
+            ],
+            [
+              0.15,
+              0.85
+            ],
+            [
+              0.85,
+              0.15
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "z_decoy",
+          "id": "z_decoy",
+          "likelihoods": [
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.3,
+              0.7
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A0",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "A1",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "B0",
+          "model_id": "B",
+          "weight": 0.25
+        },
+        {
+          "id": "B1",
+          "model_id": "B",
+          "weight": 0.25
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "separable_0.05",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "simple_0.05",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "a_good",
+          "id": "a_good",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "b_weak",
+          "id": "b_weak",
+          "likelihoods": [
+            [
+              0.65,
+              0.35
+            ],
+            [
+              0.35,
+              0.65
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "c_null",
+          "id": "c_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "d_null",
+          "id": "d_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A",
+          "model_id": "A",
+          "weight": 0.5
+        },
+        {
+          "id": "B",
+          "model_id": "B",
+          "weight": 0.5
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "separable_0.15",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "simple_0.15",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "a_good",
+          "id": "a_good",
+          "likelihoods": [
+            [
+              0.85,
+              0.15
+            ],
+            [
+              0.15,
+              0.85
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "b_weak",
+          "id": "b_weak",
+          "likelihoods": [
+            [
+              0.65,
+              0.35
+            ],
+            [
+              0.35,
+              0.65
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "c_null",
+          "id": "c_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "d_null",
+          "id": "d_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A",
+          "model_id": "A",
+          "weight": 0.5
+        },
+        {
+          "id": "B",
+          "model_id": "B",
+          "weight": 0.5
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "separable_0.3",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "simple_0.3",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "a_good",
+          "id": "a_good",
+          "likelihoods": [
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "b_weak",
+          "id": "b_weak",
+          "likelihoods": [
+            [
+              0.65,
+              0.35
+            ],
+            [
+              0.35,
+              0.65
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "c_null",
+          "id": "c_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "d_null",
+          "id": "d_null",
+          "likelihoods": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A",
+          "model_id": "A",
+          "weight": 0.5
+        },
+        {
+          "id": "B",
+          "model_id": "B",
+          "weight": 0.5
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "aliased",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "aliased",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "x_calibration",
+          "id": "x_calibration",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A0",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "A1",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "B0",
+          "model_id": "B",
+          "weight": 0.25
+        },
+        {
+          "id": "B1",
+          "model_id": "B",
+          "weight": 0.25
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "name": "cost_and_feasibility",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "cost_and_feasibility",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "x_calibration",
+          "id": "x_calibration",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "y_response",
+          "id": "y_response",
+          "likelihoods": [
+            [
+              0.95,
+              0.05
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.05,
+              0.95
+            ],
+            [
+              0.95,
+              0.05
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "z_decoy",
+          "id": "z_decoy",
+          "likelihoods": [
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              0.3,
+              0.7
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 3,
+          "description": "costly",
+          "id": "costly",
+          "likelihoods": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": false,
+          "cost": 1,
+          "description": "unavailable",
+          "id": "unavailable",
+          "likelihoods": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "measurement_unit": "category",
+          "outcomes": [
+            "low",
+            "high"
+          ],
+          "unavailable_reason": "assay unavailable in declared laboratory"
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "A0",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "A1",
+          "model_id": "A",
+          "weight": 0.25
+        },
+        {
+          "id": "B0",
+          "model_id": "B",
+          "weight": 0.25
+        },
+        {
+          "id": "B1",
+          "model_id": "B",
+          "weight": 0.25
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.05_budget1",
+    "request": {
+      "budget": 1,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.05_budget1",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.9538297556092307,
+              0.046170237780072565,
+              6.610696767772595e-09,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9366354739299116,
+              0.06336450979436448,
+              1.6275723879743964e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9363415328316749,
+              0.06365845067227638,
+              1.649604874920385e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9015948897449888,
+              0.09840504932806726,
+              6.092694393444731e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.912466028254397,
+              0.0875339292264381,
+              4.251916485564777e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.901921176402213,
+              0.09807876329521892,
+              6.030256805011902e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8494663268726361,
+              0.15053343313700518,
+              2.3999035869692875e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8260998212610331,
+              0.17389978584487276,
+              3.9289409414777765e-07,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.7793089856069672,
+              0.22069009263008998,
+              9.21762942862614e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5756302530721054,
+              0.4243558438238767,
+              1.3903104017942702e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5615074743578774,
+              0.4384762464851323,
+              1.6279156990317567e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.23764156547530163,
+              0.7618504926644554,
+              0.0005079418602429442,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.49377503899539815,
+              0.5061911349739139,
+              3.382603068802226e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.3958735875304059,
+              0.6040329113455324,
+              9.350112406170119e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.15305785675466071,
+              0.8454847925578315,
+              0.0014573506875078523,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.08134765077846262,
+              0.9140443544899443,
+              0.0046079947315931236,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.008618444398368064,
+              0.9385916854913761,
+              0.05278987011024294,
+              1.2878587085651816e-14,
+              0.0,
+              0.0
+            ],
+            [
+              2.0705248907902565e-05,
+              0.4603635425296445,
+              0.5396157504098158,
+              1.8116317335170606e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.410580815143254e-06,
+              0.283515270894026,
+              0.7164822899630285,
+              2.8562130327536295e-08,
+              0.0,
+              0.0
+            ],
+            [
+              4.364298681882387e-13,
+              0.0008185944690819016,
+              0.9970009456480247,
+              0.0021804598824569643,
+              0.0,
+              0.0
+            ],
+            [
+              0.020003738036544857,
+              0.9541886030360036,
+              0.025807658927450516,
+              9.992007221626409e-16,
+              0.0,
+              0.0
+            ],
+            [
+              0.0015276411899548068,
+              0.8488092914853956,
+              0.14966306732367363,
+              9.758860386455126e-13,
+              0.0,
+              0.0
+            ],
+            [
+              2.2468732827799107e-05,
+              0.4678943190509955,
+              0.5320832106014932,
+              1.614683498019076e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.6168757177989547e-08,
+              0.07448476508897131,
+              0.9255126120393034,
+              2.5967029682050224e-06,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              6.397567678089865e-22,
+              1.4169281661585502e-08,
+              0.6731387171373666,
+              0.32686126863690657,
+              5.644518186187497e-11,
+              0.0
+            ],
+            [
+              1.0909751691850962e-31,
+              9.719264232252386e-15,
+              0.04903444347543697,
+              0.9509586152745014,
+              6.941250051850645e-06,
+              0.0
+            ],
+            [
+              2.519764846328397e-53,
+              4.81683270852804e-30,
+              4.989529906236457e-08,
+              0.7494929705000227,
+              0.2505054946881331,
+              1.4849165450581125e-06
+            ],
+            [
+              1.4567008126314435e-76,
+              7.937641164942379e-48,
+              1.1121865818822947e-17,
+              0.006542767069569406,
+              0.9290214829640926,
+              0.06443574996633794
+            ],
+            [
+              1.2675671224667248e-06,
+              0.2403156485401927,
+              0.7596830242920922,
+              5.960059268339535e-08,
+              0.0,
+              0.0
+            ],
+            [
+              2.073909705892071e-13,
+              0.0005757113237040692,
+              0.9964386263043777,
+              0.002985662371710829,
+              0.0,
+              0.0
+            ],
+            [
+              3.880012670887481e-16,
+              2.475530573744678e-05,
+              0.9739112196345082,
+              0.026064025059752916,
+              9.992007221626409e-16,
+              0.0
+            ],
+            [
+              7.889443760625943e-33,
+              1.6905169858104921e-15,
+              0.030329548215255703,
+              0.9696518365877286,
+              1.8615197013849283e-05,
+              2.220446049250313e-16
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              9.282915861605706e-43,
+              2.3157538963545155e-22,
+              0.00012803955863768696,
+              0.9903302560111489,
+              0.00954170431820156,
+              1.1201184424436406e-10
+            ],
+            [
+              1.5822682851057737e-44,
+              1.2662205951695415e-23,
+              3.914385907811947e-05,
+              0.979799016609357,
+              0.02016183880921152,
+              7.223533993183651e-10
+            ],
+            [
+              1.0950972351803192e-102,
+              9.460072397319073e-69,
+              7.923998492812483e-31,
+              2.077268812581629e-08,
+              0.06888407160217865,
+              0.9311159076251332
+            ],
+            [
+              7.605905654913478e-107,
+              3.805162081250904e-72,
+              4.417315899063466e-33,
+              1.5674527907211268e-09,
+              0.02715390142736016,
+              0.9728460970051871
+            ],
+            [
+              4.5595819456494175e-20,
+              1.7075237728663225e-07,
+              0.816213363007621,
+              0.18378646623742034,
+              2.5813795545559515e-12,
+              0.0
+            ],
+            [
+              3.968287596665057e-34,
+              2.2659343376452083e-16,
+              0.016858880720229924,
+              0.9830881494165842,
+              5.296986318403807e-05,
+              1.6653345369377348e-15
+            ],
+            [
+              6.890533991573448e-49,
+              8.86399423259398e-27,
+              1.6721399225990806e-06,
+              0.9117376159656807,
+              0.08826066829079116,
+              4.360360550403897e-08
+            ],
+            [
+              2.4627639610015843e-82,
+              2.2178613941577673e-52,
+              2.0548409166591626e-20,
+              0.0007234041574246863,
+              0.7916985589285153,
+              0.20757803691406007
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 1,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.05_budget2",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.05_budget2",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.9538297556092307,
+              0.046170237780072565,
+              6.610696767772595e-09,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9366354739299116,
+              0.06336450979436448,
+              1.6275723879743964e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9363415328316749,
+              0.06365845067227638,
+              1.649604874920385e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9015948897449888,
+              0.09840504932806726,
+              6.092694393444731e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.912466028254397,
+              0.0875339292264381,
+              4.251916485564777e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.901921176402213,
+              0.09807876329521892,
+              6.030256805011902e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8494663268726361,
+              0.15053343313700518,
+              2.3999035869692875e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8260998212610331,
+              0.17389978584487276,
+              3.9289409414777765e-07,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.7793089856069672,
+              0.22069009263008998,
+              9.21762942862614e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5756302530721054,
+              0.4243558438238767,
+              1.3903104017942702e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5615074743578774,
+              0.4384762464851323,
+              1.6279156990317567e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.23764156547530163,
+              0.7618504926644554,
+              0.0005079418602429442,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.49377503899539815,
+              0.5061911349739139,
+              3.382603068802226e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.3958735875304059,
+              0.6040329113455324,
+              9.350112406170119e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.15305785675466071,
+              0.8454847925578315,
+              0.0014573506875078523,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.08134765077846262,
+              0.9140443544899443,
+              0.0046079947315931236,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.008618444398368064,
+              0.9385916854913761,
+              0.05278987011024294,
+              1.2878587085651816e-14,
+              0.0,
+              0.0
+            ],
+            [
+              2.0705248907902565e-05,
+              0.4603635425296445,
+              0.5396157504098158,
+              1.8116317335170606e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.410580815143254e-06,
+              0.283515270894026,
+              0.7164822899630285,
+              2.8562130327536295e-08,
+              0.0,
+              0.0
+            ],
+            [
+              4.364298681882387e-13,
+              0.0008185944690819016,
+              0.9970009456480247,
+              0.0021804598824569643,
+              0.0,
+              0.0
+            ],
+            [
+              0.020003738036544857,
+              0.9541886030360036,
+              0.025807658927450516,
+              9.992007221626409e-16,
+              0.0,
+              0.0
+            ],
+            [
+              0.0015276411899548068,
+              0.8488092914853956,
+              0.14966306732367363,
+              9.758860386455126e-13,
+              0.0,
+              0.0
+            ],
+            [
+              2.2468732827799107e-05,
+              0.4678943190509955,
+              0.5320832106014932,
+              1.614683498019076e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.6168757177989547e-08,
+              0.07448476508897131,
+              0.9255126120393034,
+              2.5967029682050224e-06,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              6.397567678089865e-22,
+              1.4169281661585502e-08,
+              0.6731387171373666,
+              0.32686126863690657,
+              5.644518186187497e-11,
+              0.0
+            ],
+            [
+              1.0909751691850962e-31,
+              9.719264232252386e-15,
+              0.04903444347543697,
+              0.9509586152745014,
+              6.941250051850645e-06,
+              0.0
+            ],
+            [
+              2.519764846328397e-53,
+              4.81683270852804e-30,
+              4.989529906236457e-08,
+              0.7494929705000227,
+              0.2505054946881331,
+              1.4849165450581125e-06
+            ],
+            [
+              1.4567008126314435e-76,
+              7.937641164942379e-48,
+              1.1121865818822947e-17,
+              0.006542767069569406,
+              0.9290214829640926,
+              0.06443574996633794
+            ],
+            [
+              1.2675671224667248e-06,
+              0.2403156485401927,
+              0.7596830242920922,
+              5.960059268339535e-08,
+              0.0,
+              0.0
+            ],
+            [
+              2.073909705892071e-13,
+              0.0005757113237040692,
+              0.9964386263043777,
+              0.002985662371710829,
+              0.0,
+              0.0
+            ],
+            [
+              3.880012670887481e-16,
+              2.475530573744678e-05,
+              0.9739112196345082,
+              0.026064025059752916,
+              9.992007221626409e-16,
+              0.0
+            ],
+            [
+              7.889443760625943e-33,
+              1.6905169858104921e-15,
+              0.030329548215255703,
+              0.9696518365877286,
+              1.8615197013849283e-05,
+              2.220446049250313e-16
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              9.282915861605706e-43,
+              2.3157538963545155e-22,
+              0.00012803955863768696,
+              0.9903302560111489,
+              0.00954170431820156,
+              1.1201184424436406e-10
+            ],
+            [
+              1.5822682851057737e-44,
+              1.2662205951695415e-23,
+              3.914385907811947e-05,
+              0.979799016609357,
+              0.02016183880921152,
+              7.223533993183651e-10
+            ],
+            [
+              1.0950972351803192e-102,
+              9.460072397319073e-69,
+              7.923998492812483e-31,
+              2.077268812581629e-08,
+              0.06888407160217865,
+              0.9311159076251332
+            ],
+            [
+              7.605905654913478e-107,
+              3.805162081250904e-72,
+              4.417315899063466e-33,
+              1.5674527907211268e-09,
+              0.02715390142736016,
+              0.9728460970051871
+            ],
+            [
+              4.5595819456494175e-20,
+              1.7075237728663225e-07,
+              0.816213363007621,
+              0.18378646623742034,
+              2.5813795545559515e-12,
+              0.0
+            ],
+            [
+              3.968287596665057e-34,
+              2.2659343376452083e-16,
+              0.016858880720229924,
+              0.9830881494165842,
+              5.296986318403807e-05,
+              1.6653345369377348e-15
+            ],
+            [
+              6.890533991573448e-49,
+              8.86399423259398e-27,
+              1.6721399225990806e-06,
+              0.9117376159656807,
+              0.08826066829079116,
+              4.360360550403897e-08
+            ],
+            [
+              2.4627639610015843e-82,
+              2.2178613941577673e-52,
+              2.0548409166591626e-20,
+              0.0007234041574246863,
+              0.7916985589285153,
+              0.20757803691406007
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.05_budget3",
+    "request": {
+      "budget": 3,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.05_budget3",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              7.7935368191928e-45,
+              7.61985302416047e-24,
+              3.16712418331198e-05,
+              0.9772181968099877,
+              0.022750130961591508,
+              9.865877004244794e-10
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ],
+            [
+              1.4398924351451616e-107,
+              9.740948918937705e-73,
+              1.7764821120777044e-33,
+              9.86587645037709e-10,
+              0.02275013096159168,
+              0.9772498680518207
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.9538297556092307,
+              0.046170237780072565,
+              6.610696767772595e-09,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9366354739299116,
+              0.06336450979436448,
+              1.6275723879743964e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9363415328316749,
+              0.06365845067227638,
+              1.649604874920385e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.9015948897449888,
+              0.09840504932806726,
+              6.092694393444731e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.912466028254397,
+              0.0875339292264381,
+              4.251916485564777e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.901921176402213,
+              0.09807876329521892,
+              6.030256805011902e-08,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8494663268726361,
+              0.15053343313700518,
+              2.3999035869692875e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8260998212610331,
+              0.17389978584487276,
+              3.9289409414777765e-07,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.7793089856069672,
+              0.22069009263008998,
+              9.21762942862614e-07,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5756302530721054,
+              0.4243558438238767,
+              1.3903104017942702e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5615074743578774,
+              0.4384762464851323,
+              1.6279156990317567e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.23764156547530163,
+              0.7618504926644554,
+              0.0005079418602429442,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.49377503899539815,
+              0.5061911349739139,
+              3.382603068802226e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.3958735875304059,
+              0.6040329113455324,
+              9.350112406170119e-05,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.15305785675466071,
+              0.8454847925578315,
+              0.0014573506875078523,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.08134765077846262,
+              0.9140443544899443,
+              0.0046079947315931236,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.008618444398368064,
+              0.9385916854913761,
+              0.05278987011024294,
+              1.2878587085651816e-14,
+              0.0,
+              0.0
+            ],
+            [
+              2.0705248907902565e-05,
+              0.4603635425296445,
+              0.5396157504098158,
+              1.8116317335170606e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.410580815143254e-06,
+              0.283515270894026,
+              0.7164822899630285,
+              2.8562130327536295e-08,
+              0.0,
+              0.0
+            ],
+            [
+              4.364298681882387e-13,
+              0.0008185944690819016,
+              0.9970009456480247,
+              0.0021804598824569643,
+              0.0,
+              0.0
+            ],
+            [
+              0.020003738036544857,
+              0.9541886030360036,
+              0.025807658927450516,
+              9.992007221626409e-16,
+              0.0,
+              0.0
+            ],
+            [
+              0.0015276411899548068,
+              0.8488092914853956,
+              0.14966306732367363,
+              9.758860386455126e-13,
+              0.0,
+              0.0
+            ],
+            [
+              2.2468732827799107e-05,
+              0.4678943190509955,
+              0.5320832106014932,
+              1.614683498019076e-09,
+              0.0,
+              0.0
+            ],
+            [
+              2.6168757177989547e-08,
+              0.07448476508897131,
+              0.9255126120393034,
+              2.5967029682050224e-06,
+              0.0,
+              0.0
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              6.397567678089865e-22,
+              1.4169281661585502e-08,
+              0.6731387171373666,
+              0.32686126863690657,
+              5.644518186187497e-11,
+              0.0
+            ],
+            [
+              1.0909751691850962e-31,
+              9.719264232252386e-15,
+              0.04903444347543697,
+              0.9509586152745014,
+              6.941250051850645e-06,
+              0.0
+            ],
+            [
+              2.519764846328397e-53,
+              4.81683270852804e-30,
+              4.989529906236457e-08,
+              0.7494929705000227,
+              0.2505054946881331,
+              1.4849165450581125e-06
+            ],
+            [
+              1.4567008126314435e-76,
+              7.937641164942379e-48,
+              1.1121865818822947e-17,
+              0.006542767069569406,
+              0.9290214829640926,
+              0.06443574996633794
+            ],
+            [
+              1.2675671224667248e-06,
+              0.2403156485401927,
+              0.7596830242920922,
+              5.960059268339535e-08,
+              0.0,
+              0.0
+            ],
+            [
+              2.073909705892071e-13,
+              0.0005757113237040692,
+              0.9964386263043777,
+              0.002985662371710829,
+              0.0,
+              0.0
+            ],
+            [
+              3.880012670887481e-16,
+              2.475530573744678e-05,
+              0.9739112196345082,
+              0.026064025059752916,
+              9.992007221626409e-16,
+              0.0
+            ],
+            [
+              7.889443760625943e-33,
+              1.6905169858104921e-15,
+              0.030329548215255703,
+              0.9696518365877286,
+              1.8615197013849283e-05,
+              2.220446049250313e-16
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              9.282915861605706e-43,
+              2.3157538963545155e-22,
+              0.00012803955863768696,
+              0.9903302560111489,
+              0.00954170431820156,
+              1.1201184424436406e-10
+            ],
+            [
+              1.5822682851057737e-44,
+              1.2662205951695415e-23,
+              3.914385907811947e-05,
+              0.979799016609357,
+              0.02016183880921152,
+              7.223533993183651e-10
+            ],
+            [
+              1.0950972351803192e-102,
+              9.460072397319073e-69,
+              7.923998492812483e-31,
+              2.077268812581629e-08,
+              0.06888407160217865,
+              0.9311159076251332
+            ],
+            [
+              7.605905654913478e-107,
+              3.805162081250904e-72,
+              4.417315899063466e-33,
+              1.5674527907211268e-09,
+              0.02715390142736016,
+              0.9728460970051871
+            ],
+            [
+              4.5595819456494175e-20,
+              1.7075237728663225e-07,
+              0.816213363007621,
+              0.18378646623742034,
+              2.5813795545559515e-12,
+              0.0
+            ],
+            [
+              3.968287596665057e-34,
+              2.2659343376452083e-16,
+              0.016858880720229924,
+              0.9830881494165842,
+              5.296986318403807e-05,
+              1.6653345369377348e-15
+            ],
+            [
+              6.890533991573448e-49,
+              8.86399423259398e-27,
+              1.6721399225990806e-06,
+              0.9117376159656807,
+              0.08826066829079116,
+              4.360360550403897e-08
+            ],
+            [
+              2.4627639610015843e-82,
+              2.2178613941577673e-52,
+              2.0548409166591626e-20,
+              0.0007234041574246863,
+              0.7916985589285153,
+              0.20757803691406007
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 3,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.15_budget1",
+    "request": {
+      "budget": 1,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.15_budget1",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.7126215429294136,
+              0.2582920196100882,
+              0.02903721497798839,
+              4.9220602203026154e-05,
+              1.880061217818252e-09,
+              2.4558133304708463e-13
+            ],
+            [
+              0.6946389038906233,
+              0.2726510242490019,
+              0.032649147415638846,
+              6.092187166417684e-05,
+              2.572712043402703e-09,
+              3.597122599785507e-13
+            ],
+            [
+              0.6943631072363592,
+              0.27286927541355677,
+              0.03270649724783137,
+              6.11175169965561e-05,
+              2.5848944096296123e-09,
+              3.61710661422876e-13
+            ],
+            [
+              0.6664861694537428,
+              0.2946111465456458,
+              0.03881892967467615,
+              8.375020814166412e-05,
+              4.1171556164343315e-09,
+              6.379341499496149e-13
+            ],
+            [
+              0.6743772925199681,
+              0.28852172645370244,
+              0.03702423978091118,
+              7.673762768833914e-05,
+              3.617185106996601e-09,
+              5.447864381835643e-13
+            ],
+            [
+              0.6667144646186852,
+              0.29443571369748434,
+              0.03876627748021466,
+              8.354010111966126e-05,
+              4.101861073024793e-09,
+              6.350475700855895e-13
+            ],
+            [
+              0.6348459574898111,
+              0.3184852826751945,
+              0.04655124745998773,
+              0.00011750556302492221,
+              6.810801922441101e-09,
+              1.1798340082691539e-12
+            ],
+            [
+              0.6228425015072058,
+              0.32730527354777306,
+              0.04971919712731265,
+              0.00013301962025957792,
+              8.195969014579418e-09,
+              1.4799272918253337e-12
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.6012641313620645,
+              0.3428132643349261,
+              0.055757236045266945,
+              0.0001653569012438627,
+              1.1354292173137992e-08,
+              2.206457239140036e-12
+            ],
+            [
+              0.5253459444763621,
+              0.3934335859822903,
+              0.0808797114027926,
+              0.0003407242391780807,
+              3.389090796890315e-08,
+              8.469003276445619e-12
+            ],
+            [
+              0.5205752695030813,
+              0.39638791205252855,
+              0.08268083740277854,
+              0.00035594480534317796,
+              3.622707334116626e-08,
+              9.195089134550471e-12
+            ],
+            [
+              0.40595224340632985,
+              0.45736904614707263,
+              0.13569585128530637,
+              0.0009826851249155055,
+              1.7397202434210612e-07,
+              6.435130206483564e-11
+            ],
+            [
+              0.4979249381470544,
+              0.41000779368164664,
+              0.09163011586783654,
+              0.0004371026894349761,
+              4.9600471840882676e-08,
+              1.3555601086068236e-11
+            ],
+            [
+              0.46493270907183953,
+              0.4285600647980626,
+              0.10592063088123638,
+              0.0005865172428556331,
+              7.798226930866292e-08,
+              2.3736568266485847e-11
+            ],
+            [
+              0.366500795563766,
+              0.4729486943104029,
+              0.15916562666371492,
+              0.001384584981833803,
+              2.983541008694246e-07,
+              1.2618150968535247e-10
+            ],
+            [
+              0.3208387773232325,
+              0.4864582406224002,
+              0.19063746568331397,
+              0.0020649526438125676,
+              5.63447269064099e-07,
+              2.7997171248017594e-10
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.21363503339017387,
+              0.4915807496221668,
+              0.2892330542776109,
+              0.005548342806638185,
+              2.8177608673018995e-06,
+              2.142542920857693e-09
+            ],
+            [
+              0.08589283190227187,
+              0.4008825625153673,
+              0.48862405008433496,
+              0.024564140299370152,
+              3.6357353767058065e-05,
+              5.7844888656788385e-08
+            ],
+            [
+              0.06373674172963713,
+              0.3606013848323481,
+              0.5404513064396642,
+              0.03514085625020824,
+              6.957521341832695e-05,
+              1.355347239995197e-07
+            ],
+            [
+              0.008584553280740365,
+              0.1383359211466489,
+              0.682091258578462,
+              0.16940077058215985,
+              0.001578301761806844,
+              9.194650182120512e-06
+            ],
+            [
+              0.24681167949500826,
+              0.49494676519658054,
+              0.2542023636519779,
+              0.004037522104229252,
+              1.6684508730158143e-06,
+              1.1013310263763287e-09
+            ],
+            [
+              0.1617297894920236,
+              0.47358376633584437,
+              0.35519736833572035,
+              0.009482142439713015,
+              6.926634074866378e-06,
+              6.762623794287492e-09
+            ],
+            [
+              0.08688819495977956,
+              0.40240713201516504,
+              0.4864662409038656,
+              0.02420297005235783,
+              3.540619297826009e-05,
+              5.587585372168746e-08
+            ],
+            [
+              0.03480857844716151,
+              0.2804282698295862,
+              0.6203743238212491,
+              0.06417219037648036,
+              0.0002160272536065877,
+              6.102719162237591e-07
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              0.0007267743520518095,
+              0.03139630805423598,
+              0.5273100933190417,
+              0.4247707088025604,
+              0.015548076801865762,
+              0.000248038670244366
+            ],
+            [
+              5.121490701121177e-05,
+              0.005312885872620839,
+              0.2853055285050778,
+              0.6356015835347164,
+              0.07102673435395124,
+              0.002702052826622503
+            ],
+            [
+              1.619042462454467e-07,
+              7.961705390491163e-05,
+              0.037811278114736925,
+              0.5508463837825225,
+              0.35160227370991004,
+              0.05966028543467938
+            ],
+            [
+              3.6262928733037297e-10,
+              6.921611925837479e-07,
+              0.0023475654182283185,
+              0.2017293800702431,
+              0.48956038447417205,
+              0.30636197751353467
+            ],
+            [
+              0.058390660199786684,
+              0.34867703469023187,
+              0.5541424807675672,
+              0.0387065183024784,
+              8.313462588527276e-05,
+              1.7141405050935532e-07
+            ],
+            [
+              0.007827030143570387,
+              0.13145529266091283,
+              0.6810023795191629,
+              0.17794510388037854,
+              0.0017594949560491013,
+              1.0698839926326364e-05
+            ],
+            [
+              0.003615924129880469,
+              0.08446913048784767,
+              0.6532148918364793,
+              0.25464388551473427,
+              0.004021810503070489,
+              3.4357527987860514e-05
+            ],
+            [
+              3.7686130710207094e-05,
+              0.004290640474387736,
+              0.2615508664543494,
+              0.6495048387437345,
+              0.08123156155333666,
+              0.0033844066434814968
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              2.6564857389570753e-06,
+              0.0006412074003002829,
+              0.11083502458810715,
+              0.6712078433641344,
+              0.2000826291639889,
+              0.017230638997730252
+            ],
+            [
+              1.6607961728830837e-06,
+              0.0004540574440726507,
+              0.09354282501777961,
+              0.6588473260718594,
+              0.22529624565525974,
+              0.02185788501485575
+            ],
+            [
+              3.9933138156685265e-13,
+              2.8035196183823923e-09,
+              6.457814480696657e-05,
+              0.03370635380039219,
+              0.2766287130096074,
+              0.6896003522412745
+            ],
+            [
+              1.3544843152671468e-13,
+              1.1517905365845919e-09,
+              3.521937565794572e-05,
+              0.02411070879332814,
+              0.23646672424650073,
+              0.7393873464325872
+            ],
+            [
+              0.0012107167035757974,
+              0.043387012427789,
+              0.5734444947796995,
+              0.37124337784792594,
+              0.010574692562631216,
+              0.00013970567837851
+            ],
+            [
+              2.6595583298917754e-05,
+              0.0033598406333520316,
+              0.23614509995877722,
+              0.6623227358094548,
+              0.09381993032102676,
+              0.004325797694090361
+            ],
+            [
+              5.228996610354271e-07,
+              0.0001924694395002513,
+              0.060439531343245825,
+              0.6131977149458798,
+              0.28894556167387,
+              0.037224199697843074
+            ],
+            [
+              8.024805745078052e-11,
+              2.0767018211030217e-07,
+              0.0011001550290120348,
+              0.14308208059002353,
+              0.46285963589317125,
+              0.392957920737363
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 1,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.15_budget2",
+    "request": {
+      "budget": 2,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.15_budget2",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.7126215429294136,
+              0.2582920196100882,
+              0.02903721497798839,
+              4.9220602203026154e-05,
+              1.880061217818252e-09,
+              2.4558133304708463e-13
+            ],
+            [
+              0.6946389038906233,
+              0.2726510242490019,
+              0.032649147415638846,
+              6.092187166417684e-05,
+              2.572712043402703e-09,
+              3.597122599785507e-13
+            ],
+            [
+              0.6943631072363592,
+              0.27286927541355677,
+              0.03270649724783137,
+              6.11175169965561e-05,
+              2.5848944096296123e-09,
+              3.61710661422876e-13
+            ],
+            [
+              0.6664861694537428,
+              0.2946111465456458,
+              0.03881892967467615,
+              8.375020814166412e-05,
+              4.1171556164343315e-09,
+              6.379341499496149e-13
+            ],
+            [
+              0.6743772925199681,
+              0.28852172645370244,
+              0.03702423978091118,
+              7.673762768833914e-05,
+              3.617185106996601e-09,
+              5.447864381835643e-13
+            ],
+            [
+              0.6667144646186852,
+              0.29443571369748434,
+              0.03876627748021466,
+              8.354010111966126e-05,
+              4.101861073024793e-09,
+              6.350475700855895e-13
+            ],
+            [
+              0.6348459574898111,
+              0.3184852826751945,
+              0.04655124745998773,
+              0.00011750556302492221,
+              6.810801922441101e-09,
+              1.1798340082691539e-12
+            ],
+            [
+              0.6228425015072058,
+              0.32730527354777306,
+              0.04971919712731265,
+              0.00013301962025957792,
+              8.195969014579418e-09,
+              1.4799272918253337e-12
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.6012641313620645,
+              0.3428132643349261,
+              0.055757236045266945,
+              0.0001653569012438627,
+              1.1354292173137992e-08,
+              2.206457239140036e-12
+            ],
+            [
+              0.5253459444763621,
+              0.3934335859822903,
+              0.0808797114027926,
+              0.0003407242391780807,
+              3.389090796890315e-08,
+              8.469003276445619e-12
+            ],
+            [
+              0.5205752695030813,
+              0.39638791205252855,
+              0.08268083740277854,
+              0.00035594480534317796,
+              3.622707334116626e-08,
+              9.195089134550471e-12
+            ],
+            [
+              0.40595224340632985,
+              0.45736904614707263,
+              0.13569585128530637,
+              0.0009826851249155055,
+              1.7397202434210612e-07,
+              6.435130206483564e-11
+            ],
+            [
+              0.4979249381470544,
+              0.41000779368164664,
+              0.09163011586783654,
+              0.0004371026894349761,
+              4.9600471840882676e-08,
+              1.3555601086068236e-11
+            ],
+            [
+              0.46493270907183953,
+              0.4285600647980626,
+              0.10592063088123638,
+              0.0005865172428556331,
+              7.798226930866292e-08,
+              2.3736568266485847e-11
+            ],
+            [
+              0.366500795563766,
+              0.4729486943104029,
+              0.15916562666371492,
+              0.001384584981833803,
+              2.983541008694246e-07,
+              1.2618150968535247e-10
+            ],
+            [
+              0.3208387773232325,
+              0.4864582406224002,
+              0.19063746568331397,
+              0.0020649526438125676,
+              5.63447269064099e-07,
+              2.7997171248017594e-10
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.21363503339017387,
+              0.4915807496221668,
+              0.2892330542776109,
+              0.005548342806638185,
+              2.8177608673018995e-06,
+              2.142542920857693e-09
+            ],
+            [
+              0.08589283190227187,
+              0.4008825625153673,
+              0.48862405008433496,
+              0.024564140299370152,
+              3.6357353767058065e-05,
+              5.7844888656788385e-08
+            ],
+            [
+              0.06373674172963713,
+              0.3606013848323481,
+              0.5404513064396642,
+              0.03514085625020824,
+              6.957521341832695e-05,
+              1.355347239995197e-07
+            ],
+            [
+              0.008584553280740365,
+              0.1383359211466489,
+              0.682091258578462,
+              0.16940077058215985,
+              0.001578301761806844,
+              9.194650182120512e-06
+            ],
+            [
+              0.24681167949500826,
+              0.49494676519658054,
+              0.2542023636519779,
+              0.004037522104229252,
+              1.6684508730158143e-06,
+              1.1013310263763287e-09
+            ],
+            [
+              0.1617297894920236,
+              0.47358376633584437,
+              0.35519736833572035,
+              0.009482142439713015,
+              6.926634074866378e-06,
+              6.762623794287492e-09
+            ],
+            [
+              0.08688819495977956,
+              0.40240713201516504,
+              0.4864662409038656,
+              0.02420297005235783,
+              3.540619297826009e-05,
+              5.587585372168746e-08
+            ],
+            [
+              0.03480857844716151,
+              0.2804282698295862,
+              0.6203743238212491,
+              0.06417219037648036,
+              0.0002160272536065877,
+              6.102719162237591e-07
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              0.0007267743520518095,
+              0.03139630805423598,
+              0.5273100933190417,
+              0.4247707088025604,
+              0.015548076801865762,
+              0.000248038670244366
+            ],
+            [
+              5.121490701121177e-05,
+              0.005312885872620839,
+              0.2853055285050778,
+              0.6356015835347164,
+              0.07102673435395124,
+              0.002702052826622503
+            ],
+            [
+              1.619042462454467e-07,
+              7.961705390491163e-05,
+              0.037811278114736925,
+              0.5508463837825225,
+              0.35160227370991004,
+              0.05966028543467938
+            ],
+            [
+              3.6262928733037297e-10,
+              6.921611925837479e-07,
+              0.0023475654182283185,
+              0.2017293800702431,
+              0.48956038447417205,
+              0.30636197751353467
+            ],
+            [
+              0.058390660199786684,
+              0.34867703469023187,
+              0.5541424807675672,
+              0.0387065183024784,
+              8.313462588527276e-05,
+              1.7141405050935532e-07
+            ],
+            [
+              0.007827030143570387,
+              0.13145529266091283,
+              0.6810023795191629,
+              0.17794510388037854,
+              0.0017594949560491013,
+              1.0698839926326364e-05
+            ],
+            [
+              0.003615924129880469,
+              0.08446913048784767,
+              0.6532148918364793,
+              0.25464388551473427,
+              0.004021810503070489,
+              3.4357527987860514e-05
+            ],
+            [
+              3.7686130710207094e-05,
+              0.004290640474387736,
+              0.2615508664543494,
+              0.6495048387437345,
+              0.08123156155333666,
+              0.0033844066434814968
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              2.6564857389570753e-06,
+              0.0006412074003002829,
+              0.11083502458810715,
+              0.6712078433641344,
+              0.2000826291639889,
+              0.017230638997730252
+            ],
+            [
+              1.6607961728830837e-06,
+              0.0004540574440726507,
+              0.09354282501777961,
+              0.6588473260718594,
+              0.22529624565525974,
+              0.02185788501485575
+            ],
+            [
+              3.9933138156685265e-13,
+              2.8035196183823923e-09,
+              6.457814480696657e-05,
+              0.03370635380039219,
+              0.2766287130096074,
+              0.6896003522412745
+            ],
+            [
+              1.3544843152671468e-13,
+              1.1517905365845919e-09,
+              3.521937565794572e-05,
+              0.02411070879332814,
+              0.23646672424650073,
+              0.7393873464325872
+            ],
+            [
+              0.0012107167035757974,
+              0.043387012427789,
+              0.5734444947796995,
+              0.37124337784792594,
+              0.010574692562631216,
+              0.00013970567837851
+            ],
+            [
+              2.6595583298917754e-05,
+              0.0033598406333520316,
+              0.23614509995877722,
+              0.6623227358094548,
+              0.09381993032102676,
+              0.004325797694090361
+            ],
+            [
+              5.228996610354271e-07,
+              0.0001924694395002513,
+              0.060439531343245825,
+              0.6131977149458798,
+              0.28894556167387,
+              0.037224199697843074
+            ],
+            [
+              8.024805745078052e-11,
+              2.0767018211030217e-07,
+              0.0011001550290120348,
+              0.14308208059002353,
+              0.46285963589317125,
+              0.392957920737363
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 2,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  },
+  {
+    "heldout_release_72h": [
+      0.7974791107212446,
+      0.799858490478206,
+      1.1962186660818668,
+      1.1997877357173088,
+      0.6483662344434422,
+      0.7640737517861544,
+      0.9725493516651631,
+      1.1461106276792314
+    ],
+    "name": "release_sigma0.15_budget3",
+    "request": {
+      "budget": 3,
+      "cost_unit": "assay",
+      "evidence_revision": "release_sigma0.15_budget3",
+      "experiments": [
+        {
+          "available": true,
+          "cost": 1,
+          "description": "starting inventory assay",
+          "id": "inventory",
+          "likelihoods": [
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.530626736531063e-06,
+              0.0004275297064603061,
+              0.09078215939267092,
+              0.6562962427272093,
+              0.2297424055987437,
+              0.02275013194817921
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ],
+            [
+              1.1224881271355516e-13,
+              9.864753962249812e-10,
+              3.167025524547483e-05,
+              0.022718460706346096,
+              0.22974240559874398,
+              0.7475074624530769
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 0.25 h on an independently prepared unit",
+          "id": "release_0_25h",
+          "likelihoods": [
+            [
+              0.7126215429294136,
+              0.2582920196100882,
+              0.02903721497798839,
+              4.9220602203026154e-05,
+              1.880061217818252e-09,
+              2.4558133304708463e-13
+            ],
+            [
+              0.6946389038906233,
+              0.2726510242490019,
+              0.032649147415638846,
+              6.092187166417684e-05,
+              2.572712043402703e-09,
+              3.597122599785507e-13
+            ],
+            [
+              0.6943631072363592,
+              0.27286927541355677,
+              0.03270649724783137,
+              6.11175169965561e-05,
+              2.5848944096296123e-09,
+              3.61710661422876e-13
+            ],
+            [
+              0.6664861694537428,
+              0.2946111465456458,
+              0.03881892967467615,
+              8.375020814166412e-05,
+              4.1171556164343315e-09,
+              6.379341499496149e-13
+            ],
+            [
+              0.6743772925199681,
+              0.28852172645370244,
+              0.03702423978091118,
+              7.673762768833914e-05,
+              3.617185106996601e-09,
+              5.447864381835643e-13
+            ],
+            [
+              0.6667144646186852,
+              0.29443571369748434,
+              0.03876627748021466,
+              8.354010111966126e-05,
+              4.101861073024793e-09,
+              6.350475700855895e-13
+            ],
+            [
+              0.6348459574898111,
+              0.3184852826751945,
+              0.04655124745998773,
+              0.00011750556302492221,
+              6.810801922441101e-09,
+              1.1798340082691539e-12
+            ],
+            [
+              0.6228425015072058,
+              0.32730527354777306,
+              0.04971919712731265,
+              0.00013301962025957792,
+              8.195969014579418e-09,
+              1.4799272918253337e-12
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 1 h on an independently prepared unit",
+          "id": "release_1h",
+          "likelihoods": [
+            [
+              0.6012641313620645,
+              0.3428132643349261,
+              0.055757236045266945,
+              0.0001653569012438627,
+              1.1354292173137992e-08,
+              2.206457239140036e-12
+            ],
+            [
+              0.5253459444763621,
+              0.3934335859822903,
+              0.0808797114027926,
+              0.0003407242391780807,
+              3.389090796890315e-08,
+              8.469003276445619e-12
+            ],
+            [
+              0.5205752695030813,
+              0.39638791205252855,
+              0.08268083740277854,
+              0.00035594480534317796,
+              3.622707334116626e-08,
+              9.195089134550471e-12
+            ],
+            [
+              0.40595224340632985,
+              0.45736904614707263,
+              0.13569585128530637,
+              0.0009826851249155055,
+              1.7397202434210612e-07,
+              6.435130206483564e-11
+            ],
+            [
+              0.4979249381470544,
+              0.41000779368164664,
+              0.09163011586783654,
+              0.0004371026894349761,
+              4.9600471840882676e-08,
+              1.3555601086068236e-11
+            ],
+            [
+              0.46493270907183953,
+              0.4285600647980626,
+              0.10592063088123638,
+              0.0005865172428556331,
+              7.798226930866292e-08,
+              2.3736568266485847e-11
+            ],
+            [
+              0.366500795563766,
+              0.4729486943104029,
+              0.15916562666371492,
+              0.001384584981833803,
+              2.983541008694246e-07,
+              1.2618150968535247e-10
+            ],
+            [
+              0.3208387773232325,
+              0.4864582406224002,
+              0.19063746568331397,
+              0.0020649526438125676,
+              5.63447269064099e-07,
+              2.7997171248017594e-10
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 4 h on an independently prepared unit",
+          "id": "release_4h",
+          "likelihoods": [
+            [
+              0.21363503339017387,
+              0.4915807496221668,
+              0.2892330542776109,
+              0.005548342806638185,
+              2.8177608673018995e-06,
+              2.142542920857693e-09
+            ],
+            [
+              0.08589283190227187,
+              0.4008825625153673,
+              0.48862405008433496,
+              0.024564140299370152,
+              3.6357353767058065e-05,
+              5.7844888656788385e-08
+            ],
+            [
+              0.06373674172963713,
+              0.3606013848323481,
+              0.5404513064396642,
+              0.03514085625020824,
+              6.957521341832695e-05,
+              1.355347239995197e-07
+            ],
+            [
+              0.008584553280740365,
+              0.1383359211466489,
+              0.682091258578462,
+              0.16940077058215985,
+              0.001578301761806844,
+              9.194650182120512e-06
+            ],
+            [
+              0.24681167949500826,
+              0.49494676519658054,
+              0.2542023636519779,
+              0.004037522104229252,
+              1.6684508730158143e-06,
+              1.1013310263763287e-09
+            ],
+            [
+              0.1617297894920236,
+              0.47358376633584437,
+              0.35519736833572035,
+              0.009482142439713015,
+              6.926634074866378e-06,
+              6.762623794287492e-09
+            ],
+            [
+              0.08688819495977956,
+              0.40240713201516504,
+              0.4864662409038656,
+              0.02420297005235783,
+              3.540619297826009e-05,
+              5.587585372168746e-08
+            ],
+            [
+              0.03480857844716151,
+              0.2804282698295862,
+              0.6203743238212491,
+              0.06417219037648036,
+              0.0002160272536065877,
+              6.102719162237591e-07
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 16 h on an independently prepared unit",
+          "id": "release_16h",
+          "likelihoods": [
+            [
+              0.0007267743520518095,
+              0.03139630805423598,
+              0.5273100933190417,
+              0.4247707088025604,
+              0.015548076801865762,
+              0.000248038670244366
+            ],
+            [
+              5.121490701121177e-05,
+              0.005312885872620839,
+              0.2853055285050778,
+              0.6356015835347164,
+              0.07102673435395124,
+              0.002702052826622503
+            ],
+            [
+              1.619042462454467e-07,
+              7.961705390491163e-05,
+              0.037811278114736925,
+              0.5508463837825225,
+              0.35160227370991004,
+              0.05966028543467938
+            ],
+            [
+              3.6262928733037297e-10,
+              6.921611925837479e-07,
+              0.0023475654182283185,
+              0.2017293800702431,
+              0.48956038447417205,
+              0.30636197751353467
+            ],
+            [
+              0.058390660199786684,
+              0.34867703469023187,
+              0.5541424807675672,
+              0.0387065183024784,
+              8.313462588527276e-05,
+              1.7141405050935532e-07
+            ],
+            [
+              0.007827030143570387,
+              0.13145529266091283,
+              0.6810023795191629,
+              0.17794510388037854,
+              0.0017594949560491013,
+              1.0698839926326364e-05
+            ],
+            [
+              0.003615924129880469,
+              0.08446913048784767,
+              0.6532148918364793,
+              0.25464388551473427,
+              0.004021810503070489,
+              3.4357527987860514e-05
+            ],
+            [
+              3.7686130710207094e-05,
+              0.004290640474387736,
+              0.2615508664543494,
+              0.6495048387437345,
+              0.08123156155333666,
+              0.0033844066434814968
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        },
+        {
+          "available": true,
+          "cost": 1,
+          "description": "cumulative release after 48 h on an independently prepared unit",
+          "id": "release_48h",
+          "likelihoods": [
+            [
+              2.6564857389570753e-06,
+              0.0006412074003002829,
+              0.11083502458810715,
+              0.6712078433641344,
+              0.2000826291639889,
+              0.017230638997730252
+            ],
+            [
+              1.6607961728830837e-06,
+              0.0004540574440726507,
+              0.09354282501777961,
+              0.6588473260718594,
+              0.22529624565525974,
+              0.02185788501485575
+            ],
+            [
+              3.9933138156685265e-13,
+              2.8035196183823923e-09,
+              6.457814480696657e-05,
+              0.03370635380039219,
+              0.2766287130096074,
+              0.6896003522412745
+            ],
+            [
+              1.3544843152671468e-13,
+              1.1517905365845919e-09,
+              3.521937565794572e-05,
+              0.02411070879332814,
+              0.23646672424650073,
+              0.7393873464325872
+            ],
+            [
+              0.0012107167035757974,
+              0.043387012427789,
+              0.5734444947796995,
+              0.37124337784792594,
+              0.010574692562631216,
+              0.00013970567837851
+            ],
+            [
+              2.6595583298917754e-05,
+              0.0033598406333520316,
+              0.23614509995877722,
+              0.6623227358094548,
+              0.09381993032102676,
+              0.004325797694090361
+            ],
+            [
+              5.228996610354271e-07,
+              0.0001924694395002513,
+              0.060439531343245825,
+              0.6131977149458798,
+              0.28894556167387,
+              0.037224199697843074
+            ],
+            [
+              8.024805745078052e-11,
+              2.0767018211030217e-07,
+              0.0011001550290120348,
+              0.14308208059002353,
+              0.46285963589317125,
+              0.392957920737363
+            ]
+          ],
+          "measurement_unit": "mg_P",
+          "outcomes": [
+            "(-inf,.1)",
+            "[.1,.3)",
+            "[.3,.6)",
+            "[.6,.9)",
+            "[.9,1.1)",
+            "[1.1,inf)"
+          ],
+          "unavailable_reason": null
+        }
+      ],
+      "max_batch_size": 3,
+      "min_information_bits": 1e-06,
+      "min_predictive_probability": 1e-08,
+      "observations": [],
+      "particles": [
+        {
+          "id": "s0",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s1",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s2",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s3",
+          "model_id": "one_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s4",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s5",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s6",
+          "model_id": "two_rate",
+          "weight": 0.125
+        },
+        {
+          "id": "s7",
+          "model_id": "two_rate",
+          "weight": 0.125
+        }
+      ],
+      "resolution_probability": 0.95,
+      "state_definition": "shared finite model/parameter state across experiments"
+    }
+  }
+]

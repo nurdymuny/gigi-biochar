@@ -1,0 +1,8 @@
+{
+  "stage": "before comparative scoring; planted cases and methods deliberately selected",
+  "sha256": {
+    "experiments/measurement_design/PROTOCOL.md": "a0c30225893a235732bbb5b81637efce7d31714af6af6ecfb7ae4423707c9110",
+    "experiments/measurement_design/fixtures.py": "827bf3963fe989a4c3f64a726d2acf7866e4e3b0c107916d0cf7f4d362fce49b",
+    "experiments/measurement_design/cases.json": "0bcf346349ba4203881804d400a3a09da8cf8eaae6a91815a327375d5f2f1b97"
+  }
+}

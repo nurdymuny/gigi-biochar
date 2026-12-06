@@ -19,3 +19,7 @@ data/source/table1.html -text
 # Preserve C2 protocol, source and recorded evidence fingerprints.
 /experiments/cycle_screening_c2/** -text whitespace=cr-at-eol
 /experiments/cycle_screening_c2/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the Voracity protocols, source and evidence fingerprints.
+/experiments/measurement_design/** -text whitespace=cr-at-eol
+/experiments/measurement_design/**/*.log whitespace=cr-at-eol,-blank-at-eof

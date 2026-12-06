@@ -1,0 +1,81 @@
+name: Voracity measurement design
+on:
+  push:
+    paths:
+      - 'experiments/measurement_design/**'
+      - '.github/workflows/measurement-design.yml'
+  pull_request:
+    paths:
+      - 'experiments/measurement_design/**'
+      - '.github/workflows/measurement-design.yml'
+  workflow_dispatch:
+    inputs:
+      native_mutations:
+        description: 'Run all Rust targets and ten compiled source removals'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  paired-design:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_BUILD_JOBS: '2'
+    defaults:
+      run:
+        working-directory: biochar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: biochar
+      - uses: actions/checkout@v4
+        with:
+          repository: nurdymuny/gigi
+          ref: c2833c8d2618b5c41835775a9bbce8875feaebb9
+          path: gigi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.92.0'
+      - run: python -m pip install -r experiments/measurement_design/requirements.txt
+      - run: python -m experiments.measurement_design.verify_evidence
+      - run: python -m unittest discover -s tests -v
+      - name: Native focused tests and route coverage
+        working-directory: gigi
+        run: cargo test --locked --features kahler --test experiment_design --test openapi_route_coverage
+      - name: All Rust targets
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: cargo test --locked --features kahler --all-targets
+      - working-directory: gigi
+        run: cargo build --locked --features kahler --bin gigi-stream
+      - run: python -m experiments.measurement_design.run --binary ../target/debug/gigi-stream --engine-source ../gigi/src/experiment_design.rs --output build/design-live
+      - run: python -m experiments.measurement_design.review_math --output build/design-math.json
+      - run: python -m experiments.measurement_design.report --results build/design-live/results.json --output build/design-report
+      - run: python -m experiments.cycle_screening.run_c0 --mutations --output build/design-c0
+      - run: python -m experiments.cycle_screening_c1.run_c1 --binary ../target/debug/gigi-stream --output build/design-c1
+      - run: python -m experiments.cycle_screening_c2.run_c2 --binary ../target/debug/gigi-stream --output build/design-c2
+      - name: Actual compiled mutations and restored live run
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: python scripts/verify_measurement_design_mutations.py --biochar ../biochar --baseline ../biochar/build/design-live/results.json --output ../biochar/build/design-mutations --target-dir ../target
+      - name: Confirm exact source restoration
+        if: always()
+        working-directory: gigi
+        run: git diff --exit-code HEAD -- src/experiment_design.rs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voracity-measurement-design
+          path: |
+            biochar/build/design*/**/*.json
+            biochar/build/design*/**/*.jsonl
+            biochar/build/design*/**/*.log
+            biochar/build/design-report/*.svg
+            biochar/build/design-report/*.md
+            !biochar/build/**/.runtime/**
