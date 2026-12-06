@@ -1,0 +1,13 @@
+{
+  "c0_commit": "386084c1bedcb40cd4d33842b84a2db6c384e6d2",
+  "engine_commit": "475719632fa3b075230db67456e7c8888a34a06e",
+  "sha256": {
+    "experiments/cycle_screening_c1/PROTOCOL.md": "f825dd44e58412479586f0ffbbf0b396c391ce13a3851a0e604b1d439da2e23a",
+    "experiments/cycle_screening_c1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening_c1/backends.py": "90dc701aa50d3ef3764f40dd4b52017d0c5ea3979bd634f600d429d58eb7df46",
+    "experiments/cycle_screening_c1/frozen_requests.json": "86656545cbd284730bc2d52e203415f3f0bc2bb0cf545fc2927a10b558bab61a",
+    "experiments/cycle_screening_c1/run_c1.py": "7e78aa40455c48e928dd48529b2754560985ab332134e83488933273b865253b",
+    "experiments/cycle_screening_c1/test_c1.py": "3c54a4b9a3f5b5b7e664f5a1013964c064c2959231c36a6c889dedba66690f21"
+  },
+  "stage": "before first live C1 scoring"
+}

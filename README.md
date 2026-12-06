@@ -16,6 +16,15 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Cycle-screening C1:** the [live-engine comparison](experiments/cycle_screening_c1/README.md)
+now passes all 23 checks against independent SciPy calculations. GIGI carries
+phosphorus and elapsed time through the same toy experiments; the largest
+per-cycle yield difference is 4.22e-14 mg. Seven compiled engine mutations and
+ten adapter/workflow mutations make the tests fail, and all nine original C0
+mutations are caught again. Both backends reject 7/7 invalid requests and accept
+2/2 valid requests. This verifies the numerical integration; real biochar
+predictions still need calibrated models and independent laboratory tests.
+
 **Cycle-screening C0:** the [v0.3 specification](docs/CYCLE_SCREENING_SPEC.md)
 now has [executable synthetic controls](experiments/cycle_screening/README.md).
 Two toy materials with the same loaded inventory behave differently over time.
@@ -317,7 +326,7 @@ The table archiver extracts the first HTML table, so manually confirm it is stil
 
 The **25 tests** check source-file hashes, all-cell extraction agreement, NR missingness, strict thresholds, known screening counts, sensitivity, the planted filter mechanism, rejection of incomplete/duplicate designs and excess roundtrip rows, all 540 workbook pairs, a known negative cell, preservation of label anomalies, all 72 Wang summaries with SD and null replicate counts, and the PDF source-binding guard. Five contact-time tests cover signed ranking, rejection of transient threshold attainment, first-sample versus absent attainment, SD sensitivity and touching uncertainty bands. The PDF guard accepts a matching fixture and rejects separately planted source, PDF, and embedded-digest changes.
 
-GitHub Actions is configured to run these under Python 3.12 on Ubuntu 24.04, regenerate all data layers, summaries, the contact-time report and the manuscript, and fail on unexpected diffs. It then checks the committed PDF manifest, installs TeX Live, compiles a fresh PDF, compares its content with the committed export, and uploads the verified compilation as an artifact. It does not start GIGI. Live execution and visual PDF review remain separate checks. A workflow definition is not evidence that a hosted run succeeded; inspect the status of the exact commit. There are no random samples or random seeds in this descriptive analysis.
+GitHub Actions is configured to run these under Python 3.12 on Ubuntu 24.04, regenerate all data layers, summaries, the contact-time report and the manuscript, and fail on unexpected diffs. It then checks the committed PDF manifest, installs TeX Live, compiles a fresh PDF, compares its content with the committed export, and uploads the verified compilation as an artifact. That descriptive-analysis job does not start GIGI. The separate C1 workflow runs the live engine comparison; visual PDF review remains a separate check. A workflow definition is not evidence that a hosted run succeeded; inspect the status of the exact commit. There are no random samples or random seeds in this descriptive analysis.
 
 ## Troubleshooting
 

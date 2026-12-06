@@ -11,3 +11,7 @@ data/source/table1.html -text
 /experiments/cycle_screening/** -text whitespace=cr-at-eol
 # Preserve raw test output, including the harness's trailing blank line.
 /experiments/cycle_screening/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the C1 source and evidence bytes used by the archived fingerprints.
+/experiments/cycle_screening_c1/** -text whitespace=cr-at-eol
+/experiments/cycle_screening_c1/**/*.log whitespace=cr-at-eol,-blank-at-eof
