@@ -1,0 +1,15 @@
+test_dictionary_binding_rejects_stale_projection (experiments.voracity_dual.test_dual.DualTests.test_dictionary_binding_rejects_stale_projection) ... FAIL
+
+======================================================================
+FAIL: test_dictionary_binding_rejects_stale_projection (experiments.voracity_dual.test_dual.DualTests.test_dictionary_binding_rejects_stale_projection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2cofgs_0\experiments\voracity_dual\test_dual.py", line 104, in test_dictionary_binding_rejects_stale_projection
+    with self.assertRaisesRegex(ValueError, "different dictionary"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

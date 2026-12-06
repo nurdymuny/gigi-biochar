@@ -27,3 +27,7 @@ data/source/table1.html -text
 # Preserve V1 frozen source, exact NumPy arrays and removal-control receipts.
 /experiments/voracity_search/** -text whitespace=cr-at-eol
 /experiments/voracity_search/**/*.txt whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve V2 source freezes, provenance amendment and raw removal receipts.
+/experiments/voracity_dual/** -text whitespace=cr-at-eol
+/experiments/voracity_dual/**/*.txt whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

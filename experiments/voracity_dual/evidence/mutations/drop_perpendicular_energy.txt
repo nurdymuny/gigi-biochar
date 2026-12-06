@@ -1,0 +1,14 @@
+test_perpendicular_energy_is_preserved (experiments.voracity_dual.test_dual.DualTests.test_perpendicular_energy_is_preserved) ... FAIL
+
+======================================================================
+FAIL: test_perpendicular_energy_is_preserved (experiments.voracity_dual.test_dual.DualTests.test_perpendicular_energy_is_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 90, in test_perpendicular_energy_is_preserved
+    self.assertAlmostEqual(result.fit.loss, .0625, places=12)
+AssertionError: 0.0 != 0.0625 within 12 places (0.0625 difference)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

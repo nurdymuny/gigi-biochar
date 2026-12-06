@@ -1,0 +1,35 @@
+name: Voracity dual refinement
+on:
+  push:
+    paths:
+      - 'experiments/voracity_dual/**'
+      - '.github/workflows/voracity-dual.yml'
+  pull_request:
+    paths:
+      - 'experiments/voracity_dual/**'
+      - '.github/workflows/voracity-dual.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r experiments/voracity_dual/requirements.txt
+      - run: python -m unittest experiments.voracity_dual.test_dual -v
+      - run: python -m experiments.voracity_dual.verify
+      - run: python -m experiments.voracity_dual.mutations --output build/dual-mutations
+      - run: python -m experiments.voracity_dual.math_checks --output build/dual-math.json
+      - run: python -m experiments.voracity_dual.run --output build/dual-run
+      - run: python -m experiments.voracity_dual.report --results build/dual-run/results.json --output build/dual-report
+      - run: python -m experiments.voracity_search.verify
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voracity-dual-refinement
+          path: build/dual*

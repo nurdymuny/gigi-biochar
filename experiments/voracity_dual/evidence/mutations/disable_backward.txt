@@ -1,0 +1,21 @@
+test_dual_escapes_double_distractor_swap_trap (experiments.voracity_dual.test_dual.DualTests.test_dual_escapes_double_distractor_swap_trap) ... FAIL
+
+======================================================================
+FAIL: test_dual_escapes_double_distractor_swap_trap (experiments.voracity_dual.test_dual.DualTests.test_dual_escapes_double_distractor_swap_trap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 24, in test_dual_escapes_double_distractor_swap_trap
+    self.assertEqual(result.fit.support, truth)
+AssertionError: Tuples differ: (2, 3) != (0, 1)
+
+First differing element 0:
+2
+0
+
+- (2, 3)
++ (0, 1)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

@@ -1,0 +1,34 @@
+test_dual_cost_matches_direct_deletions (experiments.voracity_dual.test_dual.DualTests.test_dual_cost_matches_direct_deletions) ... FAIL
+
+======================================================================
+FAIL: test_dual_cost_matches_direct_deletions (experiments.voracity_dual.test_dual.DualTests.test_dual_cost_matches_direct_deletions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 35, in test_dual_cost_matches_direct_deletions
+    np.testing.assert_allclose(costs, measured, rtol=1e-9, atol=1e-12)
+  File "C:\Users\nurdm\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\testing\_private\utils.py", line 1768, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\nurdm\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\testing\_private\utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-09, atol=1e-12
+
+Mismatched elements: 12 / 12 (100%)
+First 5 mismatches are at indices:
+ [0]: 0.2761564516270654 (ACTUAL), 0.01636064023154221 (DESIRED)
+ [1]: 0.239521606029061 (ACTUAL), 0.008637704131888801 (DESIRED)
+ [2]: 0.2824104327724268 (ACTUAL), 0.01426854006004985 (DESIRED)
+ [3]: 0.010433472569044486 (ACTUAL), 0.0008396870158746128 (DESIRED)
+ [4]: 0.16388073255492872 (ACTUAL), 0.0077668223858988195 (DESIRED)
+Max absolute difference among violations: 2.53481064
+Max relative difference among violations: 42.2317245
+ ACTUAL: array([0.276156, 0.239522, 0.28241 , 0.010433, 0.163881, 2.652294,
+       2.014835, 0.513404, 0.362079, 0.512737, 0.198626, 0.002947])
+ DESIRED: array([1.636064e-02, 8.637704e-03, 1.426854e-02, 8.396870e-04,
+       7.766822e-03, 1.174834e-01, 4.660548e-02, 1.408346e-02,
+       1.415165e-02, 1.603180e-02, 7.827828e-03, 1.056766e-04])
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (failures=1)

@@ -1,0 +1,25 @@
+test_swaps_improve_the_hybrid (experiments.voracity_dual.test_dual.DualTests.test_swaps_improve_the_hybrid) ... FAIL
+
+======================================================================
+FAIL: test_swaps_improve_the_hybrid (experiments.voracity_dual.test_dual.DualTests.test_swaps_improve_the_hybrid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 42, in test_swaps_improve_the_hybrid
+    self.assertEqual(after.fit.support, (2, 4, 6))
+AssertionError: Tuples differ: (2, 4, 8) != (2, 4, 6)
+
+First differing element 2:
+8
+6
+
+- (2, 4, 8)
+?        ^
+
++ (2, 4, 6)
+?        ^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+FAILED (failures=1)

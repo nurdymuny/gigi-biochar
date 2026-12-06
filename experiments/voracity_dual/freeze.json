@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-06T23:49:51.133444+00:00",
+  "stage": "after analytic development tests, before scoring the unchanged 140 archived cases",
+  "sources": {
+    "PROTOCOL.md": "538e4a4deb69d71fa9bc0811d67e72a182b78561ae9254d6042e4b457192c2c6",
+    "algorithm.py": "f8ff1c0f58e9806f81d69d2cc9d701f068e472b46ec6b8d1bf045e519b0bc15f",
+    "controls.py": "a476b11aa63a892dcb0b6e4d6c35134ee6eb5aec7db5a3e37d48f4168237e145",
+    "reference.py": "a978e885e7737de0e9473d6f9e6dc033c598e829da72e5c20ab65f18340c7237",
+    "test_dual.py": "0317e4957dc6a62e2add5104ede82436dea82373a4a8d07d8ecbbce40adb283f",
+    "mutations.py": "d0f336d434147fbc68c0ca47cf12868673a2c5834174c146323b972cca2ac278",
+    "run.py": "6b54e8d6c4ad24f970da09f5713157cb3db1bbd121f64027eff7b66d29cf8829"
+  },
+  "v1_sources": {
+    "algorithm.py": "d503f71b9fd03570bbbb5eac13cbff94922c24f245eb9a7acb463c95105610d7",
+    "reference.py": "75a90a3b4f34c90f1d62516e26e10baba873b962ce9e05efcbb84836e6b7b929",
+    "verify.py": "497cd07a193c0d6d5e59624b9dd646a3a575785bd76b272663a5aca5ba3c025b",
+    "freeze.json": "234e2f61cedfce0e892b451d7e8ab56b056ce17a3b62ac69e4be08280cf4184d",
+    "portability_amendment.json": "87098841a412b6d21cfc77faf79006a9784c65551885def4a0d380c3b34c2323"
+  },
+  "archived_inputs_sha256": "5ac82e59cb9f6a37616bb230c429a2f16136e18fffa5aafa925166eb74a7ec9f"
+}

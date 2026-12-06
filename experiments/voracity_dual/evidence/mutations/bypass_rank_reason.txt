@@ -1,0 +1,17 @@
+test_rank_refusal_is_named_before_condition (experiments.voracity_dual.test_dual.DualTests.test_rank_refusal_is_named_before_condition) ... FAIL
+
+======================================================================
+FAIL: test_rank_refusal_is_named_before_condition (experiments.voracity_dual.test_dual.DualTests.test_rank_refusal_is_named_before_condition)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 73, in test_rank_refusal_is_named_before_condition
+    self.assertEqual(result.backward_status, "refused_rank_deficient")
+AssertionError: 'refused_condition_limit' != 'refused_rank_deficient'
+- refused_condition_limit
++ refused_rank_deficient
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

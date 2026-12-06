@@ -1,0 +1,19 @@
+test_all_planted_controls_recover (experiments.voracity_dual.test_dual.DualTests.test_all_planted_controls_recover) ... ok
+test_compact_query_needs_no_row_coordinate_access (experiments.voracity_dual.test_dual.DualTests.test_compact_query_needs_no_row_coordinate_access) ... ok
+test_condition_refusal_is_explicit (experiments.voracity_dual.test_dual.DualTests.test_condition_refusal_is_explicit) ... ok
+test_dictionary_binding_rejects_stale_projection (experiments.voracity_dual.test_dual.DualTests.test_dictionary_binding_rejects_stale_projection) ... ok
+test_dual_cost_matches_direct_deletions (experiments.voracity_dual.test_dual.DualTests.test_dual_cost_matches_direct_deletions) ... ok
+test_dual_escapes_double_distractor_swap_trap (experiments.voracity_dual.test_dual.DualTests.test_dual_escapes_double_distractor_swap_trap) ... ok
+test_forward_guard_when_backward_is_worse (experiments.voracity_dual.test_dual.DualTests.test_forward_guard_when_backward_is_worse) ... ok
+test_independent_backward_and_swap_references (experiments.voracity_dual.test_dual.DualTests.test_independent_backward_and_swap_references) ... ok
+test_perpendicular_energy_is_preserved (experiments.voracity_dual.test_dual.DualTests.test_perpendicular_energy_is_preserved) ... ok
+test_rank_refusal_is_named_before_condition (experiments.voracity_dual.test_dual.DualTests.test_rank_refusal_is_named_before_condition) ... ok
+test_swaps_improve_the_hybrid (experiments.voracity_dual.test_dual.DualTests.test_swaps_improve_the_hybrid) ... ok
+test_swaps_reject_equal_loss_moves (experiments.voracity_dual.test_dual.DualTests.test_swaps_reject_equal_loss_moves) ... ok
+test_wide_dictionary_returns_valid_forward_fallback (experiments.voracity_dual.test_dual.DualTests.test_wide_dictionary_returns_valid_forward_fallback) ... ok
+test_zero_budget_and_invalid_observation (experiments.voracity_dual.test_dual.DualTests.test_zero_budget_and_invalid_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.073s
+
+OK

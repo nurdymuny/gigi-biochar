@@ -1,0 +1,17 @@
+test_condition_refusal_is_explicit (experiments.voracity_dual.test_dual.DualTests.test_condition_refusal_is_explicit) ... FAIL
+
+======================================================================
+FAIL: test_condition_refusal_is_explicit (experiments.voracity_dual.test_dual.DualTests.test_condition_refusal_is_explicit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2dgnvguw\experiments\voracity_dual\test_dual.py", line 63, in test_condition_refusal_is_explicit
+    self.assertEqual(reverse.backward_status, "refused_condition_limit")
+AssertionError: 'eligible_completed' != 'refused_condition_limit'
+- eligible_completed
++ refused_condition_limit
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)

@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-12-06T23:48:59.579082+00:00",
+  "removals_caught": 9,
+  "original_untouched": true,
+  "records": [
+    {
+      "name": "baseline",
+      "gate": "",
+      "source_sha256": "f8ff1c0f58e9806f81d69d2cc9d701f068e472b46ec6b8d1bf045e519b0bc15f",
+      "expected_result_observed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "disable_backward",
+      "gate": "test_dual_escapes_double_distractor_swap_trap",
+      "source_sha256": "56527534266691b986868e86ecd4c33ba54a40a0501bdd2b05a80e61757e38a8",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "omit_dual_normalization",
+      "gate": "test_dual_cost_matches_direct_deletions",
+      "source_sha256": "4f1526c0dbea09be3896999949b2de8486cefa5e67d914444bb3861ec318a198",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "disable_swaps",
+      "gate": "test_swaps_improve_the_hybrid",
+      "source_sha256": "93e813864cd65049eb61c09d597c529dd8ee03ff3d2274d3e74cd6957391f6b1",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "bypass_condition_limit",
+      "gate": "test_condition_refusal_is_explicit",
+      "source_sha256": "d970fcee034bb771fb4c5c6be6a25273de3efe7225875252d4ee314427fe5a35",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "bypass_rank_reason",
+      "gate": "test_rank_refusal_is_named_before_condition",
+      "source_sha256": "3c57eb911fb3041f04ad597040540447f90f277b6745b9aa5783b01ae164754a",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "remove_forward_guard",
+      "gate": "test_forward_guard_when_backward_is_worse",
+      "source_sha256": "6ba3c29f0743482eed6245f863ae35f11baf69dcbf179ecdfff53e5084f295dc",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "drop_perpendicular_energy",
+      "gate": "test_perpendicular_energy_is_preserved",
+      "source_sha256": "cc9625cff348031b19596afa21521c59781b916bca715535a53f226ae9976dc5",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "bypass_dictionary_binding",
+      "gate": "test_dictionary_binding_rejects_stale_projection",
+      "source_sha256": "da06a258d1f2d7590a7b1a3567d392c4170165026b7db2a6b0ab4305412e0f4a",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "allow_equal_loss_swaps",
+      "gate": "test_swaps_reject_equal_loss_moves",
+      "source_sha256": "a6fd0ca64bf3d4606b2bb2fe3da8b7737b3d2aa320c5ae77ae6cfda201e9a7ce",
+      "expected_result_observed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "restored",
+      "gate": "",
+      "source_sha256": "f8ff1c0f58e9806f81d69d2cc9d701f068e472b46ec6b8d1bf045e519b0bc15f",
+      "expected_result_observed": true,
+      "exit_code": 0
+    }
+  ],
+  "rank_control_scope": "Named rank refusal is independently required; the condition guard still rejects that mutant's input."
+}

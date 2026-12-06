@@ -9,6 +9,12 @@ The algorithm file has SHA-256
 `d503f71b9fd03570bbbb5eac13cbff94922c24f245eb9a7acb463c95105610d7`.
 The name used in code and this review is **Voracity**.
 
+**Subsequent review and implementation:** [V2 dual refinement](../voracity_dual/README.md)
+adds the missing OLS-plus-swap comparator, backward elimination and prepared QR
+state. Its [mathematical response](../voracity_dual/REVIEW_RESPONSE.md) explains
+the complementary-gain interpretation below and the limits of recovery and
+speed claims. The V1 implementation and original results remain unchanged.
+
 Voracity V1 is **geometry-guided group proposal followed by ordinary greedy
 completion, with the completed greedy answer retained as a safeguard**. It
 does not replace the reconstruction objective with a geometric score. Its
@@ -237,6 +243,13 @@ $$
 difference directions with $\sigma_i^2<1$ contribute positively if retained.
 The test favors observations aligned with differences that individual atoms
 represent weakly. It is a contrast-sensitive proposal heuristic.
+
+Equivalently, with $f(S)=\|P_Sy\|^2$ and unit columns, it is the local
+gain interaction $\Delta_G(\varnothing)-\sum_{j\in G}\Delta_j(\varnothing)$.
+Positive interaction means that joint gain exceeds summed singleton gains;
+for a pair it violates submodularity at that comparison. This functional
+interpretation and the spectral contrast identity describe the same statistic.
+It does not by itself determine a global submodularity ratio.
 
 This is not a general measure of usefulness, mutual information, causal
 independence or nonlinear synergy. For an orthonormal group, every singular

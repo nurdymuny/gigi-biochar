@@ -1,0 +1,9 @@
+{
+  "random_pairs": 200,
+  "max_pair_interaction_error": 8.43769498715119e-15,
+  "max_deletion_cost_error": 1.2059797604990763e-14,
+  "max_full_rank_noise_trace_error": 1.2628786905111156e-15,
+  "checked_noise_variance_identity": "tr(A^2)=2*c^2 for a full-rank normalized pair; Gaussian variance is 4*sigma^4*c^2",
+  "near_collinear_difference_projection": 1.0,
+  "distinction": "Analysis checks only; V2 uses dual deletion, not an interaction threshold or pair recursion"
+}

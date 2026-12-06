@@ -16,6 +16,15 @@ For the pictures and results, open the [paper](paper/manuscript.pdf). The instru
 
 ## Research overview
 
+**Voracity V2 dual refinement:** the review exposed a missing strong comparator.
+On the unchanged 140 synthetic mixtures, [V2](experiments/voracity_dual/README.md)
+recovers all 140 supports, while OLS plus single-atom swaps recovers 138 and V1
+recovers 120. V2 retains forward OLS, adds eligible backward elimination in the
+dual geometry, and applies strictly improving swaps. It costs more time than
+OLS-plus-swap. The [results](experiments/voracity_dual/RESULTS.md) report all
+comparators, cold and compact timings, numerical refusals and nine real
+source-removal controls. This remains a Python research prototype.
+
 **Voracity structural search:** a new [Python prototype](experiments/voracity_search/README.md)
 decomposes related signal patterns before searching their parts together. In
 140 frozen synthetic mixtures, it recovers the complete correct set in 120

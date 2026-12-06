@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-06T23:52:29.700095+00:00",
+  "original_freeze_sha256": "8fcb578ce6b4b8809132cec5387fa2792892fb327577d58428e6d97a166ff0c2",
+  "reason": "After the first scored run, a provenance audit found the prepared-state key bound only D, not the actual QR frame. Bind D, Q, R and frame version; add a same-dictionary sign-flip rejection regression. Numerical search, eligibility thresholds, archived inputs and benchmark rules unchanged. Preserve the first run and rerun the same cohort and all removals.",
+  "source_changes": {
+    "algorithm.py": {
+      "before": "f8ff1c0f58e9806f81d69d2cc9d701f068e472b46ec6b8d1bf045e519b0bc15f",
+      "after": "e404bc925fc3a9574e8718834fbe951f03d45ead3c80732e11a36dc14b2b775f"
+    },
+    "test_dual.py": {
+      "before": "0317e4957dc6a62e2add5104ede82436dea82373a4a8d07d8ecbbce40adb283f",
+      "after": "d180c25d70499bed61ba46e25eee74dab77823fcab3bb491a73199203247c98d"
+    },
+    "run.py": {
+      "before": "6b54e8d6c4ad24f970da09f5713157cb3db1bbd121f64027eff7b66d29cf8829",
+      "after": "311987b54ed64814e029268e7ca707496aac2efc514bf6e6be5ee84e7feff309"
+    }
+  }
+}

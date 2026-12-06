@@ -1,0 +1,25 @@
+test_forward_guard_when_backward_is_worse (experiments.voracity_dual.test_dual.DualTests.test_forward_guard_when_backward_is_worse) ... FAIL
+
+======================================================================
+FAIL: test_forward_guard_when_backward_is_worse (experiments.voracity_dual.test_dual.DualTests.test_forward_guard_when_backward_is_worse)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\voracity-dual-mutations-2cofgs_0\experiments\voracity_dual\test_dual.py", line 55, in test_forward_guard_when_backward_is_worse
+    self.assertEqual(hybrid.fit.support, forward.fit.support)
+AssertionError: Tuples differ: (0, 5, 9) != (0, 5, 11)
+
+First differing element 2:
+9
+11
+
+- (0, 5, 9)
+?        ^
+
++ (0, 5, 11)
+?        ^^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.011s
+
+FAILED (failures=1)
