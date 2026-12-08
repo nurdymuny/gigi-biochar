@@ -1,0 +1,76 @@
+name: Real biochar C2
+on:
+  push:
+    paths:
+      - 'experiments/cycle_screening_c2/**'
+      - 'data/processed/**'
+      - '.github/workflows/cycle-c2.yml'
+  pull_request:
+    paths:
+      - 'experiments/cycle_screening_c2/**'
+      - 'data/processed/**'
+      - '.github/workflows/cycle-c2.yml'
+  workflow_dispatch:
+    inputs:
+      native_mutations:
+        description: 'Run all Rust targets and compile three native SUDOKU mutants'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  paired-real-data:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_BUILD_JOBS: '2'
+    defaults:
+      run:
+        working-directory: biochar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: biochar
+      - uses: actions/checkout@v4
+        with:
+          repository: nurdymuny/gigi
+          ref: 6c48082eadec44b4a056b63e4902ce9e1d28c78e
+          path: gigi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.92.0'
+      - run: python -m pip install numpy==2.4.0 scipy==1.16.3
+      - run: python -m experiments.cycle_screening_c2.verify_evidence
+      - run: python -m unittest discover -s tests -v
+      - run: python -m experiments.cycle_screening.run_c0 --mutations --output build/c2-c0
+      - name: All Rust targets
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: cargo test --locked --features kahler --all-targets
+      - working-directory: gigi
+        run: cargo build --locked --features kahler --bin gigi-stream
+      - run: python -m experiments.cycle_screening_c1.run_c1 --binary ../target/debug/gigi-stream --output build/c2-c1
+      - run: python -m experiments.cycle_screening_c2.run_c2 --binary ../target/debug/gigi-stream --output build/c2-live
+      - run: python -m experiments.cycle_screening_c2.check_mutations --binary ../target/debug/gigi-stream --output build/c2-python
+      - name: Compiled native mutants and restored paired suite
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: python scripts/verify_cycle_c2_mutations.py --biochar ../biochar --baseline ../biochar/build/c2-live/results.json --output ../biochar/build/c2-native --target-dir ../target
+      - name: Confirm production source restored
+        if: always()
+        working-directory: gigi
+        run: git diff --exit-code HEAD -- src/geometry/sudoku.rs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: real-biochar-c2
+          path: |
+            biochar/build/c2*/**/*.json
+            biochar/build/c2*/**/*.jsonl
+            biochar/build/c2*/**/*.log
+            !biochar/build/**/.runtime/**

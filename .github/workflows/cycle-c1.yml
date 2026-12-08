@@ -1,0 +1,82 @@
+name: Live cycle-screening C1
+on:
+  push:
+    paths:
+      - 'experiments/cycle_screening/**'
+      - 'experiments/cycle_screening_c1/**'
+      - 'docs/CYCLE_SCREENING_SPEC.md'
+      - 'docs/check_cycle_screening.py'
+      - '.github/workflows/cycle-c1.yml'
+  pull_request:
+    paths:
+      - 'experiments/cycle_screening/**'
+      - 'experiments/cycle_screening_c1/**'
+      - 'docs/CYCLE_SCREENING_SPEC.md'
+      - 'docs/check_cycle_screening.py'
+      - '.github/workflows/cycle-c1.yml'
+  workflow_dispatch:
+    inputs:
+      native_mutations:
+        description: 'Also run all Rust targets and rebuild seven native source mutants'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  paired-live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_BUILD_JOBS: '2'
+    defaults:
+      run:
+        working-directory: biochar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: biochar
+      - uses: actions/checkout@v4
+        with:
+          repository: nurdymuny/gigi
+          ref: d169acd0d431d4211564a8d243a37bee78d8dfb5
+          path: gigi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.92.0'
+      - run: python -m pip install numpy==2.4.0 scipy==1.16.3
+      - run: python -m experiments.cycle_screening_c1.verify_evidence
+      - run: python -m experiments.cycle_screening.run_c0 --mutations --output build/c1-c0-replay
+      - name: All Rust targets (optional full mutation audit)
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: cargo test --locked --features kahler --all-targets
+      - name: Build fresh engine
+        working-directory: gigi
+        run: cargo build --locked --features kahler --bin gigi-stream
+      - run: python -m experiments.cycle_screening_c1.run_c1 --binary ../target/debug/gigi-stream --output build/c1-live
+      - run: python -m experiments.cycle_screening_c1.check_workflow_mutations --binary ../target/debug/gigi-stream --output build/c1-workflow
+      - name: Seven compiled native mutants and restored full suite
+        if: github.event_name == 'workflow_dispatch' && inputs.native_mutations
+        working-directory: gigi
+        run: python scripts/verify_cycle_c1_mutations.py --biochar ../biochar --baseline ../biochar/build/c1-live/results.json --output ../biochar/build/c1-native --target-dir ../target
+      - name: Confirm engine source restored
+        if: always()
+        working-directory: gigi
+        run: git diff --exit-code -- src/response.rs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cycle-screening-c1
+          path: |
+            biochar/build/c1*/**/*.json
+            biochar/build/c1*/**/*.jsonl
+            biochar/build/c1*/**/*.log
+            !biochar/build/**/.runtime/**

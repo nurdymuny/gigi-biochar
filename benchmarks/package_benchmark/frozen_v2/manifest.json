@@ -1,0 +1,22 @@
+{
+  "version": "v2",
+  "seed": 20261206,
+  "frozen_utc": "2026-12-06T20:17:15.994169+00:00",
+  "corrupted": 40,
+  "valid": 40,
+  "absolute_tolerance": 1e-09,
+  "relative_tolerance": 1e-09,
+  "files": {
+    "benchmarks/package_benchmark/common.py": "afa984c80904c99125eaebe30246c887adc26ba81aa963887d6c8c18d1d7dcc6",
+    "benchmarks/package_benchmark/fixtures.py": "b89b5e199a2c82a5bfcd6b6679270137853812e6f483f0af1bfb9608c2817c91",
+    "benchmarks/package_benchmark/freeze.py": "caee512a4654ea960c11a72e4a87c07092442cfece5c5da12af64256381c449b",
+    "benchmarks/package_benchmark/probe_durability.py": "6e0de85e87b8e842fcdb35e507bb929cedd8181cfcf30c86229321d79ddcdafb",
+    "benchmarks/package_benchmark/run.py": "835a76007d909a30321d6492a03a283dd9fb49989da50d57abe04802bf0bed4c",
+    "benchmarks/package_benchmark/stores.py": "4fb09658226835df1d00ca6ee38255a4b700e9caeff2d7b4121866f2e3cae9c5",
+    "benchmarks/package_benchmark/DESIGN.md": "248bd8f2919add5a8bc556b6ab263aafbc7e874424a5fd1ea8fe9062041852fd",
+    "benchmarks/package_benchmark/requirements.txt": "ce13e1e7d04bd26ed664e999689ecbf5dde6720cf924c4dbd9e344bcc0f8b062",
+    "benchmarks/package_benchmark/protocol_snapshot.txt": "32becdc45369c27930ccd85d40006be17af69886d18b4ebf23165b799ab161d4",
+    "benchmarks/package_benchmark/frozen_v2/packages.json": "bd444a0aba79539ef43e4c00847e2d8bbceb0ab9426789118771f64ec9a3b7ae",
+    "benchmarks/package_benchmark/frozen_v2/oracle.json": "3f984b0b2d585402cde106088f68c907e22b34fe7c67c90a4b8be02d8088bf68"
+  }
+}

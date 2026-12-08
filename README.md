@@ -1,5 +1,12 @@
 # Biochar phosphorus capture with GIGI
 
+**Review handoff, 8 December 2026:** this research branch collects the later
+cycle-screening, package-persistence, measurement-design and Voracity methods
+with their frozen evidence archives. The [central biochar-to-CASMI audit index](https://github.com/nurdymuny/gigi/blob/research/casmi-audit-review-20261208/research/casmi_review_20261208/README.md)
+links the full history, source snapshots, negative findings and stopped CASMI
+ranker results. Historical experiment receipts have not been rerun for this
+publication.
+
 ## TL;DR — the plain-English version
 
 Plants need phosphorus to grow, but too much of it washing into rivers and lakes can cause problems. Biochar is a charcoal-like material made from plant or animal waste. Researchers are studying whether it can catch phosphorus before it escapes into the water.
@@ -15,6 +22,49 @@ This is a fresh look at existing research, not a new lab experiment. It does **n
 For the pictures and results, open the [paper](paper/manuscript.pdf). The instructions below explain how to repeat every calculation.
 
 ## Research overview
+
+**Voracity measurement selection:** GIGI can now recommend a next measurement
+or complementary pair from declared model predictions and update the choice
+after a result arrives. In [14 planted comparisons](experiments/measurement_design/RESULTS.md),
+its geometric selector beats plain greedy three times and ties eleven; against
+a stronger standard baseline it ties thirteen and loses once. Ten compiled
+source removals are caught. This is a tested design capability, not new biochar
+calibration or proof of laboratory savings. The [reproduction guide](experiments/measurement_design/README.md)
+contains commands, frozen protocols and raw evidence.
+
+The proposed larger meaning of **geometric consumption** is transformation,
+decomposition and assimilation into GIGI's native state. The current selector
+starts with prepared likelihoods; that raw-data digestion layer remains to be
+built. The [mathematical review](experiments/measurement_design/MATH_REVIEW.md)
+separates implemented behavior, established research and the proposed contract.
+
+
+**Real-data C2:** the [paired GIGI versus SQLite/SciPy experiment](experiments/cycle_screening_c2/README.md)
+uses the published biochar measurements. Both workflows make the same 103
+candidate decisions with no unsupported approvals. The early one-rate uptake
+fit predicts later measurements worse than carrying forward the 6 h mean
+(average absolute error 1.37 versus 0.79 mg/g). All 15 new source-removal
+mutations are caught. This validates the safeguards while exposing a model
+limitation; it demonstrates no incremental prediction or decision-quality
+advantage for GIGI on this benchmark.
+
+**Cycle-screening C1:** the [live-engine comparison](experiments/cycle_screening_c1/README.md)
+now passes all 23 checks against independent SciPy calculations. GIGI carries
+phosphorus and elapsed time through the same toy experiments; the largest
+per-cycle yield difference is 4.22e-14 mg. Seven compiled engine mutations and
+ten adapter/workflow mutations make the tests fail, and all nine original C0
+mutations are caught again. Both backends reject 7/7 invalid requests and accept
+2/2 valid requests. This verifies the numerical integration; real biochar
+predictions still need calibrated models and independent laboratory tests.
+
+**Cycle-screening C0:** the [v0.3 specification](docs/CYCLE_SCREENING_SPEC.md)
+now has [executable synthetic controls](experiments/cycle_screening/README.md).
+Two toy materials with the same loaded inventory behave differently over time.
+The checks reject a false pool alignment, keep ambiguous predictions unresolved,
+and avoid calling transport a second binding pool. All 12 C0 tests pass and all
+9 source-removal mutants are caught. These are planted models, not new evidence
+about real biochar. The companion GIGI SUDOKU upgrade distinguishes a missing
+measurement from a measured failure. See [results and limits](experiments/cycle_screening/RESULTS.md).
 
 A reproducible secondary analysis of **36 published biochar formulations and 540 archived isotherm observations**, with a scientific LaTeX research note, technical drawings, complete source provenance, and verified database queries.
 
@@ -32,6 +82,8 @@ A separate follow-up analyzes **72 kinetic means with standard deviations** from
 - [Published-table provenance](data/source/provenance.json) and [Dryad workbook provenance](data/source/dryad/provenance.json).
 - [Live screening evidence](results/live_verification.json) and [live measurement evidence](results/isotherm_live_verification.json).
 - [Next experiment and public-data acquisition plan](docs/NEXT_EXPERIMENT.md), including the measurements needed to test capture and later release.
+- [Proposed research: when a phosphorus filter becomes a phosphorus source](docs/PHOSPHORUS_RELEASE_RESEARCH_SPEC.md). The December 2026 v0.2 specification preserves the goal of predicting and controlling release, with an engineering-first plan and a public EPC0/native-P atlas. It separates existing-data findings from future experiments.
+- [GIGI measured-response engineering plan](docs/GIGI_RESPONSE_ENGINE_SPEC.md) and [review response with source verification](docs/PHOSPHORUS_SPEC_REVIEW_RESPONSE.md). The proposed additions preserve physical timing, predict forced output with mass balance, and assess model distinguishability. They are not implemented engine features. The small mathematical review checks run with `python docs/check_review_math.py`; they use synthetic examples, not chemical data.
 
 The manuscript includes two original vector technical drawings: the fiber-bundle record organization and a proposed upflow-column experiment with sampling locations and phosphorus mass balance. Its other figures show reported capacity estimates with SE, all 540 signed sorption observations, and the separate 72 kinetic means with SD. All graphics are embedded as editable TikZ/PGFPlots code in the standalone source.
 
@@ -299,7 +351,7 @@ The table archiver extracts the first HTML table, so manually confirm it is stil
 
 The **25 tests** check source-file hashes, all-cell extraction agreement, NR missingness, strict thresholds, known screening counts, sensitivity, the planted filter mechanism, rejection of incomplete/duplicate designs and excess roundtrip rows, all 540 workbook pairs, a known negative cell, preservation of label anomalies, all 72 Wang summaries with SD and null replicate counts, and the PDF source-binding guard. Five contact-time tests cover signed ranking, rejection of transient threshold attainment, first-sample versus absent attainment, SD sensitivity and touching uncertainty bands. The PDF guard accepts a matching fixture and rejects separately planted source, PDF, and embedded-digest changes.
 
-GitHub Actions is configured to run these under Python 3.12 on Ubuntu 24.04, regenerate all data layers, summaries, the contact-time report and the manuscript, and fail on unexpected diffs. It then checks the committed PDF manifest, installs TeX Live, compiles a fresh PDF, compares its content with the committed export, and uploads the verified compilation as an artifact. It does not start GIGI. Live execution and visual PDF review remain separate checks. A workflow definition is not evidence that a hosted run succeeded; inspect the status of the exact commit. There are no random samples or random seeds in this descriptive analysis.
+GitHub Actions is configured to run these under Python 3.12 on Ubuntu 24.04, regenerate all data layers, summaries, the contact-time report and the manuscript, and fail on unexpected diffs. It then checks the committed PDF manifest, installs TeX Live, compiles a fresh PDF, compares its content with the committed export, and uploads the verified compilation as an artifact. That descriptive-analysis job does not start GIGI. The separate C1 workflow runs the live engine comparison; visual PDF review remains a separate check. A workflow definition is not evidence that a hosted run succeeded; inspect the status of the exact commit. There are no random samples or random seeds in this descriptive analysis.
 
 ## Troubleshooting
 

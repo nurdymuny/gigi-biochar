@@ -1,0 +1,373 @@
+{
+  "binary_sha256": "547305ff6740a21ab4bf760321d82e5dfbff59a93871daeb3303aa750357b964",
+  "c0_results": {
+    "affine_order_difference_mg": -1.9970026649176586e-06,
+    "constant_inventory_routed_export_mg": 10.0,
+    "finite_filter": [
+      {
+        "model": 1,
+        "retained_mg": 4.577855614887623,
+        "time_half_h": 6.885612034746964
+      },
+      {
+        "model": 2,
+        "retained_mg": 1.4013063291101286,
+        "time_half_h": 2.0374825139594743
+      }
+    ],
+    "near_alias": {
+      "max_prediction_gap_mg": 5.2539875961987725e-05,
+      "multipliers": [
+        0.9323938199059483,
+        0.9323844960143687
+      ],
+      "status": "unresolved"
+    },
+    "noise_trials": {
+      "counts": {
+        "one": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        },
+        "two": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        }
+      },
+      "cycles": 48,
+      "replicates_per_truth": 128,
+      "sigma_mg": 0.01
+    },
+    "shared_state": {
+      "aligned_yield_mg": 1.73347530780866,
+      "false_identity_link": "refused",
+      "missing_link": "unresolved",
+      "unaligned_yield_mg": 0.9661878390570978
+    },
+    "table": [
+      {
+        "capture": 0.7316062037950086,
+        "dwell_h": 1.0,
+        "model": 1,
+        "mu": 0.38215871711056304,
+        "yield_mg": 0.7316062037950086
+      },
+      {
+        "capture": 0.7464022008309582,
+        "dwell_h": 3.0,
+        "model": 1,
+        "mu": 0.06689131082073661,
+        "yield_mg": 2.2392066024928745
+      },
+      {
+        "capture": 0.5959336486221479,
+        "dwell_h": 10.0,
+        "model": 1,
+        "mu": 0.00015016344887120234,
+        "yield_mg": 5.9593364862214795
+      },
+      {
+        "capture": 0.3312661969727272,
+        "dwell_h": 30.0,
+        "model": 1,
+        "mu": 4.060210968206165e-12,
+        "yield_mg": 9.937985909181815
+      },
+      {
+        "capture": 0.10995436775835155,
+        "dwell_h": 100.0,
+        "model": 1,
+        "mu": 1.3197567138824402e-38,
+        "yield_mg": 10.995436775835154
+      },
+      {
+        "capture": 0.6603452849201348,
+        "dwell_h": 1.0,
+        "model": 2,
+        "mu": 0.9759726924909479,
+        "yield_mg": 0.6603452849201348
+      },
+      {
+        "capture": 0.5778251026028867,
+        "dwell_h": 3.0,
+        "model": 2,
+        "mu": 0.9301043690694967,
+        "yield_mg": 1.73347530780866
+      },
+      {
+        "capture": 0.3003049599508647,
+        "dwell_h": 10.0,
+        "model": 2,
+        "mu": 0.7878256943702722,
+        "yield_mg": 3.003049599508647
+      },
+      {
+        "capture": 0.1358042455108927,
+        "dwell_h": 30.0,
+        "model": 2,
+        "mu": 0.4915714062697752,
+        "yield_mg": 4.074127365326781
+      },
+      {
+        "capture": 0.07040660195083238,
+        "dwell_h": 100.0,
+        "model": 2,
+        "mu": 0.09435964970122107,
+        "yield_mg": 7.040660195083238
+      }
+    ],
+    "transport_only": {
+      "binding_pools": 0,
+      "observable_modes": 2,
+      "without_tracer": "unresolved"
+    }
+  },
+  "c1_results": {
+    "48_cycles": {
+      "chunks": {
+        "1": [
+          {
+            "cycles": 32,
+            "ending_state": [
+              0.18652838433548607,
+              0.04855852034778298
+            ],
+            "first_cycle": 1
+          },
+          {
+            "cycles": 16,
+            "ending_state": [
+              0.18652838433548605,
+              0.04855852034778298
+            ],
+            "first_cycle": 33
+          }
+        ],
+        "2": [
+          {
+            "cycles": 32,
+            "ending_state": [
+              0.11356971920371403,
+              0.005881832866393937,
+              1.273810227995603
+            ],
+            "first_cycle": 1
+          },
+          {
+            "cycles": 16,
+            "ending_state": [
+              0.11486894155971308,
+              0.005958790548972746,
+              1.3696773117241297
+            ],
+            "first_cycle": 33
+          }
+        ]
+      },
+      "max_abs_yield_error_mg": {
+        "1": 7.105427357601002e-15,
+        "2": 4.218847493575595e-14
+      },
+      "paired_noise_counts": {
+        "1": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        },
+        "2": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "affine_order": {
+      "difference_mg": -1.9970026649176586e-06,
+      "max_abs_error": 0.0
+    },
+    "converted_ug_request_max_abs_error": 9.094947017729282e-13,
+    "independent_export_max_abs_error": 2.220446049250313e-16,
+    "long_chunk_carry": {
+      "duration_h": 250.0,
+      "max_request_duration_h": 100.0,
+      "terminal_state_mg": 0.71349520313981
+    },
+    "native_alias_and_transport": {
+      "near_alias": {
+        "compatible": [
+          "one",
+          "two_effective"
+        ],
+        "pools": null,
+        "reason": "conditional fixed-model compatibility, not chemical pool identification",
+        "scores": {
+          "one": 58.25234623544293,
+          "two_effective": 58.2117531229342
+        },
+        "status": "unresolved",
+        "threshold": 76.96876773204455
+      },
+      "transport": {
+        "compatible": [
+          "transport_only"
+        ],
+        "pools": 0,
+        "reason": "conditional fixed-model compatibility, not chemical pool identification",
+        "scores": {
+          "transport_only": 58.252346235443284
+        },
+        "status": "resolved_within_family",
+        "threshold": 76.96876773204455
+      },
+      "transport_max_abs_error": 1.1188966420050406e-16
+    },
+    "paired_faults": {
+      "attribution": "SciPy includes an independent contract validator; not bare expm",
+      "corrupt": [
+        {
+          "fault": "undeclared_loss",
+          "gigi": {
+            "reason": "ledger: phase 'phase_0' a/export column 0 does not conserve phosphorus; declare every export and internal transfer in the state units",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "ledger conservation",
+            "refused": true
+          }
+        },
+        {
+          "fault": "negative_transfer",
+          "gigi": {
+            "reason": "phase 'phase_0' a off-diagonal (0,1) must be nonnegative for P compartments",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "positive compartment generator required",
+            "refused": true
+          }
+        },
+        {
+          "fault": "wrong_mass_unit_allocation",
+          "gigi": {
+            "reason": "phase 'phase_0' input column 0 does not allocate the declared mass/time flux; convert b with the input and state units",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "unit/input allocation",
+            "refused": true
+          }
+        },
+        {
+          "fault": "wrong_input_allocation",
+          "gigi": {
+            "reason": "phase 'phase_0' input column 0 does not allocate the declared mass/time flux; convert b with the input and state units",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "unit/input allocation",
+            "refused": true
+          }
+        },
+        {
+          "fault": "duplicate_clock",
+          "gigi": {
+            "reason": "observation_times must be strictly increasing; no sorting or duplicate clocks are allowed",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "observation clock must strictly increase from zero",
+            "refused": true
+          }
+        },
+        {
+          "fault": "negative_inventory",
+          "gigi": {
+            "reason": "initial_state must be nonnegative; declare a physical P input/inventory instead of clipping it",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "nonnegative initial inventory required",
+            "refused": true
+          }
+        },
+        {
+          "fault": "tiny_ledger_fault",
+          "gigi": {
+            "reason": "ledger: phase 'phase_0' a/export column 0 does not conserve phosphorus; declare every export and internal transfer in the state units",
+            "refused": true
+          },
+          "scipy": {
+            "reason": "ledger conservation",
+            "refused": true
+          }
+        }
+      ],
+      "metric": "refusals and valid accepts on identical requests",
+      "valid": [
+        {
+          "gigi_accepted": true,
+          "max_abs_error": 4.052314039881821e-15,
+          "name": "mg_hour",
+          "scipy_accepted": true
+        },
+        {
+          "gigi_accepted": true,
+          "max_abs_error": 9.094947017729282e-13,
+          "name": "ug_hour",
+          "scipy_accepted": true
+        }
+      ]
+    },
+    "physical_clock_max_abs_error": 1.734723475976807e-18,
+    "timing": {
+      "constant_inventory_export_mg": 10.0,
+      "fast_export_mg": 1.0,
+      "max_abs_error": 1.1102230246251565e-16,
+      "slow_export_mg": 3.0
+    },
+    "trace_product": {
+      "gigi_mg": 0.3333333333333333,
+      "scipy_mg": 0.33333333333333337
+    }
+  },
+  "gate": null,
+  "http_calls": 470,
+  "passed": true,
+  "phase_map_cache_hits": 47,
+  "protocol_sha256": "f825dd44e58412479586f0ffbbf0b396c391ce13a3851a0e604b1d439da2e23a",
+  "scope": "live synthetic C1; no fitted rates or laboratory validation",
+  "source_sha256": {
+    "experiments/cycle_screening/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening/core.py": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69",
+    "experiments/cycle_screening/run_c0.py": "0bb68c4899d18a2fdf10265dcdc9ce012009c162ee2c79f699a8649e1036a6dd",
+    "experiments/cycle_screening/test_c0.py": "94262f82d818114864be9083dc175c9e3c4c39d81b71a036fc4f241725731764",
+    "experiments/cycle_screening_c1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening_c1/backends.py": "90dc701aa50d3ef3764f40dd4b52017d0c5ea3979bd634f600d429d58eb7df46",
+    "experiments/cycle_screening_c1/check_workflow_mutations.py": "42eccbfb1536dfd61d880fa91f92fdc14cf65826fc18dcaf97743612fd38c2ff",
+    "experiments/cycle_screening_c1/run_c1.py": "d7983ce7cf76be1756841dc86afe320fc5ec454af835cce5dd48346744555507",
+    "experiments/cycle_screening_c1/test_c1.py": "13234b120b0ff0762d4ef7dc3c0bc9e38cddf7f3b87fbf078d37d704eb0cac32"
+  },
+  "suites": [
+    {
+      "errors": 0,
+      "failures": 0,
+      "name": "C0",
+      "passed": true,
+      "tests_run": 12
+    },
+    {
+      "errors": 0,
+      "failures": 0,
+      "name": "C1",
+      "passed": true,
+      "tests_run": 11
+    }
+  ],
+  "versions": {
+    "numpy": "2.4.0",
+    "python": "3.12.10",
+    "scipy": "1.16.3"
+  }
+}

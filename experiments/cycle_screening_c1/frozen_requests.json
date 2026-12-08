@@ -1,0 +1,1176 @@
+{
+  "faults": {
+    "duplicate_clock": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "negative_inventory": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        -0.1,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "negative_transfer": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              -0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "tiny_ledger_fault": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        1.0
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        1.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -1.00000000001
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ]
+          ],
+          "c": [
+            [
+              1.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 1.0,
+          "export_rates": [
+            1.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "undeclared_loss": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.1,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "wrong_input_allocation": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              2.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "wrong_mass_unit_allocation": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "ug_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "ug_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    }
+  },
+  "valid": {
+    "mg_hour": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        0.2,
+        0.8
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              1.0,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "mg_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "mg_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    },
+    "ug_hour": {
+      "clock_origin": "declared-start",
+      "initial_state": [
+        200.0,
+        800.0
+      ],
+      "initial_state_source": "planted-inventory",
+      "input_source": "planted-schedule",
+      "inputs": [
+        {
+          "mass_unit": "mg_P",
+          "name": "feed",
+          "time_unit": "h"
+        }
+      ],
+      "model_id": "C1-frozen-C0",
+      "model_revision": "C0-386084c",
+      "observation_times": [
+        0.0,
+        3.0,
+        6.0
+      ],
+      "outputs": [
+        {
+          "denominator": "h",
+          "mass_unit": "mg_P",
+          "name": "outlet"
+        }
+      ],
+      "phases": [
+        {
+          "a": [
+            [
+              -6.0,
+              0.5
+            ],
+            [
+              5.0,
+              -0.5
+            ]
+          ],
+          "b": [
+            [
+              1000.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              0.001,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            1.0
+          ],
+          "name": "phase_0",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": [
+            [
+              -6.0,
+              20.0
+            ],
+            [
+              5.0,
+              -20.0
+            ]
+          ],
+          "b": [
+            [
+              1000.0
+            ],
+            [
+              0.0
+            ]
+          ],
+          "c": [
+            [
+              0.001,
+              0.0
+            ]
+          ],
+          "d": [
+            [
+              0.0
+            ]
+          ],
+          "duration": 3.0,
+          "export_rates": [
+            1.0,
+            0.0
+          ],
+          "inputs": [
+            0.0
+          ],
+          "name": "phase_1",
+          "offset": [
+            0.0
+          ],
+          "source": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "states": [
+        {
+          "mass_unit": "ug_P",
+          "name": "P_0"
+        },
+        {
+          "mass_unit": "ug_P",
+          "name": "P_1"
+        }
+      ],
+      "time_unit": "h"
+    }
+  }
+}

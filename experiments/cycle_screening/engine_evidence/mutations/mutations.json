@@ -1,0 +1,32 @@
+{
+  "original_sha256": "34be45ff241058abd85888724e239fae560ff29fa23bc86840c4f57703ff41c8",
+  "mutants": [
+    {
+      "name": "missing_is_failure",
+      "gate": "missing_evidence_cannot_be_failure_solution_or_relaxation",
+      "caught": true,
+      "mutated_sha256": "a552ae821aec5641d25205725202209a2196fce13990e42d2a4655a50e08c169"
+    },
+    {
+      "name": "incomplete_counterfactuals",
+      "gate": "missing_evidence_cannot_be_failure_solution_or_relaxation",
+      "caught": true,
+      "mutated_sha256": "ff6c6c5d65d0b4f46f03bd73a1ae42857f2b52ded52faf18a6a09579bde25ced"
+    },
+    {
+      "name": "global_unknown",
+      "gate": "unresolved_candidate_blocks_global_unsat_and_expansion",
+      "caught": true,
+      "mutated_sha256": "2a65ac33edebf56b00e43dd2780f26c2743a5a309014134a168b09fc45bf3097"
+    },
+    {
+      "name": "failure_precedence",
+      "gate": "known_failure_dominates_unknown_but_cannot_be_relaxed_into_solution",
+      "caught": true,
+      "mutated_sha256": "910bea11a6d49e2031d7265b96573bf068d84dbeb8bab1222c303c5db5df9902"
+    }
+  ],
+  "restored": true,
+  "restored_tests_pass": true,
+  "passed": true
+}

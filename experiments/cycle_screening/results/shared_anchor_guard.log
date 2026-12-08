@@ -1,0 +1,15 @@
+test_shared_state_alignment_and_refusal (experiments.cycle_screening.test_c0.C0.test_shared_state_alignment_and_refusal) ... FAIL
+
+======================================================================
+FAIL: test_shared_state_alignment_and_refusal (experiments.cycle_screening.test_c0.C0.test_shared_state_alignment_and_refusal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-520ss7so\experiments\cycle_screening\test_c0.py", line 71, in test_shared_state_alignment_and_refusal
+    with self.assertRaisesRegex(ValueError,"conflicts"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+FAILED (failures=1)

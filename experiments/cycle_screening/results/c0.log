@@ -1,0 +1,17 @@
+test_affine_order_includes_forcing (experiments.cycle_screening.test_c0.C0.test_affine_order_includes_forcing) ... ok
+test_feed_doubling_is_not_additivity (experiments.cycle_screening.test_c0.C0.test_feed_doubling_is_not_additivity) ... ok
+test_finite_service_life_uses_physical_clock (experiments.cycle_screening.test_c0.C0.test_finite_service_life_uses_physical_clock) ... ok
+test_independent_exponential_and_cycle_ledger (experiments.cycle_screening.test_c0.C0.test_independent_exponential_and_cycle_ledger) ... ok
+test_mass_balance_refuses_unaccounted_loss (experiments.cycle_screening.test_c0.C0.test_mass_balance_refuses_unaccounted_loss) ... ok
+test_near_aliased_modes_remain_unresolved (experiments.cycle_screening.test_c0.C0.test_near_aliased_modes_remain_unresolved) ... ok
+test_noise_one_pool_and_positive_two_pool (experiments.cycle_screening.test_c0.C0.test_noise_one_pool_and_positive_two_pool) ... ok
+test_routed_feed_term_and_clock (experiments.cycle_screening.test_c0.C0.test_routed_feed_term_and_clock) ... ok
+test_shared_state_alignment_and_refusal (experiments.cycle_screening.test_c0.C0.test_shared_state_alignment_and_refusal) ... ok
+test_spectral_proxy_is_not_finite_settling (experiments.cycle_screening.test_c0.C0.test_spectral_proxy_is_not_finite_settling) ... ok
+test_tracer_prevents_transport_becoming_binding_pools (experiments.cycle_screening.test_c0.C0.test_tracer_prevents_transport_becoming_binding_pools) ... ok
+test_two_phase_shift_is_not_an_order_discovery (experiments.cycle_screening.test_c0.C0.test_two_phase_shift_is_not_an_order_discovery) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.122s
+
+OK

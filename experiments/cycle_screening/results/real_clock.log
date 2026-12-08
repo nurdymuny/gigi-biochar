@@ -1,0 +1,14 @@
+test_finite_service_life_uses_physical_clock (experiments.cycle_screening.test_c0.C0.test_finite_service_life_uses_physical_clock) ... FAIL
+
+======================================================================
+FAIL: test_finite_service_life_uses_physical_clock (experiments.cycle_screening.test_c0.C0.test_finite_service_life_uses_physical_clock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-6x9ph0oc\experiments\cycle_screening\test_c0.py", line 89, in test_finite_service_life_uses_physical_clock
+    self.assertGreater(at(20.)[0], .5)
+AssertionError: 0.209129079993705 not greater than 0.5
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

@@ -1,0 +1,65 @@
+{
+  "note": "Readable JSON uses LF; raw_run.zip retains original evidence bytes. No API headers recorded.",
+  "files": [
+    {
+      "path": "clean-checkout/raw_run.zip",
+      "bytes": 835868,
+      "sha256": "82bea11ac14b5cdf715f7cb489fab7224c7f81c8f3f24845548375658427e3da"
+    },
+    {
+      "path": "clean-checkout/summary.json",
+      "bytes": 36892,
+      "sha256": "9043c241a32e04a510e2bb6304b738c446451173e53d8d2e016ba1ee31945ccb"
+    },
+    {
+      "path": "durability/raw_run.zip",
+      "bytes": 8785,
+      "sha256": "e3fa4acfdf9c7f3df74dcd78ec87209a024d9573f79599375db4c6286467d6f7"
+    },
+    {
+      "path": "durability/results.json",
+      "bytes": 280,
+      "sha256": "383ec2658ad797495fd18d7d9b3fc83caaec054c43115b69dfcf879503cbbeb4"
+    },
+    {
+      "path": "v1/console.txt",
+      "bytes": 1639,
+      "sha256": "186cdbce720ccfea540511c95cfe638b592a628dd7f9998ef1a82fdb94c13a5b"
+    },
+    {
+      "path": "v1/frozen_input_bytes.zip",
+      "bytes": 68121,
+      "sha256": "baaee9eb20a06e1033f41a937d760211689e23c38a961fb6f4f03e0e91fed8fc"
+    },
+    {
+      "path": "v1/raw_run.zip",
+      "bytes": 779965,
+      "sha256": "9d065360a599307f2ea09f00704347e50d5199a0cc9d7a4452d9bfa4959728f8"
+    },
+    {
+      "path": "v1/summary.json",
+      "bytes": 18667,
+      "sha256": "6b3ba4d8c1bf7768b46cfb1e56a9a16c1318cfd03db4e3d2f50b7a9b1cc3cb6b"
+    },
+    {
+      "path": "v2/primary_gigi.json",
+      "bytes": 46672,
+      "sha256": "b0f0e817b5d8ede05d9d1f7e5a37e7358ddd4bb0f33da8f2633ccd7a5c45b48e"
+    },
+    {
+      "path": "v2/primary_sqlite.json",
+      "bytes": 46672,
+      "sha256": "b0f0e817b5d8ede05d9d1f7e5a37e7358ddd4bb0f33da8f2633ccd7a5c45b48e"
+    },
+    {
+      "path": "v2/raw_run.zip",
+      "bytes": 834715,
+      "sha256": "8d7dcadc56517e330d36d24a0d58212f97a122641d76d16384f74d5422b502fe"
+    },
+    {
+      "path": "v2/summary.json",
+      "bytes": 36892,
+      "sha256": "887178128bbad98f0e0bdbef65b2b95c3668cfb7f7af385177229104ec92bbb4"
+    }
+  ]
+}

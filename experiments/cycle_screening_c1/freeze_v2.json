@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "experiments/cycle_screening_c1/AMENDMENTS.md": "0fec97d5d58b6132610716284c56475491c6cc299867ee2caa9a071db5af8149",
+    "experiments/cycle_screening_c1/PROTOCOL.md": "f825dd44e58412479586f0ffbbf0b396c391ce13a3851a0e604b1d439da2e23a",
+    "experiments/cycle_screening_c1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening_c1/backends.py": "90dc701aa50d3ef3764f40dd4b52017d0c5ea3979bd634f600d429d58eb7df46",
+    "experiments/cycle_screening_c1/check_workflow_mutations.py": "42eccbfb1536dfd61d880fa91f92fdc14cf65826fc18dcaf97743612fd38c2ff",
+    "experiments/cycle_screening_c1/frozen_requests.json": "86656545cbd284730bc2d52e203415f3f0bc2bb0cf545fc2927a10b558bab61a",
+    "experiments/cycle_screening_c1/run_c1.py": "d7983ce7cf76be1756841dc86afe320fc5ec454af835cce5dd48346744555507",
+    "experiments/cycle_screening_c1/test_c1.py": "13234b120b0ff0762d4ef7dc3c0bc9e38cddf7f3b87fbf078d37d704eb0cac32"
+  },
+  "stage": "post-audit implementation snapshot; initial protocol and C0 controls unchanged"
+}

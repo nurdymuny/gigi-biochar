@@ -1,0 +1,1104 @@
+{
+  "started_utc": "2026-12-06T20:41:52.622285+00:00",
+  "manifest_sha256": "4cc0ce3f49efcc69c898e1dd4a6c552ebdd9e6b47f3423b2c2b45b2d88bf0c47",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.4.0",
+    "scipy": "1.16.3",
+    "sqlite": "3.49.1"
+  },
+  "runs": {
+    "primary": {
+      "gigi": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      },
+      "sqlite": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      }
+    },
+    "clean_replay": {
+      "sqlite": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      },
+      "gigi": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      }
+    },
+    "without_atomic_batch": {
+      "gigi": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      },
+      "sqlite": {
+        "caught": 40,
+        "corrupted_denominator": 40,
+        "false_refusals": 0,
+        "valid_denominator": 40,
+        "accepted_valid": 40,
+        "accepted_corrupted": 0,
+        "wrong_reason_refusals": 0,
+        "operational_failures": 0,
+        "by_family": {
+          "units": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "clock": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "mass": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "currentness": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "identity": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "calibration": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "resolution": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          },
+          "freeze": {
+            "caught": 5,
+            "false_refusals": 0,
+            "operational_failures": 0,
+            "invalid": 5,
+            "valid": 5
+          }
+        }
+      }
+    }
+  },
+  "gigi_commit": "e4375cffb66509e59f90126a2e12a79157b9d661",
+  "binary_sha256": "a304beb9ef90fe63f1ce37322b1470d7b60ff6db7a309a0a6f881ce3d40805a6",
+  "binary_mtime_ns": 1796589684546062200,
+  "paired_discordant_cases": [],
+  "clean_replay_equivalent": {
+    "sqlite": true,
+    "gigi": true
+  },
+  "atomic_batch_ablation_equivalent": {
+    "sqlite": true,
+    "gigi": true
+  },
+  "validator_mutations": [
+    {
+      "arm": "sqlite",
+      "removed_check": "units",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "6619c788afd8076e914582ae584655d9584987aedee623ea8b95f34c22543ae9",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "units",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "6619c788afd8076e914582ae584655d9584987aedee623ea8b95f34c22543ae9",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "clock",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "0fe57b64ccfb0c37a918a09482afd6f02efe536200a04212cf6aa86e91c39839",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "clock",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "0fe57b64ccfb0c37a918a09482afd6f02efe536200a04212cf6aa86e91c39839",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "mass",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "8792a264ef796f1f1f061aa0728ec4213963f5b0a259c2c704e6b1e99b214779",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "mass",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "8792a264ef796f1f1f061aa0728ec4213963f5b0a259c2c704e6b1e99b214779",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "currentness",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "cf4e30c600a04845d0d53f8c0f0ecec1818dff9eac22ee8c03b119205f9e4f9f",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "currentness",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "cf4e30c600a04845d0d53f8c0f0ecec1818dff9eac22ee8c03b119205f9e4f9f",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "identity",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "65ebfa6bbdf77396b0f8980dbd16144cae7ef68d3ca18b1738e69031097ac4c5",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "identity",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "65ebfa6bbdf77396b0f8980dbd16144cae7ef68d3ca18b1738e69031097ac4c5",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "calibration",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "080517a858afc4af4ba1d7b97fcaeed8acb4a3b1c23ef20ffbf6a42b3e072f09",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "calibration",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "080517a858afc4af4ba1d7b97fcaeed8acb4a3b1c23ef20ffbf6a42b3e072f09",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "resolution",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "03614b590c3b81a1c63fe7d41f6814b0a1dca03ad7948d0a5c2e7706a5325a0d",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "resolution",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "03614b590c3b81a1c63fe7d41f6814b0a1dca03ad7948d0a5c2e7706a5325a0d",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "sqlite",
+      "removed_check": "freeze",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "ab04c936b142da7d063961478a3276dee905878cc9c4e64f4fc9e6662ce6d83f",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    },
+    {
+      "arm": "gigi",
+      "removed_check": "freeze",
+      "baseline_rejected": 5,
+      "invalid_now_eligible": 5,
+      "valid_still_eligible": 5,
+      "behavioral_gate_fails_after_removal": true,
+      "mutated_source_sha256": "ab04c936b142da7d063961478a3276dee905878cc9c4e64f4fc9e6662ce6d83f",
+      "scope": "eligibility validator, before the solver; no compiler/import error counts"
+    }
+  ],
+  "rollback_controls": [
+    {
+      "arm": "sqlite",
+      "atomic": true,
+      "remaining_rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "arm": "sqlite",
+      "atomic": false,
+      "remaining_rows": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "arm": "gigi",
+      "atomic": true,
+      "remaining_rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "arm": "gigi",
+      "atomic": false,
+      "remaining_rows": 1,
+      "expected": 1,
+      "pass": true
+    }
+  ],
+  "restart_details": {
+    "primary": {
+      "sqlite": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      },
+      "gigi": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      }
+    },
+    "clean_replay": {
+      "sqlite": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      },
+      "gigi": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      }
+    },
+    "without_atomic_batch": {
+      "sqlite": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      },
+      "gigi": {
+        "records_returned": 650,
+        "expected_records": 650,
+        "missing_cases": [],
+        "records_equal": true,
+        "decisions_equal": true,
+        "recomputed_equal": true,
+        "replay_scores": {
+          "caught": 40,
+          "corrupted_denominator": 40,
+          "false_refusals": 0,
+          "valid_denominator": 40,
+          "accepted_valid": 40,
+          "accepted_corrupted": 0,
+          "wrong_reason_refusals": 0,
+          "operational_failures": 0,
+          "by_family": {
+            "units": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "clock": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "mass": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "currentness": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "identity": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "calibration": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "resolution": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            },
+            "freeze": {
+              "caught": 5,
+              "false_refusals": 0,
+              "operational_failures": 0,
+              "invalid": 5,
+              "valid": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "restart_equivalent": {
+    "sqlite": true,
+    "gigi": true
+  },
+  "detection_difference_gigi_minus_sqlite": 0.0,
+  "comparison_eligible": true,
+  "overall_acceptance": true,
+  "completed": true,
+  "finished_utc": "2026-12-06T20:43:43.959459+00:00"
+}

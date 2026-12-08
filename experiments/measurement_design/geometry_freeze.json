@@ -1,0 +1,6 @@
+{
+  "stage": "after initial D0 run; before geometry-arm scoring",
+  "sha256": {
+    "experiments/measurement_design/GEOMETRY_PROTOCOL.md": "302bfb5b4e1adb6b6d36b07111120488b1d13a6172032f51bbb4cc56f99b3875"
+  }
+}

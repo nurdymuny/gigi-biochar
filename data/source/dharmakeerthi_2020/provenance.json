@@ -1,0 +1,23 @@
+{
+  "doi": "10.5061/dryad.bv10m57",
+  "version": "2020-11-01",
+  "retrieved": "2026-12-06",
+  "origin_url": "https://datadryad.org/dataset/doi:10.5061/dryad.bv10m57",
+  "mirror_url": "https://zenodo.org/records/4243435",
+  "download_url": "https://zenodo.org/api/records/4243435/files/Dharmakeerthi_Datadryad.xlsx/content",
+  "license": "CC0-1.0",
+  "bytes": 44816,
+  "repository_md5": "5942ea9af530922e8d5d2f8bd5e5441d",
+  "repository_md5_verified": true,
+  "files": {
+    "Dharmakeerthi_Datadryad.xlsx": "bbe8d6a7e402f546abf2c483ff905e5595f3bf62bcbab02d83e2eaddd5b3cea7"
+  },
+  "source_unchanged": true,
+  "validation": "XLSX container and two-sheet inventory verified; measurement columns, Eh availability, replicate identifiers and numerical values not yet analyzed",
+  "authors": [
+    "Darshani Kumaragamage",
+    "Randombage Dharmakeerthi",
+    "Doug Goltz",
+    "Srimathie Indraratne"
+  ]
+}

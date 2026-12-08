@@ -1,0 +1,208 @@
+{
+  "mutants": [
+    {
+      "caught": true,
+      "gate": "test_shared_state_alignment_and_refusal",
+      "mutated_sha256": "94d7bc06a53e0574b20fccab4b76a05d0f6dc462ead8610481fa8f0e1cc9b74b",
+      "name": "shared_anchor_guard",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_shared_state_alignment_and_refusal",
+      "mutated_sha256": "8a8dd16db33ea15e8ad2ca869c7846e898b25d0c36f8834d86d8fde91192d3f9",
+      "name": "state_alignment",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_mass_balance_refuses_unaccounted_loss",
+      "mutated_sha256": "8d1534d6aca810a6f47bb78d217c1178518c00e65e51ee2d124d34e207e033e7",
+      "name": "mass_ledger_guard",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_finite_service_life_uses_physical_clock",
+      "mutated_sha256": "258736f85fc4299a18f58df20202b9178c9be7f9f2b5ac34ac2d36ca7118a7c0",
+      "name": "real_clock",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_affine_order_includes_forcing",
+      "mutated_sha256": "ed55d55a3fddb5ea7fa6dff2e85cbae0e0b1d7421be1dd73ef262bc67f6f0e78",
+      "name": "forcing",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_routed_feed_term_and_clock",
+      "mutated_sha256": "7b7edcd935d39e06132285c6d59c29294f2126a02392a843ad13a4d8fc0b9876",
+      "name": "routed_feed",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_tracer_prevents_transport_becoming_binding_pools",
+      "mutated_sha256": "a6036aecb82e76dc73ab99878122500618979a2a37828f4d6c3e7d1f7178d23e",
+      "name": "tracer_conditioning",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_near_aliased_modes_remain_unresolved",
+      "mutated_sha256": "07fce8a1b6950934445c9a76d7187a7445fcf53c556357c32f0112681b4a26f7",
+      "name": "ambiguity_preservation",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    },
+    {
+      "caught": true,
+      "gate": "test_spectral_proxy_is_not_finite_settling",
+      "mutated_sha256": "086deb15348aa01e4f850bd447ae5a9f0c18212fb973ec846c799bd83c3bd52a",
+      "name": "finite_settling",
+      "original_sha256": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69"
+    }
+  ],
+  "passed": true,
+  "results": {
+    "affine_order_difference_mg": -1.9970026649176586e-06,
+    "constant_inventory_routed_export_mg": 10.0,
+    "finite_filter": [
+      {
+        "model": 1,
+        "retained_mg": 4.577855614887622,
+        "time_half_h": 6.885612034746965
+      },
+      {
+        "model": 2,
+        "retained_mg": 1.4013063291101286,
+        "time_half_h": 2.037482513959474
+      }
+    ],
+    "near_alias": {
+      "max_prediction_gap_mg": 5.2539875961987725e-05,
+      "multipliers": [
+        0.9323938199059483,
+        0.9323844960143687
+      ],
+      "status": "unresolved"
+    },
+    "noise_trials": {
+      "counts": {
+        "one": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        },
+        "two": {
+          "correct": 128,
+          "unresolved": 0,
+          "wrong": 0
+        }
+      },
+      "cycles": 48,
+      "replicates_per_truth": 128,
+      "sigma_mg": 0.01
+    },
+    "shared_state": {
+      "aligned_yield_mg": 1.7334753078086844,
+      "false_identity_link": "refused",
+      "missing_link": "unresolved",
+      "unaligned_yield_mg": 0.9661878390571154
+    },
+    "table": [
+      {
+        "capture": 0.7316062037950086,
+        "dwell_h": 1.0,
+        "model": 1,
+        "mu": 0.38215871711056304,
+        "yield_mg": 0.7316062037950086
+      },
+      {
+        "capture": 0.7464022008309593,
+        "dwell_h": 3.0,
+        "model": 1,
+        "mu": 0.06689131082073675,
+        "yield_mg": 2.239206602492878
+      },
+      {
+        "capture": 0.5959336486221489,
+        "dwell_h": 10.0,
+        "model": 1,
+        "mu": 0.0001501634488712016,
+        "yield_mg": 5.959336486221489
+      },
+      {
+        "capture": 0.33126619697272713,
+        "dwell_h": 30.0,
+        "model": 1,
+        "mu": 4.0602109682060085e-12,
+        "yield_mg": 9.937985909181814
+      },
+      {
+        "capture": 0.10995436775835225,
+        "dwell_h": 100.0,
+        "model": 1,
+        "mu": 1.319756713882969e-38,
+        "yield_mg": 10.995436775835225
+      },
+      {
+        "capture": 0.6603452849201318,
+        "dwell_h": 1.0,
+        "model": 2,
+        "mu": 0.9759726924909445,
+        "yield_mg": 0.6603452849201318
+      },
+      {
+        "capture": 0.5778251026028948,
+        "dwell_h": 3.0,
+        "model": 2,
+        "mu": 0.930104369069501,
+        "yield_mg": 1.7334753078086844
+      },
+      {
+        "capture": 0.3003049599508886,
+        "dwell_h": 10.0,
+        "model": 2,
+        "mu": 0.7878256943703883,
+        "yield_mg": 3.0030495995088855
+      },
+      {
+        "capture": 0.13580424551090495,
+        "dwell_h": 30.0,
+        "model": 2,
+        "mu": 0.4915714062698716,
+        "yield_mg": 4.074127365327149
+      },
+      {
+        "capture": 0.0704066019508331,
+        "dwell_h": 100.0,
+        "model": 2,
+        "mu": 0.09435964970122507,
+        "yield_mg": 7.04066019508331
+      }
+    ],
+    "transport_only": {
+      "binding_pools": 0,
+      "observable_modes": 2,
+      "without_tracer": "unresolved"
+    }
+  },
+  "scope": "C0 synthetic fixed-model checks; no lab data or inferred chemical pool counts",
+  "sha256": {
+    "docs/CYCLE_SCREENING_SPEC.md": "a03c4d0e5798b73696b30e443efb8421d41c7da6c9cb50ccec3c7fdccccd0813",
+    "docs/check_cycle_screening.py": "4b55ea0b5526e309fead09b5a502cfa728dfb6333893c16487826a6cc49d06bf",
+    "experiments/cycle_screening/PROTOCOL.md": "88bac5c96f689500a5f7907f80238de4961f648dc177570a94c922f3e124eaa9",
+    "experiments/cycle_screening/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/cycle_screening/core.py": "0d28c204a177d975142b643947ce898c00eaef30e5ea3f27112af3c59df77e69",
+    "experiments/cycle_screening/run_c0.py": "0bb68c4899d18a2fdf10265dcdc9ce012009c162ee2c79f699a8649e1036a6dd",
+    "experiments/cycle_screening/test_c0.py": "94262f82d818114864be9083dc175c9e3c4c39d81b71a036fc4f241725731764"
+  },
+  "tests": 12,
+  "versions": {
+    "numpy": "2.4.0",
+    "python": "3.12.10",
+    "scipy": "1.16.3"
+  }
+}

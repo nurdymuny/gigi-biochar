@@ -1,0 +1,12 @@
+{
+  "binary_sha256": "dbddcec6e1ade164b8df1f2763cddbc03c18f62f2d46c3344505abf1572b5395",
+  "before": {
+    "True": 1,
+    "False": 1
+  },
+  "after": {
+    "True": 0,
+    "False": 1
+  },
+  "scope": "abrupt owned-process termination after acknowledged writes, no manual snapshot"
+}

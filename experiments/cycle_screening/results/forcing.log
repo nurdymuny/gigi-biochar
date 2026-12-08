@@ -1,0 +1,14 @@
+test_affine_order_includes_forcing (experiments.cycle_screening.test_c0.C0.test_affine_order_includes_forcing) ... FAIL
+
+======================================================================
+FAIL: test_affine_order_includes_forcing (experiments.cycle_screening.test_c0.C0.test_affine_order_includes_forcing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-2rbjd6f2\experiments\cycle_screening\test_c0.py", line 112, in test_affine_order_includes_forcing
+    self.assertAlmostEqual(actual/1e-6,-2.,delta=.004)
+AssertionError: 0.0 != -2.0 within 0.004 delta (2.0 difference)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

@@ -4,3 +4,32 @@
 data/source/dryad/README.md -text
 # Preserve the archived source bytes used by the provenance checksum.
 data/source/table1.html -text
+
+# Keep C0 source/evidence fingerprints stable across Windows and Linux checkouts.
+/docs/CYCLE_SCREENING_SPEC.md -text whitespace=cr-at-eol
+/docs/check_cycle_screening.py -text whitespace=cr-at-eol
+/experiments/cycle_screening/** -text whitespace=cr-at-eol
+# Preserve raw test output, including the harness's trailing blank line.
+/experiments/cycle_screening/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the C1 source and evidence bytes used by the archived fingerprints.
+/experiments/cycle_screening_c1/** -text whitespace=cr-at-eol
+/experiments/cycle_screening_c1/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve C2 protocol, source and recorded evidence fingerprints.
+/experiments/cycle_screening_c2/** -text whitespace=cr-at-eol
+/experiments/cycle_screening_c2/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve Voracity protocol/source fingerprints.
+/experiments/measurement_design/** -text whitespace=cr-at-eol
+/experiments/measurement_design/**/*.log whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve all archived method and benchmark hashes in the review handoff.
+/benchmarks/** -text -whitespace
+/experiments/** -text -whitespace
+/tests/test_package_benchmark.py -text -whitespace
+/docs/COLUMN_CALIBRATION_AND_BENCHMARK_PROTOCOL.md -text
+/docs/GIGI_RESPONSE_ENGINE_SPEC.md -text -whitespace
+/docs/PHOSPHORUS_RELEASE_RESEARCH_SPEC.md -text -whitespace
+/docs/PHOSPHORUS_SPEC_REVIEW_RESPONSE.md -text
+/docs/check_review_math.py -text

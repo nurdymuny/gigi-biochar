@@ -1,0 +1,17 @@
+test_tracer_prevents_transport_becoming_binding_pools (experiments.cycle_screening.test_c0.C0.test_tracer_prevents_transport_becoming_binding_pools) ... FAIL
+
+======================================================================
+FAIL: test_tracer_prevents_transport_becoming_binding_pools (experiments.cycle_screening.test_c0.C0.test_tracer_prevents_transport_becoming_binding_pools)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\nurdm\AppData\Local\Temp\cycle-mutant-9vgbqwso\experiments\cycle_screening\test_c0.py", line 167, in test_tracer_prevents_transport_becoming_binding_pools
+    self.assertEqual(r["status"],"resolved_within_family")
+AssertionError: 'unresolved' != 'resolved_within_family'
+- unresolved
++ resolved_within_family
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.021s
+
+FAILED (failures=1)

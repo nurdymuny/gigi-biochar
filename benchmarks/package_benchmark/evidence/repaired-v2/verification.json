@@ -1,0 +1,380 @@
+{
+  "engine_commit": "e4375cffb66509e59f90126a2e12a79157b9d661",
+  "engine_worktree_clean_at_run": true,
+  "author": "Bee Rosa Davis <bee_davis@alumni.brown.edu>",
+  "cargo_command": "cargo test --locked --all-targets",
+  "cargo_exit_code": 0,
+  "passed": 1639,
+  "failed": 0,
+  "ignored": 19,
+  "target_result_blocks": 222,
+  "focused_recovery_tests": 7,
+  "focused_wal_and_commit_tests": 5,
+  "python_unittest_passed": 28,
+  "mechanism_removal": [
+    {
+      "mutation": "omit_durable_commit",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--test",
+        "transaction_durability",
+        "committed_transaction_survives_restart",
+        "--",
+        "--exact",
+        "--nocapture"
+      ],
+      "exit_code": 101,
+      "behavioral_failure": true,
+      "original_sha256": "ab5043a86680e80bba1d749a592c2d844b209053990c18631a12b686f0ab5d91"
+    },
+    {
+      "mutation": "split_atomic_frame",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--test",
+        "transaction_durability",
+        "every_torn_transaction_prefix_is_atomic_and_followed_by_durable_commits",
+        "--",
+        "--exact",
+        "--nocapture"
+      ],
+      "exit_code": 101,
+      "behavioral_failure": true,
+      "original_sha256": "ab5043a86680e80bba1d749a592c2d844b209053990c18631a12b686f0ab5d91"
+    },
+    {
+      "mutation": "publish_before_durable_commit",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--lib",
+        "engine::transaction_persistence::tests::failed_commit_is_not_published_and_does_not_reappear_on_restart",
+        "--",
+        "--exact",
+        "--nocapture"
+      ],
+      "exit_code": 101,
+      "behavioral_failure": true,
+      "original_sha256": "ab5043a86680e80bba1d749a592c2d844b209053990c18631a12b686f0ab5d91"
+    },
+    {
+      "mutation": "omit_torn_tail_recovery",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--test",
+        "transaction_durability",
+        "every_torn_transaction_prefix_is_atomic_and_followed_by_durable_commits",
+        "--",
+        "--exact",
+        "--nocapture"
+      ],
+      "exit_code": 101,
+      "behavioral_failure": true,
+      "original_sha256": "f08f305bb96e5e56f70dd80b4bce711f62214b49bb350cd8beb0cb411e114ef8"
+    },
+    {
+      "mutation": "replace_append_with_stale_cursor",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--lib",
+        "wal::transaction_persistence::tests::transaction_append_does_not_overwrite_records_from_an_older_handle",
+        "--",
+        "--exact",
+        "--nocapture"
+      ],
+      "exit_code": 101,
+      "behavioral_failure": true,
+      "original_sha256": "f08f305bb96e5e56f70dd80b4bce711f62214b49bb350cd8beb0cb411e114ef8"
+    }
+  ],
+  "original_live_probe": {
+    "binary_sha256": "dbddcec6e1ade164b8df1f2763cddbc03c18f62f2d46c3344505abf1572b5395",
+    "passed": false,
+    "checks": [
+      {
+        "name": "commit immediately visible",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "failure preserves all previous state",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "atomicity removal leaves the planted partial write",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "commits survive and failures remain absent after abrupt restart",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 10
+          },
+          {
+            "id": "b",
+            "n": 20
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "passed": false
+      }
+    ],
+    "scope": "owned-process abrupt termination, no snapshot",
+    "error": "AssertionError: commits survive and failures remain absent after abrupt restart: [{'id': 'a', 'n': 10}, {'id': 'b', 'n': 20}, {'id': 'non_atomic', 'n': 1}] != [{'id': 'a', 'n': 17}, {'id': 'c', 'n': 30}, {'id': 'non_atomic', 'n': 1}]"
+  },
+  "repaired_live_probe": {
+    "binary_sha256": "a304beb9ef90fe63f1ce37322b1470d7b60ff6db7a309a0a6f881ce3d40805a6",
+    "passed": true,
+    "checks": [
+      {
+        "name": "commit immediately visible",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "failure preserves all previous state",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "atomicity removal leaves the planted partial write",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "commits survive and failures remain absent after abrupt restart",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "subsequent commit survives second abrupt restart",
+        "expected": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          },
+          {
+            "id": "post_restart",
+            "n": 40
+          }
+        ],
+        "actual": [
+          {
+            "id": "a",
+            "n": 17
+          },
+          {
+            "id": "c",
+            "n": 30
+          },
+          {
+            "id": "non_atomic",
+            "n": 1
+          },
+          {
+            "id": "post_restart",
+            "n": 40
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "scope": "owned-process abrupt termination, no snapshot"
+  },
+  "benchmark_exit_code": 0,
+  "github_ci_executed": false
+}

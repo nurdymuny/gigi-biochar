@@ -14,9 +14,13 @@ The public data archive is Padilla et al. (2023), [Dryad DOI 10.5061/dryad.pc866
 
 The separate follow-up workbook is Wang, Pengfei (2021), [Dryad DOI 10.5061/dryad.3xsj3txf4](https://doi.org/10.5061/dryad.3xsj3txf4), version 22 April 2021, available under CC0. The unchanged workbook and SHA-256 provenance are in `data/source/wang_2021`. Derived changes: extract 72 kinetic means and standard deviations with source-cell locations; preserve signed values and unknown replicate counts. Isotherms are archived without resolving their unit discrepancy. Associated article: Wang P, Zhi M, Cui G, Chu Z, Wang S (2021), *A comparative study on phosphate removal from water using Phragmites australis biochars loaded with different metal oxides*, Royal Society Open Science 8:201789, https://doi.org/10.1098/rsos.201789.
 
+## Additional flooded-soil archive
+
+Kumaragamage D, Dharmakeerthi R, Goltz D, Indraratne S (2020), *Data from: Phosphorus release from unamended and gypsum-or biochar-amended soils under simulated spring snowmelt and summer flooding conditions*, [Dryad DOI 10.5061/dryad.bv10m57](https://doi.org/10.5061/dryad.bv10m57), version 1 November 2020. Retrieved through [Zenodo record 4243435](https://zenodo.org/records/4243435), which identifies the license as CC0. The unchanged workbook is in `data/source/dharmakeerthi_2020` with verified repository MD5 and recorded SHA-256. No measurement analysis or reinterpretation is included in this acquisition. Associated study: [DOI 10.2134/jeq2019.02.0091](https://doi.org/10.2134/jeq2019.02.0091).
+
 ## GIGI engine
 
-GIGI is a separate dependency, https://github.com/nurdymuny/gigi. Its source repository identifies the engine license as PolyForm Noncommercial 1.0.0. No GIGI executable, engine source, database snapshot, or grant of commercial rights is included here.
+GIGI is a separate dependency, https://github.com/nurdymuny/gigi. Its source repository identifies the engine license as PolyForm Noncommercial 1.0.0. No GIGI executable, engine source, production database, or grant of commercial rights is included here. The package-benchmark evidence archives include small synthetic SQLite/WAL persistence witnesses generated from the frozen benchmark fixtures; these are test evidence, not production or customer data.
 
 ## New materials
 
